@@ -27,7 +27,7 @@
     h2.entry-title { font-size: 2rem; margin-bottom: 0.4rem; }
     .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 2rem; }
     .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin: 1.8rem 0; padding: 1.2rem; background: #141619; border: 1px solid var(--border); border-radius: 4px; }
-    .doc-card img { width: 100%; height: 220px; object-fit: cover; filter: grayscale(35%) contrast(1.05); border-radius: 3px; background: #222; }
+    .doc-card img { width: 100%; height: 230px; object-fit: cover; filter: grayscale(35%) contrast(1.05); border-radius: 3px; background: #222; display: block; }
     .doc-caption { font-family: monospace; font-size: 0.78rem; color: var(--muted); margin-top: 0.5rem; }
     .section { margin-bottom: 2rem; }
     .section h3 { font-family: monospace; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-bottom: 0.9rem; }
@@ -58,15 +58,77 @@
     let archivo = [];
     let indiceActual = 0;
 
-    async function obtenerImagenWiki(query) {
+    function laminaArchivo(titulo, sub) {
+      const limpio = (titulo || "EXPEDIENTE").replace(/[<>&"']/g, "").slice(0, 32);
+      const subLimpio = (sub || "REGISTRO HISTÓRICO").replace(/[<>&"']/g, "").slice(0, 42);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="500" height="360">
+        <rect width="100%" height="100%" fill="#181b1f"/>
+        <rect x="18" y="18" width="464" height="324" fill="none" stroke="#d9534f" stroke-width="1.5"/>
+        <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#e4e6eb" font-family="monospace" font-size="18" font-weight="bold">${limpio}</text>
+        <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#9aa0a6" font-family="monospace" font-size="12">${subLimpio}</text>
+      </svg>`;
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    }
+
+    async function buscarWikiSummary(query, usadas) {
       for (const lang of ["es", "en"]) {
         try {
           const res = await fetch(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(query)}`);
           if (!res.ok) continue;
           const data = await res.json();
           const img = data.originalimage?.source || data.thumbnail?.source;
-          if (img) return img;
+          if (img && !usadas.has(img)) return img;
         } catch {}
+      }
+      return null;
+    }
+
+    async function buscarWikiSearch(query, usadas) {
+      for (const lang of ["es", "en"]) {
+        try {
+          const url = `https://${lang}.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrlimit=6&prop=pageimages&piprop=thumbnail&pithumbsize=700&format=json&origin=*`;
+          const res = await fetch(url);
+          if (!res.ok) continue;
+          const data = await res.json();
+          const pages = Object.values(data?.query?.pages || {}).sort((a, b) => a.index - b.index);
+          for (const p of pages) {
+            const src = p.thumbnail?.source;
+            if (src && !usadas.has(src)) return src;
+          }
+        } catch {}
+      }
+      return null;
+    }
+
+    async function buscarWikimediaCommons(query, usadas) {
+      try {
+        const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(query + " filetype:bitmap")}&gsrlimit=8&prop=imageinfo&iiprop=url|mime&iiurlwidth=700&format=json&origin=*`;
+        const res = await fetch(url);
+        if (!res.ok) return null;
+        const data = await res.json();
+        const pages = Object.values(data?.query?.pages || {}).sort((a, b) => a.index - b.index);
+        for (const p of pages) {
+          const info = p.imageinfo?.[0];
+          const src = info?.thumburl || info?.url;
+          if (src && !usadas.has(src) && !/\.svg($|\?)/i.test(src)) return src;
+        }
+      } catch {}
+      return null;
+    }
+
+    async function resolverIlustracion(query, tituloBase, periodo, usadas) {
+      const palabraClave = (tituloBase || "").split("(")[0].trim();
+      const region = (periodo || "").split("·")[1]?.trim() || "";
+      const intentos = [query, palabraClave, `${palabraClave} ${region}`, "political history newspaper archive"];
+
+      for (const q of intentos) {
+        if (!q) continue;
+        let src = await buscarWikiSummary(q, usadas);
+        if (src) return src;
+        src = await buscarWikiSearch(q, usadas);
+        if (src) return src;
+        src = await buscarWikimediaCommons(q, usadas);
+        if (src) return src;
       }
       return null;
     }
@@ -77,11 +139,38 @@
       sel.value = indiceActual;
     }
 
+    async function cargarGaleria(e) {
+      const imgs = e.wikiImgs && e.wikiImgs.length ? e.wikiImgs : [
+        { query: e.titulo, caption: e.titulo },
+        { query: e.periodo, caption: e.periodo }
+      ];
+      const usadas = new Set();
+
+      for (let i = 0; i < imgs.length; i++) {
+        const item = imgs[i];
+        const el = document.getElementById(`doc-img-${i}`);
+        if (!el) continue;
+        const src = await resolverIlustracion(item.query, e.titulo, e.periodo, usadas);
+        if (src) {
+          usadas.add(src);
+          el.onerror = () => { el.src = laminaArchivo(e.titulo, item.caption); };
+          el.src = src;
+        } else {
+          el.src = laminaArchivo(e.titulo, item.caption);
+        }
+      }
+    }
+
     function renderizar() {
       const e = archivo[indiceActual];
       document.getElementById("btnPrev").disabled = indiceActual === 0;
       document.getElementById("btnNext").disabled = indiceActual === archivo.length - 1;
       document.getElementById("entrySelect").value = indiceActual;
+
+      const imgs = e.wikiImgs && e.wikiImgs.length ? e.wikiImgs : [
+        { query: e.titulo, caption: e.titulo },
+        { query: e.periodo, caption: e.periodo }
+      ];
 
       document.getElementById("content").innerHTML = `
         <article>
@@ -94,9 +183,9 @@
           <p class="subtitle">${e.subtitulo}</p>
 
           <div class="gallery">
-            ${(e.wikiImgs || []).map((img, i) => `
+            ${imgs.map((img, i) => `
               <div class="doc-card">
-                <img id="doc-img-${i}" alt="${img.caption}" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='100%25' height='100%25' fill='%2322252a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%239aa0a6' font-family='monospace' font-size='11'%3EBUSCANDO ARCHIVO...%3C/text%3E%3C/svg%3E">
+                <img id="doc-img-${i}" alt="${img.caption}" src="${laminaArchivo(e.titulo, "CARGANDO ARCHIVO...")}">
                 <div class="doc-caption">${img.caption}</div>
               </div>
             `).join("")}
@@ -116,11 +205,7 @@
         </article>
       `;
 
-      (e.wikiImgs || []).forEach(async (item, i) => {
-        const src = await obtenerImagenWiki(item.query);
-        const el = document.getElementById(`doc-img-${i}`);
-        if (el) el.src = src || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='100%25' height='100%25' fill='%2322252a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%239aa0a6' font-family='monospace' font-size='11'%3ESIN ARCHIVO GRÁFICO%3C/text%3E%3C/svg%3E";
-      });
+      cargarGaleria(e);
     }
 
     function cambiarEntrada(delta) {
