@@ -1,1 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archivo de Violencia Política</title>
+  <style>
+    :root { --bg: #111315; --surface: #1a1d21; --text: #e4e6eb; --muted: #9aa0a6; --accent: #d9534f; --border: #2c3137; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+    .container { max-width: 920px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1.2rem; margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
+    .nav-top { font-family: monospace; font-size: 0.82rem; margin-bottom: 0.4rem; }
+    .nav-top a { color: var(--accent); text-decoration: none; }
+    .brand { font-family: monospace; font-size: 0.82rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
+    h1.site-title { font-size: 1.8rem; font-weight: 600; }
+    .controls { display: flex; gap: 0.4rem; align-items: center; flex-wrap: wrap; }
+    button, select { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: 0.45rem 0.75rem; cursor: pointer; font-size: 0.82rem; border-radius: 4px; }
+    button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    button:disabled { opacity: 0.35; cursor: not-allowed; }
+    select { max-width: 210px; }
 
+    article { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 2.5rem; }
+    .badge-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
+    .pill { font-family: monospace; font-size: 0.75rem; padding: 0.25rem 0.6rem; border-radius: 3px; background: #262a30; border: 1px solid var(--border); color: var(--muted); }
+    .pill.ideology { border-color: var(--accent); color: #f28b82; }
+    h2.entry-title { font-size: 2rem; margin-bottom: 0.4rem; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 2rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin: 1.8rem 0; padding: 1.2rem; background: #141619; border: 1px solid var(--border); border-radius: 4px; }
+    .doc-card img { width: 100%; height: 220px; object-fit: cover; filter: grayscale(35%) contrast(1.05); border-radius: 3px; background: #222; }
+    .doc-caption { font-family: monospace; font-size: 0.78rem; color: var(--muted); margin-top: 0.5rem; }
+    .section { margin-bottom: 2rem; }
+    .section h3 { font-family: monospace; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-bottom: 0.9rem; }
+    .cultural-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .ref-card { background: #141619; border: 1px solid var(--border); padding: 1rem; border-radius: 4px; font-size: 0.9rem; }
+    .ref-card strong { display: block; font-family: monospace; font-size: 0.78rem; color: var(--accent); margin-bottom: 0.4rem; }
+    @media (max-width: 600px) { article { padding: 1.4rem; } h2.entry-title { font-size: 1.5rem; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="nav-top"><a href="index.html">← PORTADA</a></div>
+        <div class="brand">Dossier Histórico · Sociología Política</div>
+        <h1 class="site-title">Archivo de Violencia Política</h1>
+      </div>
+      <div class="controls">
+        <select id="entrySelect" onchange="irAIndice(this.value)"></select>
+        <button onclick="cambiarEntrada(-1)" id="btnPrev">← Anterior</button>
+        <button onclick="cambiarEntrada(1)" id="btnNext">Siguiente →</button>
+      </div>
+    </header>
+    <main id="content"><p style="font-family:monospace; text-align:center; padding:3rem;">CARGANDO EXPEDIENTES...</p></main>
+  </div>
+
+  <script>
+    let archivo = [];
+    let indiceActual = 0;
+
+    async function obtenerImagenWiki(query) {
+      for (const lang of ["es", "en"]) {
+        try {
+          const res = await fetch(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(query)}`);
+          if (!res.ok) continue;
+          const data = await res.json();
+          const img = data.originalimage?.source || data.thumbnail?.source;
+          if (img) return img;
+        } catch {}
+      }
+      return null;
+    }
+
+    function actualizarSelector() {
+      const sel = document.getElementById("entrySelect");
+      sel.innerHTML = archivo.map((e, i) => `<option value="${i}">${e.fecha} — ${e.titulo}</option>`).reverse().join("");
+      sel.value = indiceActual;
+    }
+
+    function renderizar() {
+      const e = archivo[indiceActual];
+      document.getElementById("btnPrev").disabled = indiceActual === 0;
+      document.getElementById("btnNext").disabled = indiceActual === archivo.length - 1;
+      document.getElementById("entrySelect").value = indiceActual;
+
+      document.getElementById("content").innerHTML = `
+        <article>
+          <div class="badge-row">
+            <span class="pill ideology">${e.espectro}</span>
+            <span class="pill">${e.periodo}</span>
+            <span class="pill">ARCHIVO: ${e.fecha}</span>
+          </div>
+          <h2 class="entry-title">${e.titulo}</h2>
+          <p class="subtitle">${e.subtitulo}</p>
+
+          <div class="gallery">
+            ${(e.wikiImgs || []).map((img, i) => `
+              <div class="doc-card">
+                <img id="doc-img-${i}" alt="${img.caption}" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='100%25' height='100%25' fill='%2322252a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%239aa0a6' font-family='monospace' font-size='11'%3EBUSCANDO ARCHIVO...%3C/text%3E%3C/svg%3E">
+                <div class="doc-caption">${img.caption}</div>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="section"><h3>Contexto Histórico y Social</h3><p>${e.historicoSocial}</p></div>
+          <div class="section"><h3>Ideología y Marco Teórico</h3><p>${e.teorico}</p></div>
+          <div class="section"><h3>Documentos y Fuentes Clave</h3><p>${e.documentos}</p></div>
+          <div class="section">
+            <h3>Ecos Culturales y Obra Vinculada</h3>
+            <div class="cultural-grid">
+              <div class="ref-card"><strong>🎬 CINE Y DOCUMENTAL</strong>${e.referencias?.cine || ""}</div>
+              <div class="ref-card"><strong>📚 LITERATURA Y ENSAYO</strong>${e.referencias?.libros || ""}</div>
+              <div class="ref-card"><strong>💿 MÚSICA Y CONTEXTO SONORO</strong>${e.referencias?.musica || ""}</div>
+            </div>
+          </div>
+        </article>
+      `;
+
+      (e.wikiImgs || []).forEach(async (item, i) => {
+        const src = await obtenerImagenWiki(item.query);
+        const el = document.getElementById(`doc-img-${i}`);
+        if (el) el.src = src || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='100%25' height='100%25' fill='%2322252a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%239aa0a6' font-family='monospace' font-size='11'%3ESIN ARCHIVO GRÁFICO%3C/text%3E%3C/svg%3E";
+      });
+    }
+
+    function cambiarEntrada(delta) {
+      const n = indiceActual + delta;
+      if (n >= 0 && n < archivo.length) { indiceActual = n; renderizar(); }
+    }
+
+    function irAIndice(val) {
+      indiceActual = parseInt(val, 10);
+      renderizar();
+    }
+
+    fetch(`./data/politico.json?t=${Date.now()}`)
+      .then(r => r.json())
+      .then(data => {
+        archivo = data;
+        indiceActual = archivo.length - 1;
+        actualizarSelector();
+        renderizar();
+      })
+      .catch(() => {
+        document.getElementById("content").innerHTML = `<p style="color:#d9534f;">Error cargando data/politico.json.</p>`;
+      });
+  </script>
+</body>
+</html>
