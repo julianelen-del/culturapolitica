@@ -1,1 +1,47 @@
-
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lectura Diaria — Archivos Personales</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #141517; color: #f0f0f0;
+      display: flex; justify-content: center; align-items: center;
+      min-height: 100vh; margin: 0; padding: 1.5rem;
+    }
+    .box { width: 100%; max-width: 440px; text-align: center; }
+    h1 { font-weight: 500; margin-bottom: 0.4rem; letter-spacing: -0.02em; }
+    p { color: #9aa0a6; font-size: 0.95rem; margin-bottom: 2rem; }
+    .cards { display: flex; flex-direction: column; gap: 1rem; }
+    a {
+      display: block; text-decoration: none; padding: 1.4rem;
+      border-radius: 8px; transition: transform 0.15s; text-align: left;
+    }
+    a:hover { transform: translateY(-2px); }
+    .v { background: #f6f3ec; color: #1c1b18; border-left: 6px solid #8c2d19; }
+    .v span { color: #8c2d19; }
+    .p { background: #1e2126; color: #e4e6eb; border: 1px solid #2c3137; border-left: 6px solid #d9534f; }
+    .p span { color: #d9534f; }
+    strong { display: block; font-size: 1.2rem; margin-bottom: 0.25rem; }
+    span { font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Edición Diaria</h1>
+    <p>Archivos de actualización automática</p>
+    <div class="cards">
+      <a class="v" href="vanguardias.html">
+        <strong>El Gabinete de Vanguardias</strong>
+        <span>Arte, literatura, estética y cultura →</span>
+      </a>
+      <a class="p" href="archivo_politico.html">
+        <strong>Archivo de Violencia Política</strong>
+        <span>Historia, sociología y teoría política →</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
