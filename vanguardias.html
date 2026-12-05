@@ -64,6 +64,16 @@
     let archivo = [];
     let indiceActual = 0;
 
+    function claveImagen(url) {
+      if (!url) return "";
+      const clean = url.split("?")[0];
+      const parts = clean.split("/");
+      if (clean.includes("/thumb/") && parts.length >= 2) {
+        return decodeURIComponent(parts[parts.length - 2]).toLowerCase();
+      }
+      return decodeURIComponent(parts[parts.length - 1]).toLowerCase();
+    }
+
     function laminaTipografica(titulo, sub) {
       const limpio = (titulo || "Vanguardia").replace(/[<>&"']/g, "").slice(0, 32);
       const subLimpio = (sub || "Archivo Visual").replace(/[<>&"']/g, "").slice(0, 42);
@@ -84,7 +94,7 @@
           if (!res.ok) continue;
           const data = await res.json();
           const img = data.originalimage?.source || data.thumbnail?.source;
-          if (img && !usadas.has(img)) return img;
+          if (img && !usadas.has(claveImagen(img))) return img;
         } catch {}
       }
       return null;
@@ -93,14 +103,14 @@
     async function buscarWikiSearch(query, usadas) {
       for (const lang of ["es", "en"]) {
         try {
-          const url = `https://${lang}.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrlimit=6&prop=pageimages&piprop=thumbnail&pithumbsize=700&format=json&origin=*`;
+          const url = `https://${lang}.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrlimit=8&prop=pageimages&piprop=thumbnail&pithumbsize=700&format=json&origin=*`;
           const res = await fetch(url);
           if (!res.ok) continue;
           const data = await res.json();
           const pages = Object.values(data?.query?.pages || {}).sort((a, b) => a.index - b.index);
           for (const p of pages) {
             const src = p.thumbnail?.source;
-            if (src && !usadas.has(src)) return src;
+            if (src && !usadas.has(claveImagen(src))) return src;
           }
         } catch {}
       }
@@ -109,7 +119,7 @@
 
     async function buscarWikimediaCommons(query, usadas) {
       try {
-        const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(query + " filetype:bitmap")}&gsrlimit=8&prop=imageinfo&iiprop=url|mime&iiurlwidth=700&format=json&origin=*`;
+        const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(query + " filetype:bitmap")}&gsrlimit=10&prop=imageinfo&iiprop=url|mime&iiurlwidth=700&format=json&origin=*`;
         const res = await fetch(url);
         if (!res.ok) return null;
         const data = await res.json();
@@ -117,21 +127,19 @@
         for (const p of pages) {
           const info = p.imageinfo?.[0];
           const src = info?.thumburl || info?.url;
-          if (src && !usadas.has(src) && !/\.svg($|\?)/i.test(src)) return src;
+          if (src && !usadas.has(claveImagen(src)) && !/\.svg($|\?)/i.test(src)) return src;
         }
       } catch {}
       return null;
     }
 
-    async function resolverIlustracion(query, tituloBase, usadas) {
+    async function resolverRespaldo(query, tituloBase, usadas) {
       const palabraClave = (tituloBase || "").split(":")[0].trim();
-      const intentos = [query, palabraClave, `${palabraClave} painting`, "avant garde art painting"];
+      const intentos = [query, palabraClave, `${palabraClave} arte`, `${palabraClave} painting`, "avant garde art painting"];
 
       for (const q of intentos) {
         if (!q) continue;
-        let src = await buscarWikiSummary(q, usadas);
-        if (src) return src;
-        src = await buscarWikiSearch(q, usadas);
+        let src = await buscarWikiSearch(q, usadas);
         if (src) return src;
         src = await buscarWikimediaCommons(q, usadas);
         if (src) return src;
@@ -151,18 +159,34 @@
         { query: e.corriente, caption: e.corriente }
       ];
       const usadas = new Set();
+      const resultados = new Array(imgs.length).fill(null);
 
+      // Pasada 1: reservar coincidencias exactas de Wikipedia primero
       for (let i = 0; i < imgs.length; i++) {
-        const item = imgs[i];
-        const el = document.getElementById(`img-${i}`);
-        if (!el) continue;
-        const src = await resolverIlustracion(item.query, e.titulo, usadas);
+        const src = await buscarWikiSummary(imgs[i].query, usadas);
         if (src) {
-          usadas.add(src);
-          el.onerror = () => { el.src = laminaTipografica(e.titulo.split(":")[0], item.caption); };
-          el.src = src;
-        } else {
-          el.src = laminaTipografica(e.titulo.split(":")[0], item.caption);
+          resultados[i] = src;
+          usadas.add(claveImagen(src));
+        }
+      }
+
+      // Pasada 2: buscar alternativas únicas para los espacios que faltaron
+      for (let i = 0; i < imgs.length; i++) {
+        if (!resultados[i]) {
+          const src = await resolverRespaldo(imgs[i].query, e.titulo, usadas);
+          if (src) {
+            resultados[i] = src;
+            usadas.add(claveImagen(src));
+          }
+        }
+        const el = document.getElementById(`img-${i}`);
+        if (el) {
+          if (resultados[i]) {
+            el.onerror = () => { el.src = laminaTipografica(e.titulo.split(":")[0], imgs[i].caption); };
+            el.src = resultados[i];
+          } else {
+            el.src = laminaTipografica(e.titulo.split(":")[0], imgs[i].caption);
+          }
         }
       }
     }
