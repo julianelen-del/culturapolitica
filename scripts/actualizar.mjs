@@ -65,6 +65,10 @@ Responde EXCLUSIVAMENTE con un JSON válido con esta estructura exacta:
   "historicoSocial": "Párrafo detallado (120-160 palabras) con contexto histórico, crisis políticas y condiciones sociales.",
   "teorico": "Párrafo detallado (120-160 palabras) con manifiestos, postulados filosóficos y rupturas formales.",
   "obrasClave": "Lista comentada de 3 o 4 obras pictóricas o libros fundamentales con autor y año.",
+  "citasYCuriosidades": [
+    { "tipo": "Cita", "texto": "Cita textual célebre de un manifiesto o protagonista del movimiento.", "fuente": "Autor y año o texto" },
+    { "tipo": "Curiosidad", "texto": "Anécdota histórica llamativa, escándalo de estreno, detalle curioso de alguna obra o dato poco conocido.", "fuente": "Contexto breve" }
+  ],
   "referencias": {
     "cine": "1 o 2 películas vinculadas con director y año.",
     "libros": "1 o 2 libros de ensayo, manifiestos o novelas clave.",
@@ -90,6 +94,10 @@ Responde EXCLUSIVAMENTE con un JSON válido con esta estructura exacta:
   "historicoSocial": "Párrafo académico (120-160 palabras) explicando condiciones socioeconómicas, tensiones geopolíticas o crisis estatales.",
   "teorico": "Párrafo analítico (120-160 palabras) explicando referentes ideológicos, documentos doctrinales, lógica estratégica y desenlace.",
   "documentos": "Lista de 2 o 3 manifiestos, comunicados, textos teóricos o procesos judiciales clave.",
+  "citasYCuriosidades": [
+    { "tipo": "Cita", "texto": "Cita documental histórica relevante (de un texto doctrinal, testimonio judicial o análisis de un pensador contemporáneo al hecho), con enfoque estrictamente histórico.", "fuente": "Autor, documento o proceso y año" },
+    { "tipo": "Curiosidad", "texto": "Dato singular histórico, paradoja política, detalle de inteligencia/investigación o hecho poco conocido de la época.", "fuente": "Contexto histórico" }
+  ],
   "referencias": {
     "cine": "1 o 2 películas o documentales reconocidos que analicen el fenómeno.",
     "libros": "1 o 2 libros de historia, sociología o novelas vinculadas.",
