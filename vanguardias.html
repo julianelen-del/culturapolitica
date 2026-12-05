@@ -26,7 +26,7 @@
     .subtitle { font-style: italic; font-size: 1.15rem; color: var(--muted); margin-bottom: 2rem; }
     .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin: 2rem 0; padding: 1.5rem; background: var(--bg); border: 1px solid var(--border); }
     .art-card { text-align: center; }
-    .art-card img { width: 100%; height: 230px; object-fit: cover; border: 1px solid var(--border); background: #eae4d7; }
+    .art-card img { width: 100%; height: 240px; object-fit: cover; border: 1px solid var(--border); background: #eae4d7; display: block; }
     .art-caption { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; font-style: italic; }
     .section { margin-bottom: 2rem; }
     .section h3 { font-family: system-ui, sans-serif; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-bottom: 1rem; color: var(--accent); }
@@ -57,15 +57,77 @@
     let archivo = [];
     let indiceActual = 0;
 
-    async function obtenerImagenWiki(query) {
+    function laminaTipografica(titulo, sub) {
+      const limpio = (titulo || "Vanguardia").replace(/[<>&"']/g, "").slice(0, 32);
+      const subLimpio = (sub || "Archivo Visual").replace(/[<>&"']/g, "").slice(0, 42);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="500" height="360">
+        <rect width="100%" height="100%" fill="#ebe4d5"/>
+        <rect x="18" y="18" width="464" height="324" fill="none" stroke="#8c2d19" stroke-width="2"/>
+        <rect x="24" y="24" width="452" height="312" fill="none" stroke="#1c1b18" stroke-width="0.6"/>
+        <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#8c2d19" font-family="Georgia, serif" font-size="22" font-weight="bold">${limpio}</text>
+        <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#5c564c" font-family="Georgia, serif" font-size="13" font-style="italic">${subLimpio}</text>
+      </svg>`;
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    }
+
+    async function buscarWikiSummary(query, usadas) {
       for (const lang of ["es", "en"]) {
         try {
           const res = await fetch(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(query)}`);
           if (!res.ok) continue;
           const data = await res.json();
           const img = data.originalimage?.source || data.thumbnail?.source;
-          if (img) return img;
+          if (img && !usadas.has(img)) return img;
         } catch {}
+      }
+      return null;
+    }
+
+    async function buscarWikiSearch(query, usadas) {
+      for (const lang of ["es", "en"]) {
+        try {
+          const url = `https://${lang}.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrlimit=6&prop=pageimages&piprop=thumbnail&pithumbsize=700&format=json&origin=*`;
+          const res = await fetch(url);
+          if (!res.ok) continue;
+          const data = await res.json();
+          const pages = Object.values(data?.query?.pages || {}).sort((a, b) => a.index - b.index);
+          for (const p of pages) {
+            const src = p.thumbnail?.source;
+            if (src && !usadas.has(src)) return src;
+          }
+        } catch {}
+      }
+      return null;
+    }
+
+    async function buscarWikimediaCommons(query, usadas) {
+      try {
+        const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(query + " filetype:bitmap")}&gsrlimit=8&prop=imageinfo&iiprop=url|mime&iiurlwidth=700&format=json&origin=*`;
+        const res = await fetch(url);
+        if (!res.ok) return null;
+        const data = await res.json();
+        const pages = Object.values(data?.query?.pages || {}).sort((a, b) => a.index - b.index);
+        for (const p of pages) {
+          const info = p.imageinfo?.[0];
+          const src = info?.thumburl || info?.url;
+          if (src && !usadas.has(src) && !/\.svg($|\?)/i.test(src)) return src;
+        }
+      } catch {}
+      return null;
+    }
+
+    async function resolverIlustracion(query, tituloBase, usadas) {
+      const palabraClave = (tituloBase || "").split(":")[0].trim();
+      const intentos = [query, palabraClave, `${palabraClave} painting`, "avant garde art painting"];
+
+      for (const q of intentos) {
+        if (!q) continue;
+        let src = await buscarWikiSummary(q, usadas);
+        if (src) return src;
+        src = await buscarWikiSearch(q, usadas);
+        if (src) return src;
+        src = await buscarWikimediaCommons(q, usadas);
+        if (src) return src;
       }
       return null;
     }
@@ -76,11 +138,38 @@
       sel.value = indiceActual;
     }
 
+    async function cargarGaleria(e) {
+      const imgs = e.wikiImgs && e.wikiImgs.length ? e.wikiImgs : [
+        { query: e.titulo, caption: e.titulo },
+        { query: e.corriente, caption: e.corriente }
+      ];
+      const usadas = new Set();
+
+      for (let i = 0; i < imgs.length; i++) {
+        const item = imgs[i];
+        const el = document.getElementById(`img-${i}`);
+        if (!el) continue;
+        const src = await resolverIlustracion(item.query, e.titulo, usadas);
+        if (src) {
+          usadas.add(src);
+          el.onerror = () => { el.src = laminaTipografica(e.titulo.split(":")[0], item.caption); };
+          el.src = src;
+        } else {
+          el.src = laminaTipografica(e.titulo.split(":")[0], item.caption);
+        }
+      }
+    }
+
     function renderizar() {
       const e = archivo[indiceActual];
       document.getElementById("btnPrev").disabled = indiceActual === 0;
       document.getElementById("btnNext").disabled = indiceActual === archivo.length - 1;
       document.getElementById("entrySelect").value = indiceActual;
+
+      const imgs = e.wikiImgs && e.wikiImgs.length ? e.wikiImgs : [
+        { query: e.titulo, caption: e.titulo },
+        { query: e.corriente, caption: e.corriente }
+      ];
 
       document.getElementById("content").innerHTML = `
         <article>
@@ -89,9 +178,9 @@
           <p class="subtitle">${e.subtitulo}</p>
 
           <div class="gallery">
-            ${(e.wikiImgs || []).map((img, i) => `
+            ${imgs.map((img, i) => `
               <div class="art-card">
-                <img id="img-${i}" alt="${img.caption}" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='100%25' height='100%25' fill='%23eae4d7'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%236b665c' font-family='serif' font-size='13'%3ECargando imagen...%3C/text%3E%3C/svg%3E">
+                <img id="img-${i}" alt="${img.caption}" src="${laminaTipografica(e.titulo.split(":")[0], "Buscando ilustración...")}">
                 <div class="art-caption">${img.caption}</div>
               </div>
             `).join("")}
@@ -111,11 +200,7 @@
         </article>
       `;
 
-      (e.wikiImgs || []).forEach(async (item, i) => {
-        const src = await obtenerImagenWiki(item.query);
-        const el = document.getElementById(`img-${i}`);
-        if (el) el.src = src || "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='100%25' height='100%25' fill='%23eae4d7'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%236b665c' font-family='serif' font-size='12'%3ESin imagen disponible%3C/text%3E%3C/svg%3E";
-      });
+      cargarGaleria(e);
     }
 
     function cambiarEntrada(delta) {
@@ -132,7 +217,7 @@
       .then(r => r.json())
       .then(data => {
         archivo = data;
-        indiceActual = archivo.length - 1; // Muestra la más reciente
+        indiceActual = archivo.length - 1;
         actualizarSelector();
         renderizar();
       })
