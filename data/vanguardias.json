@@ -1,1 +1,20 @@
-
+[
+  {
+    "fecha": "Base-01",
+    "corriente": "Vanguardia Histórica · 1916–1924",
+    "titulo": "Dadaísmo: La revuelta contra la razón burguesa",
+    "subtitulo": "Zúrich, Berlín, París: cuando el absurdo fue la única respuesta cuerda ante la guerra.",
+    "wikiImgs": [
+      { "query": "Dadaísmo", "caption": "Cabaret Voltaire / Arte Dadaísta" },
+      { "query": "La fuente (Duchamp)", "caption": "Marcel Duchamp — Ready-made y ruptura institucional" }
+    ],
+    "historicoSocial": "Nacido en 1916 en el Cabaret Voltaire de Zúrich durante la Primera Guerra Mundial, el dadaísmo surge del trauma ante la carnicería industrial de las trincheras. Una generación entera percibió que la 'alta cultura' y la razón ilustrada europeas habían desembocado en destrucción masiva.",
+    "teorico": "Más que un estilo estético, Dadá se propuso ser un 'anti-arte'. Rechazaba la belleza armónica y el mercado del arte mediante el azar, el collage fotográfico y el ready-made, cuestionando que una obra dependa de la destreza técnica y no del gesto conceptual.",
+    "obrasClave": "La fuente (Marcel Duchamp, 1917); Poemas fonéticos 'Karawane' (Hugo Ball, 1916); Siete manifiestos Dadá (Tristan Tzara).",
+    "referencias": {
+      "cine": "Entr'acte (René Clair, 1924) y Anémic Cinéma (Marcel Duchamp, 1926).",
+      "libros": "Manifiestos del dadaísmo (Tristan Tzara) y La huida del tiempo (Hugo Ball).",
+      "musica": "Remain in Light (Talking Heads, 1980) — 'I Zimbra' adapta versos fonéticos de Hugo Ball."
+    }
+  }
+]
