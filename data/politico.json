@@ -1,1 +1,21 @@
-
+[
+  {
+    "fecha": "Base-01",
+    "espectro": "Extrema Izquierda · Guerrilla Urbana",
+    "periodo": "1970–1998 · Alemania Occidental",
+    "titulo": "Fracción del Ejército Rojo (RAF / Baader-Meinhof)",
+    "subtitulo": "La radicalización generacional frente al pasado nazi no depurado y la Guerra Fría.",
+    "wikiImgs": [
+      { "query": "Fracción del Ejército Rojo", "caption": "Archivo histórico: Fracción del Ejército Rojo (RAF)" },
+      { "query": "Ulrike Meinhof", "caption": "Ulrike Meinhof — Periodista y cofundadora ideológica" }
+    ],
+    "historicoSocial": "Surgió tras el declive del movimiento estudiantil alemán de finales de los años 60. Una generación de jóvenes denunciaba la presencia de exfuncionarios del régimen nazi en las instituciones de la RFA y condenaba el apoyo alemán a la guerra de Vietnam.",
+    "teorico": "La RAF adoptó la teoría de la guerrilla urbana de Carlos Marighella y el antiimperialismo militante, sosteniendo que la violencia provocaría una respuesta autoritaria estatal que despertaría una insurrección. En la práctica, el Otoño Alemán de 1977 provocó el aislamiento social total del grupo.",
+    "documentos": "El concepto de guerrilla urbana (Ulrike Meinhof, 1971); Declaración de disolución (1998).",
+    "referencias": {
+      "cine": "El complejo Baader Meinhof (Uli Edel, 2008) y Alemania en otoño (1978).",
+      "libros": "El honor perdido de Katharina Blum (Heinrich Böll, 1974) y Baader-Meinhof (Stefan Aust).",
+      "musica": "Monarchie und Alltag (Fehlfarben, 1980) y la escena post-punk alemana."
+    }
+  }
+]
