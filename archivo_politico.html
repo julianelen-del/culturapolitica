@@ -31,6 +31,13 @@
     .doc-caption { font-family: monospace; font-size: 0.78rem; color: var(--muted); margin-top: 0.5rem; }
     .section { margin-bottom: 2rem; }
     .section h3 { font-family: monospace; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-bottom: 0.9rem; }
+
+    .notas-lista { display: flex; flex-direction: column; gap: 0.9rem; }
+    .nota-item { background: #141619; border: 1px solid var(--border); border-left: 3px solid var(--accent); padding: 1rem 1.2rem; border-radius: 4px; }
+    .nota-tipo { font-family: monospace; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.3rem; }
+    .nota-texto.cita { font-style: italic; color: #f1f3f4; }
+    .nota-fuente { font-family: monospace; font-size: 0.78rem; color: var(--muted); margin-top: 0.45rem; }
+
     .cultural-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
     .ref-card { background: #141619; border: 1px solid var(--border); padding: 1rem; border-radius: 4px; font-size: 0.9rem; }
     .ref-card strong { display: block; font-family: monospace; font-size: 0.78rem; color: var(--accent); margin-bottom: 0.4rem; }
@@ -161,6 +168,27 @@
       }
     }
 
+    function renderizarNotas(e) {
+      if (!Array.isArray(e.citasYCuriosidades) || e.citasYCuriosidades.length === 0) return "";
+      return `
+        <div class="section">
+          <h3>Citas Documentales y Datos Singulares</h3>
+          <div class="notas-lista">
+            ${e.citasYCuriosidades.map(n => {
+              const esCita = (n.tipo || "").toLowerCase().includes("cita");
+              return `
+                <div class="nota-item">
+                  <div class="nota-tipo">[ ${n.tipo || "REGISTRO"} ]</div>
+                  <div class="nota-texto ${esCita ? "cita" : ""}">${esCita ? `“${n.texto}”` : n.texto}</div>
+                  ${n.fuente ? `<div class="nota-fuente">— ${n.fuente}</div>` : ""}
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    }
+
     function renderizar() {
       const e = archivo[indiceActual];
       document.getElementById("btnPrev").disabled = indiceActual === 0;
@@ -194,6 +222,7 @@
           <div class="section"><h3>Contexto Histórico y Social</h3><p>${e.historicoSocial}</p></div>
           <div class="section"><h3>Ideología y Marco Teórico</h3><p>${e.teorico}</p></div>
           <div class="section"><h3>Documentos y Fuentes Clave</h3><p>${e.documentos}</p></div>
+          ${renderizarNotas(e)}
           <div class="section">
             <h3>Ecos Culturales y Obra Vinculada</h3>
             <div class="cultural-grid">
