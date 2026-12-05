@@ -5,8 +5,14 @@
     "titulo": "Dadaísmo: La revuelta contra la razón burguesa",
     "subtitulo": "Zúrich, Berlín, París: cuando el absurdo fue la única respuesta cuerda ante la guerra.",
     "wikiImgs": [
-      { "query": "Dadaísmo", "caption": "Cabaret Voltaire / Arte Dadaísta" },
-      { "query": "La fuente (Duchamp)", "caption": "Marcel Duchamp — Ready-made y ruptura institucional" }
+      {
+        "query": "Dadaísmo",
+        "caption": "Cabaret Voltaire / Arte Dadaísta"
+      },
+      {
+        "query": "La fuente (Duchamp)",
+        "caption": "Marcel Duchamp — Ready-made y ruptura institucional"
+      }
     ],
     "historicoSocial": "Nacido en 1916 en el Cabaret Voltaire de Zúrich durante la Primera Guerra Mundial, el dadaísmo surge del trauma ante la carnicería industrial de las trincheras. Una generación entera percibió que la 'alta cultura' y la razón ilustrada europeas habían desembocado en destrucción masiva.",
     "teorico": "Más que un estilo estético, Dadá se propuso ser un 'anti-arte'. Rechazaba la belleza armónica y el mercado del arte mediante el azar, el collage fotográfico y el ready-made, cuestionando que una obra dependa de la destreza técnica y no del gesto conceptual.",
@@ -16,5 +22,29 @@
       "libros": "Manifiestos del dadaísmo (Tristan Tzara) y La huida del tiempo (Hugo Ball).",
       "musica": "Remain in Light (Talking Heads, 1980) — 'I Zimbra' adapta versos fonéticos de Hugo Ball."
     }
+  },
+  {
+    "corriente": "Vanguardia histórica · 1922–1927",
+    "titulo": "Estridentismo: La metralla lírica de la modernidad mexicana",
+    "subtitulo": "El vértigo de la máquina, la velocidad urbana y la demolición del pasado academizante en el México postrevolucionario.",
+    "wikiImgs": [
+      {
+        "query": "Estridentismo",
+        "caption": "Manifiesto y carteles del movimiento estridentista en México."
+      },
+      {
+        "query": "Arqueles Vela",
+        "caption": "Arqueles Vela, autor de El café de nadie, novela clave del estridentismo."
+      }
+    ],
+    "historicoSocial": "Surgido en la Ciudad de México en diciembre de 1921 con la publicación del manifiesto 'Actual. Número 1' redactado por Manuel Maples Arce, el Estridentismo floreció en un contexto de efervescencia social y política tras la Revolución Mexicana. El país transitaba hacia la reconstrucción nacional bajo la promesa de la modernización industrial, la urbanización acelerada y la educación vasconcelista. Los estridentistas —jóvenes poetas y artistas radicalizados— encontraron en este escenario de cambio un terreno fértil para sacudir las estructuras burguesas y el conservadurismo cultural. Con el apoyo de gobernadores progresistas como Heriberto Jara en Veracruz, transformaron la ciudad portuaria en 'Stridentópolis', un efímero laboratorio estético donde la vanguardia dialogó directamente con la política radical, la clase obrera y la fascinación por el maquinismo global.",
+    "teorico": "El estridentismo amalgamó influencias del futurismo italiano, el ultraísmo español y el cubismo, pero dotándolas de una identidad criolla y urgencia social. Su poética celebró los rascacielos, los motores, los tranvías, el telégrafo y la radio como los nuevos bloques constructivos de la sensibilidad moderna. Rechazaron tajantemente el criollismo bucólico, el indigenismo folclorizador y el modernismo rubendariano por considerarlos anacrónicos. Formalmente, los estridentistas experimentaron con la tipografía en libertad, la supresión de los signos de puntuación tradicionales, el caligrama y las metáforas audaces basadas en la simultaneidad y el movimiento. Sus manifiestos operaban como proclamas de guerra estética, exigiendo la demolición de las academias y la integración del arte a la vida productiva de la nueva era industrial.",
+    "obrasClave": "1. 'Andamios interiores' de Manuel Maples Arce (1922), poemario fundacional que introduce la estética urbana. \n2. 'El café de nadie' de Arqueles Vela (1926), nouvelle vanguardista que subvierte la narrativa tradicional. \n3. 'Urbe. Super-superficie' de Manuel Maples Arce (1924), canto épico a la metrópoli moderna. \n4. Grabados y óleos de Germán Cueto, pionero de la escultura abstracta y de vanguardia en México.",
+    "referencias": {
+      "cine": "Redes (Fred Zinnemann y Emilio Gómez Muriel, 1936) y El automóvil gris (Enrique Rosas, 1919).",
+      "libros": "Antología del estridentismo (Luis Mario Schneider, ed.) y El movimiento estridentista (Kenneth Adams).",
+      "musica": "¡Hórrale! (Composiciones e influencias nacionalistas-mecanicistas de Carlos Chávez)."
+    },
+    "fecha": "2026-12-05"
   }
 ]

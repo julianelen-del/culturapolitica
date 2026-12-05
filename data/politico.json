@@ -6,8 +6,14 @@
     "titulo": "Fracción del Ejército Rojo (RAF / Baader-Meinhof)",
     "subtitulo": "La radicalización generacional frente al pasado nazi no depurado y la Guerra Fría.",
     "wikiImgs": [
-      { "query": "Fracción del Ejército Rojo", "caption": "Archivo histórico: Fracción del Ejército Rojo (RAF)" },
-      { "query": "Ulrike Meinhof", "caption": "Ulrike Meinhof — Periodista y cofundadora ideológica" }
+      {
+        "query": "Fracción del Ejército Rojo",
+        "caption": "Archivo histórico: Fracción del Ejército Rojo (RAF)"
+      },
+      {
+        "query": "Ulrike Meinhof",
+        "caption": "Ulrike Meinhof — Periodista y cofundadora ideológica"
+      }
     ],
     "historicoSocial": "Surgió tras el declive del movimiento estudiantil alemán de finales de los años 60. Una generación de jóvenes denunciaba la presencia de exfuncionarios del régimen nazi en las instituciones de la RFA y condenaba el apoyo alemán a la guerra de Vietnam.",
     "teorico": "La RAF adoptó la teoría de la guerrilla urbana de Carlos Marighella y el antiimperialismo militante, sosteniendo que la violencia provocaría una respuesta autoritaria estatal que despertaría una insurrección. En la práctica, el Otoño Alemán de 1977 provocó el aislamiento social total del grupo.",
@@ -17,5 +23,34 @@
       "libros": "El honor perdido de Katharina Blum (Heinrich Böll, 1974) y Baader-Meinhof (Stefan Aust).",
       "musica": "Monarchie und Alltag (Fehlfarben, 1980) y la escena post-punk alemana."
     }
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo-Maoísmo",
+    "periodo": "1980 - 1992 (principal fase de actividad armada) · Perú",
+    "titulo": "Partido Comunista del Perú en el Sendero Luminoso de José Carlos Mariátegui",
+    "subtitulo": "Organización político-militar de inspiración maoísta responsable de una de las violencias más destructivas de la historia contemporánea andina.",
+    "wikiImgs": [
+      {
+        "query": "Sendero Luminoso",
+        "caption": "Acciones armadas y despliegue del PCP-SL en zonas rurales del Perú."
+      },
+      {
+        "query": "Abimael Guzmán",
+        "caption": "Abimael Guzmán, líder y principal ideólogo de la organización bajo el autodenominado 'Pensamiento Gonzalo'."
+      }
+    ],
+    "historicoSocial": "El surgimiento de Sendero Luminoso se inscribe en la profunda crisis estructural del Estado peruano a finales de la década de 1970, caracterizada por la exclusión socioeconómica crónica del campesinado indígena andino, el fracaso relativo de las reformas agrarias previas y el debilitamiento de la legitimidad institucional tras el gobierno militar. En este contexto de marginación periférica, la Universidad Nacional de San Cristóbal de Huamanga, en Ayacucho, funcionó como el epicentro incubador donde una intelectualidad radicalizada, encabezada por Abimael Guzmán, reinterpretó el marxismo-leninismo a través del prisma del maoísmo chino. La organización capitalizó el descontento rural frente a la negligencia estatal, estableciendo bases de apoyo mediante la coacción ideológica, la violencia punitiva selectiva contra autoridades locales y la promesa de un orden radicalmente igualitario fundado en la llamada 'guerra popular prolongada'.",
+    "teorico": "Doctrinalmente, Sendero Luminoso articuló el 'Pensamiento Gonzalo', una síntesis dogmática que elevaba el pensamiento de Mao Tse-tung a una etapa superior del marxismo, enfatizando la primacía absoluta de la violencia revolucionaria y la militarización del partido. Su estrategia se estructuró en fases de cerco del campo a la ciudad, utilizando tácticas de terror sistemático para desarticular el tejido social democrático, aniquilar a la izquierda legal y provocar una respuesta represiva indiscriminada del Estado que radicalizara a la población. El desenlace histórico de la organización comenzó a fraguarse con la Operación Victoria en septiembre de 1992, que culminó con la captura de Guzmán y la cúpula central por el Grupo Especial de Inteligencia (GEIN), lo que precipitó el colapso operativo del aparato central y su posterior fragmentación en facciones remanentes narcoterroristas en el Valle de los Ríos Apurímac, Ene y Mantaro (VRAEM).",
+    "documentos": [
+      "Desarrollemos la Guerra Popular (1980)",
+      "¡Dar la vida por el Partido! (1982)",
+      "Informe Final de la Comisión de la Verdad y Reconciliación - CVR (2003)"
+    ],
+    "referencias": {
+      "cine": "La boca del lobo (1988) dirigida por Francisco Lombardi; Rosa Chumbe (2017) de Jonatan Relayze.",
+      "libros": "La hora azul de Alonso Cueto (2005); Muerte en el Pentagonito de Ricardo Uceda (2004).",
+      "musica": "Canciones y testimonios de la época recopilados en producciones sobre la memoria colectiva andina."
+    },
+    "fecha": "2026-12-05"
   }
 ]
