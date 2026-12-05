@@ -30,6 +30,13 @@
     .art-caption { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; font-style: italic; }
     .section { margin-bottom: 2rem; }
     .section h3 { font-family: system-ui, sans-serif; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-bottom: 1rem; color: var(--accent); }
+
+    .notas-lista { display: flex; flex-direction: column; gap: 1rem; }
+    .nota-item { background: #fbf9f4; border: 1px solid var(--border); border-left: 4px solid var(--accent); padding: 1rem 1.2rem; }
+    .nota-tipo { font-family: system-ui, sans-serif; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: 0.3rem; }
+    .nota-texto.cita { font-style: italic; font-size: 1.04rem; }
+    .nota-fuente { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
+
     .constellation { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 1rem; }
     .ref-box { background: var(--bg); padding: 1rem; border-left: 3px solid var(--accent); font-size: 0.92rem; }
     .ref-box strong { display: block; font-family: system-ui, sans-serif; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.3rem; color: var(--muted); }
@@ -160,6 +167,27 @@
       }
     }
 
+    function renderizarNotas(e) {
+      if (!Array.isArray(e.citasYCuriosidades) || e.citasYCuriosidades.length === 0) return "";
+      return `
+        <div class="section">
+          <h3>Citas y Curiosidades</h3>
+          <div class="notas-lista">
+            ${e.citasYCuriosidades.map(n => {
+              const esCita = (n.tipo || "").toLowerCase().includes("cita");
+              return `
+                <div class="nota-item">
+                  <div class="nota-tipo">${n.tipo || "Nota"}</div>
+                  <div class="nota-texto ${esCita ? "cita" : ""}">${esCita ? `“${n.texto}”` : n.texto}</div>
+                  ${n.fuente ? `<div class="nota-fuente">— ${n.fuente}</div>` : ""}
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    }
+
     function renderizar() {
       const e = archivo[indiceActual];
       document.getElementById("btnPrev").disabled = indiceActual === 0;
@@ -189,6 +217,7 @@
           <div class="section"><h3>Contexto Histórico y Social</h3><p>${e.historicoSocial}</p></div>
           <div class="section"><h3>Marco Teórico y Estético</h3><p>${e.teorico}</p></div>
           <div class="section"><h3>Obras y Libros Clave</h3><p>${e.obrasClave}</p></div>
+          ${renderizarNotas(e)}
           <div class="section">
             <h3>Constelación Cultural</h3>
             <div class="constellation">
