@@ -46,5 +46,41 @@
       "musica": "¡Hórrale! (Composiciones e influencias nacionalistas-mecanicistas de Carlos Chávez)."
     },
     "fecha": "2026-12-05"
+  },
+  {
+    "corriente": "Vanguardia japonesa · 1954–1972",
+    "titulo": "Gutai: La urgencia material del gesto corporal",
+    "subtitulo": "La disolución de los límites entre el cuerpo, la materia y el lienzo tras las cenizas imperiales",
+    "wikiImgs": [
+      {
+        "query": "Gutai",
+        "caption": "Acciones y pinturas performáticas del grupo Gutai al aire libre."
+      },
+      {
+        "query": "Saburo Murakami",
+        "caption": "Saburo Murakami atravesando pantallas de papel, icono de la acción corporal."
+      }
+    ],
+    "historicoSocial": "Fundado en Ashiya en 1954 por Jiro Yoshihara en colaboración con artistas jóvenes, el movimiento Gutai surge en el Japón de la posguerra, marcado profundamente por el trauma atómico, la desilusión imperial y la ocupación estadounidense. En este clima de reconstrucción material y moral, los creadores sintieron que el arte tradicional japonés y las corrientes occidentales importadas ya no respondían a la urgencia de su presente histórico. Rechazaron categóricamente el academicismo y el comercialismo imperantes, buscando un lenguaje radical que conectara directamente con la visceralidad de la existencia. Lejos de los salones burgueses, el grupo trasladó la creación artística a parques, bosques y espacios públicos, convirtiendo la calle en un laboratorio de experimentación donde la libertad creativa se erigía como la única respuesta posible frente a la destrucción sistemática provocada por el conflicto bélico.",
+    "teorico": "El nombre Gutai significa literalmente 'encarnación' o 'concreción'. Su manifiesto, redactado por Yoshihara en 1956, proclamaba que el arte Gutai no altera la materia, sino que la 'presenta' viva y autónoma, estableciendo un diálogo directo entre el cuerpo humano y sustancias como el lodo, el agua, el hierro, la luz y la pólvora. Influenciados indirectamente por el expresionismo abstracto norteamericano, los gutaistas llevaron el concepto de la acción pictórica a sus últimas consecuencias mediante el performatismo y el arte de acción. Para ellos, el valor residía en el proceso físico del gesto —pintar con los pies, arrojarse contra lienzos de papel o detonar explosivos—, anticipando el *happening*, el *body art* y el arte conceptual occidental. La obra dejaba de ser un objeto contemplativo para convertirse en el registro físico de un acontecimiento irrepetible.",
+    "obrasClave": "1. 'Pasando a través' (1956) de Saburo Murakami, donde el artista rompía con su propio cuerpo múltiples bastidores de papel kraft. 2. 'Pintura desafiante al lodo' (1955) de Kazuo Shiraga, en la cual el pintor se revolcaba semidesnudo sobre arcilla fresca usando exclusivamente sus pies. 3. 'Obra (Agua)' (1955) de Shozo Shimamoto, consistente en disparar cañones cargados de pintura directamente al lienzo.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "No cambiamos el material. El arte Gutai se manifiesta cuando el material cobra vida propia a través de nuestra acción.",
+        "fuente": "Jiro Yoshihara, Manifiesto Gutai (1956)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Para su exposición al aire libre de 1955, el grupo colgó una gigantesca sirena de niebla y telas suspendidas entre los árboles que emitían sonidos extraños, aterrorizando a los transeúntes locales que pensaban que los ataques aéreos habían regresado.",
+        "fuente": "Crónica de las exposiciones experimentales de Ashiya"
+      }
+    ],
+    "referencias": {
+      "cine": "Documentales sobre el movimiento y registros fílmicos restaurados de las performances de la colección de la Fundación Gutai.",
+      "libros": "'Gutai: Decentering Modernism' de Ming Tiampo (2011) y 'Contemporary Japanese Art' de Alexandra Munroe.",
+      "musica": "Composiciones experimentales de música concreta y ruido de la época vinculadas al grupo de vanguardia musical japonés Sōgetsu."
+    },
+    "fecha": "2026-12-06"
   }
 ]

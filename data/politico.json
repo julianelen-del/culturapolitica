@@ -52,5 +52,42 @@
       "musica": "Canciones y testimonios de la época recopilados en producciones sobre la memoria colectiva andina."
     },
     "fecha": "2026-12-05"
+  },
+  {
+    "espectro": "Extrema Derecha · Neofascismo y Terrorismo Blanco",
+    "periodo": "1956 - 1973 · Italia",
+    "titulo": "Ordine Nuovo",
+    "subtitulo": "Vanguardia neofascista italiana de carácter tradicionalista y revolucionario que teorizó la estrategia de la tensión y la infiltración institucional.",
+    "wikiImgs": [
+      {
+        "query": "Ordine Nuovo",
+        "caption": "Emblema y militancia del movimento político y armado neofascista."
+      },
+      {
+        "query": "Pino Rauti",
+        "caption": "Giorgio Almirante y exponentes de la derecha radical italiana."
+      }
+    ],
+    "historicoSocial": "El surgimiento de Ordine Nuovo se inscribe en la compleja posguerra italiana y el contexto de la Guerra Fría, marcado por el anticomunismo visceral y la inestabilidad política de la República surgida de la Resistencia. En un escenario donde el Partido Comunista Italiano (PCI) constituía la mayor fuerza de izquierda en Occidente, sectores radicalizados de la derecha sintieron que las instituciones liberales y el partido conservador (Democracia Cristiana) eran incapaces de contener el avance marxista. La desilusión con el moderantismo del Movimiento Social Italiano (MSI) y la persistencia de estructuras estatales dispuestas a utilizar la guerra sucia para bloquear cualquier alternativa de izquierda crearon el caldo de cultivo idóneo para la acción directa, la clandestinidad y la violencia paramilitar bajo la premisa de la defensa occidental.",
+    "teorico": "Doctrinalmente, el grupo se nutrió del pensamiento de Julius Evola, rechazando el fascismo histórico de corte populista o modernizador en favor de un tradicionalismo radical, elitista y antimoderno. Su fundador, Pino Rauti, y posteriormente figuras como Clemente Graziani, articularon la teoría de la 'agresión permanente' y la infiltración en las estructuras del Estado. La organización operaba bajo el principio de la guerra política integral, combinando la fachada legal con el proselitismo cultural y la preparación para la lucha armada. Su estrategia se articuló con los sectores desviados de los servicios de inteligencia italianos y la OTAN dentro de la llamada 'estrategia de la tensión', buscando generar atentados de falsa bandera que justificaran un golpe de Estado autoritario. Fue formalmente disuelta en 1973 por decreto ministerial tras comprobarse su naturaleza subversiva.",
+    "documentos": "Manifiesto ideológico del Centro Studi Ordine Nuovo (1956); Documentos internos sobre la guerra revolucionaria (1968); Sentencias del Tribunal de Roma sobre los atentados de la Plaza Fontana (1969).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "No somos demócratas; somos antiliberales, antifascistas en el sentido convencional y, sobre todo, enemigos acérrimos del mundo moderno y su ideología igualitaria.",
+        "fuente": "Pino Rauti, escritos teóricos del Centro Studi Ordine Nuovo, 1957"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A pesar de su retórica radicalmente anticapitalista inspirada en Evola, investigaciones judiciales posteriores revelaron amplios canales de financiación y coordinación logística con aparatos de inteligencia militares y redes anticomunistas internacionales durante los años más álgidos de la Guerra Fría en Europa.",
+        "fuente": "Comisiones Parlamentarias de Encuesta sobre el Terrorismo en Italia"
+      }
+    ],
+    "referencias": {
+      "cine": "La meglio gioventù (Marco Tullio Giordana, 2003) y Piazza Fontana: The Italian Conspiracy (Marco Tullio Giordana, 2012).",
+      "libros": "Franco Ferraresi, 'Threats to Democracy: The Radical Right in Italy after the War', y Aldo Giannuli, 'Bombe a inchiostro'.",
+      "musica": "Canciones de protesta y repertorio político de la época, junto con los análisis sonoros documentales sobre los años de plomo en Italia."
+    },
+    "fecha": "2026-12-06"
   }
 ]
