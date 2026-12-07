@@ -82,5 +82,41 @@
       "musica": "Composiciones experimentales de música concreta y ruido de la época vinculadas al grupo de vanguardia musical japonés Sōgetsu."
     },
     "fecha": "2026-12-06"
+  },
+  {
+    "corriente": "Vanguardia literaria y artística · 1957–1972",
+    "titulo": "Internacional Situacionista: La arquitectura del instante y la guerrilla urbana del deseo",
+    "subtitulo": "La disolución del arte en la vida cotidiana a través de la psicogeografía y la deriva urbana",
+    "wikiImgs": [
+      {
+        "query": "Internacional Situacionista",
+        "caption": "Documentación y publicaciones del movimiento situacionista."
+      },
+      {
+        "query": "Guy Debord",
+        "caption": "Guy Debord, principal teórico y cofundador de la Internacional Situacionista."
+      }
+    ],
+    "historicoSocial": "Nacida en Cosio d'Arroscia en 1957 tras la fusión de la Internacional Letrista, el Movimiento para una Bauhaus Imaginista y el Comité Psicogeográfico de Londres, la Internacional Situacionista emergió en el corazón de la Europa de la posguerra. En plena ebullición del capitalismo de consumo fordista, la tecnocracia y la sociedad del bienestar alienante, los situacionistas diagnosticaron que la cultura burguesa había mercantilizado la experiencia humana. Frente a la reconstrucción europea y el dogma estalinista de la época, el movimiento articuló una crítica radical contra la pasividad del espectador moderno. Esta tensión alcanzó su cénit sociopolítico durante las revueltas de mayo de 1968 en París, donde sus consignas gráficas y teóricas sobre las paredes universitarias y fábricas ocupadas galvanizaron el espíritu insurreccional de estudiantes y obreros contra el Estado y la alienación del trabajo.",
+    "teorico": "El armazón teórico de la Internacional Situacionista descansaba en la superación definitiva del arte autónomo. En lugar de producir objetos museificables, propusieron la 'construcción de situaciones': momentos concretos de la vida cotidianamente transformados en una aventura colectiva y liberadora. Para subvertir la planificación urbana capitalista, inventaron la 'psicogeografía', el estudio de los efectos del entorno geográfico sobre las emociones y comportamientos humanos, practicada a través de la 'deriva' (un recorrido sin rumbo prefijado por la ciudad). Asimismo, acuñaron el concepto de 'detournement' (desvío), la apropiación y alteración subversiva de elementos artísticos, publicitarios o ideológicos preexistentes para vaciarlos de su sentido original y ponerlos al servicio de la crítica radical. Todo ello convergía en la crítica suprema de Guy Debord contra la 'sociedad del espectáculo', donde la vida real había sido reemplazada por su mera representación mercantil.",
+    "obrasClave": "1. 'Mémoires' (1959) de Guy Debord y Asger Jorn, un libro encuadernado en papel de lija diseñado para destruir los libros adyacentes, compuesto íntegramente por técnicas de détournement. 2. 'The Naked City' (1957) de Guy Debord, un mapa psicogeográfico de París recortado y fragmentado por flechas que redirigen los flujos urbanos del deseo. 3. 'La sociedad del espectáculo' (1967) de Guy Debord, tratado filosófico fundamental que radiografía la colonización capitalista de la conciencia. 4. Las intervenciones pictóricas y 'pinturas modificadas' de Asger Jorn, donde el artista compraba pinturas kitsch en mercadillos para pintar encima monstruos y formas violentas.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El espectáculo no es un conjunto de imágenes, sino una relación social entre personas mediada por imágenes.",
+        "fuente": "Guy Debord, La sociedad del espectáculo, 1967"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "En las revueltas de mayo de 1968 en París, los grafitis situacionistas pintados en los muros del Barrio Latino, como 'Prohibido prohibir' o 'La imaginación al poder', se convirtieron en el lema icónico de toda una generación contestataria mundial.",
+        "fuente": "Mayo del 68 parisino"
+      }
+    ],
+    "referencias": {
+      "cine": "La sociedad del espectáculo (Guy Debord, 1973) y In girum imus nocte et consumimur igni (Guy Debord, 1978).",
+      "libros": "Internacional Situacionista: Antología (Edición de Bernardo Torrent) y Tratado del saber vivir para uso de las jóvenes generaciones (Raoul Vaneigem, 1967).",
+      "musica": "The Situationists (álbum conceptual underground) y composiciones experimentales de la época vinculadas al Letrismo."
+    },
+    "fecha": "2026-12-07"
   }
 ]

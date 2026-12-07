@@ -89,5 +89,46 @@
       "musica": "Canciones de protesta y repertorio político de la época, junto con los análisis sonoros documentales sobre los años de plomo en Italia."
     },
     "fecha": "2026-12-06"
+  },
+  {
+    "espectro": "Extrema Izquierda · Comunismo Libertario / Marxismo-Leninismo",
+    "periodo": "1963–1973 · Uruguay",
+    "titulo": "Movimiento de Liberación Nacional - Tupamaros (MLN-T)",
+    "subtitulo": "Organización guerrillera urbana surgida de la crisis socioeconómica uruguaya para subvertir el orden democrático mediante la acción directa armada.",
+    "wikiImgs": [
+      {
+        "query": "Movimiento de Liberación Nacional-Tupamaros",
+        "caption": "Militantes del MLN-T durante el periodo de actividad clandestina en Montevideo."
+      },
+      {
+        "query": "Raúl Sendic",
+        "caption": "Raúl Sendic Antonaccio, principal fundador y teórico político de la organización."
+      }
+    ],
+    "historicoSocial": "El surgimiento del Movimiento de Liberación Nacional-Tupamaros (MLN-T) se inscribe en la profunda crisis estructural que afectó a Uruguay a finales de la década de 1950 y principios de la de 1960. El agotamiento del modelo de sustitución de importaciones y del Estado de bienestar batllista generó una prolongada recesión económica, alta inflación y una agudización de los conflictos laborales, particularmente en los sectores cañeros y estudiantiles. En este contexto de descontento social y movilización sindical, diversos grupos de izquierda comenzaron a cuestionar la vía electoral, influenciados por el triunfo de la Revolución Cubana y la teoría foquista. El MLN-T se consolidó inicialmente en el norte del país organizando sindicatos rurales antes de trasladar su estrategia al ámbito urbano de Montevideo, aprovechando la infraestructura capitalina para desarrollar una guerrilla de carácter urbano orientada a desestabilizar las instituciones estatales.",
+    "teorico": "Doctrinalmente, los Tupamaros adoptaron una síntesis de marxismo-leninismo y guevarismo adaptada al entorno urbano, popularizando el concepto de 'guerrilla urbana'. Sus documentos fundacionales rechazaban el dogmatismo partidario tradicional, priorizando la 'acción directa' como elemento generador de conciencia revolucionaria y propaganda armada. Su estrategia consistía en debilitar la autoridad del Estado mediante operativos de alto impacto —como asaltos a bancos, secuestros de funcionarios y expropiaciones de armas— para evidenciar la vulnerabilidad gubernamental y provocar una respuesta represiva que radicalizara a la sociedad. No obstante, el repliegue estratégico y la derrota militar sufrida frente a las Fuerzas Armadas uruguayas entre 1972 y 1973 evidenciaron las limitaciones de su enfoque insurreccional. El desenlace culminó con el desmantelamiento operativo de la organización, el encarcelamiento prolongado de sus principales líderes como rehenes de la dictadura militar instaurada en 1973, y su posterior reinserción en la legalidad democrática décadas más tarde a través de la vía electoral.",
+    "documentos": [
+      "Memoria del 33 (1969)",
+      "Documentos Tupamaros (1971)",
+      "Actas del Consejo de Estado y tribunales militares"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La lucha armada es el camino fundamental para la toma del poder, y la violencia revolucionaria es el único medio para destruir el aparato del Estado burgués.",
+        "fuente": "Manifiesto del MLN-Tupamaros, 1969"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante su etapa de mayor auge operativo, el MLN-T implementó una 'cárcel del pueblo' clandestina en el subsuelo de Montevideo y llegó a organizar una red de atención médica paralela y la expropiación de alimentos para repartir en barrios marginados, buscando legitimar sus acciones bajo una fachada de beneficencia popular.",
+        "fuente": "Investigación histórica sobre la guerrilla urbana en el Cono Sur"
+      }
+    ],
+    "referencias": {
+      "cine": "Estado de sitio (Costa-Gavras, 1972) / La noche de 12 años (Brechner, 2018)",
+      "libros": "Actas Tupamaro (María Esther Gilio) / Los rehenes (Eleuterio Fernández Huidobro)",
+      "musica": "A desalambrar (Déficit cero / Daniel Viglietti) / Canciones de la resistencia uruguaya"
+    },
+    "fecha": "2026-12-07"
   }
 ]
