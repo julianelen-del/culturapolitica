@@ -118,5 +118,41 @@
       "musica": "The Situationists (álbum conceptual underground) y composiciones experimentales de la época vinculadas al Letrismo."
     },
     "fecha": "2026-12-07"
+  },
+  {
+    "corriente": "Vanguardia literaria y matemática · 1960–presente",
+    "titulo": "Oulipo: La libertad constreñida por el laberinto de la regla",
+    "subtitulo": "El taller de literatura potencial que demostró cómo la prohibición matemática libera la imaginación creadora.",
+    "wikiImgs": [
+      {
+        "query": "Oulipo",
+        "caption": "Reunión de miembros del Oulipo en la Biblioteca Nacional de Francia."
+      },
+      {
+        "query": "La desaparición (novela)",
+        "caption": "La disparition de Georges Perec, obra cumbre escrita íntegramente sin usar la letra 'e'."
+      }
+    ],
+    "historicoSocial": "Fundado en París en noviembre de 1960 por el escritor Raymond Queneau y el matemático François Le Lionnais, el Oulipo (Ouvroir de littérature potentielle) surge en el seno del Collège 'Pataphysique, en un momento de plena efervescencia estructuralista y de escepticismo frente a la gratuidad del subjetivismo lírico de la posguerra. En plena Guerra Fría y con el auge del estructuralismo francés, estos intelectuales decidieron oponerse tanto al realismo socialista imperante como al espontaneísmo mistificador del surrealismo. Lejos de buscar la inspiración divina o el flujo de conciencia, los oulipianos concibieron la literatura como un artefacto mecánico y combinatorial. Su entorno social y cultural era el de una vanguardia intelectual que desconfiaba del genio romántico y prefería el rigor lúdico, la artesanía y el desafío matemático aplicado a la lengua francesa, convirtiendo la restricción formal en una herramienta de absoluta emancipación estética.",
+    "teorico": "El postulado central del Oulipo rechaza la idea de que la escritura es un acto de inspiración desbocada; por el contrario, defiende que la obra de arte literaria es el resultado de la aplicación rigurosa de restricciones formales y algoritmos previos. Los fundadores acuñaron el concepto de 'literatura potencial': la tarea del escritor no es narrar una historia lineal, sino explorar el campo infinito de estructuras textuales que aún no han sido escritas mediante la imposición voluntaria de reglas absurdas o matemáticas. Entre sus procedimientos más célebres destacan el S+7 (sustituir cada sustantivo de un texto preexistente por el séptimo sustantivo que aparezca en el diccionario a partir de ese), los palindromos kilométricos y la escritura lipogramática. La teoría oulipiana demuestra que la libertad creadora no nace de la ausencia de límites, sino de la superación voluntaria del obstáculo impuesto por la propia norma.",
+    "obrasClave": "1. 'Cent mille milliards de poèmes' (1961) de Raymond Queneau, un libro de sonetos troquelados que permite combinar versos hasta alcanzar cien billones de poemas diferentes. 2. 'La Disparition' (1969) de Georges Perec, novela lipogramática de más de 300 páginas escrita sin la vocal 'e'. 3. 'La Vie mode d'emploi' (1978) de Georges Perec, obra monumental estructurada a partir del movimiento del caballo en el tablero de ajedrez.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El escritor oulipiano es una rata que construye ella misma el laberinto del que se propone salir.",
+        "fuente": "Raymond Queneau, 1964"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Georges Perec tradujo su propia novela lipogramática al inglés ('A Void') omitiendo también la letra 'e', demostrando la versatilidad de la trampa oulipiana en otro idioma.",
+        "fuente": "Historia de la traducción oulipiana"
+      }
+    ],
+    "referencias": {
+      "cine": "Monsieur N. (2003) de Antoine de Caunes; secuencias de estructura laberíntica inspiradas en la estética del grupo.",
+      "libros": "Oulipo: A Primer of Potential Literature (1998) editado por Warren Motte; La literatura potencial (Creación, 1999).",
+      "musica": "Variaciones Goldberg de Johann Sebastian Bach, modelo clásico de variación matemática que fascinaba a los miembros del taller."
+    },
+    "fecha": "2026-12-08"
   }
 ]

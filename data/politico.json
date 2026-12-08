@@ -130,5 +130,46 @@
       "musica": "A desalambrar (Déficit cero / Daniel Viglietti) / Canciones de la resistencia uruguaya"
     },
     "fecha": "2026-12-07"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo / Comunismo Combatiente",
+    "periodo": "1970 - 1984 · Italia",
+    "titulo": "Brigate Rosse",
+    "subtitulo": "Organización paramilitar clandestina de inspiración marxista-leninista surgida en el contexto de la 'estrategia de la tensión' y la conflictividad obrera italiana.",
+    "wikiImgs": [
+      {
+        "query": "Brigate Rosse",
+        "caption": "Emblema histórico de las Brigadas Rojas: la estrella de cinco puntas inscrita en un círculo."
+      },
+      {
+        "query": "Anni di piombo",
+        "caption": "Período histórico de turbulencia política y terrorismo en la Italia de los años setenta y ochenta."
+      }
+    ],
+    "historicoSocial": "Las Brigadas Rojas emergieron durante el período conocido como los 'Años de Plomo' en Italia, una fase caracterizada por una profunda polarización social, la persistencia de tensiones heredadas del fascismo y una intensa conflictividad laboral canalizada a través del 'Otoño Caliente' de 1969. En este contexto, amplios sectores de la juventud universitaria y de la clase obrera fabril del norte industrial —en particular en ciudades como Milán, Turín y Génova— experimentaron una profunda desconfianza hacia las instituciones democráticas tradicionales, el Estado y el Partido Comunista Italiano (PCI), al que consideraban integrado en el sistema burgués. La radicalización se vio alimentada por la percepción de una amenaza golpista neofascista, respaldada por sectores desviados del aparato estatal y de los servicios de inteligencia en el marco de la Guerra Fría, lo que generó un caldo de cultivo propicio para la adopción de la vía armada como único medio de transformación revolucionaria.",
+    "teorico": "El marco doctrinal de la organización combinaba el marxismo-leninismo clásico con las tesis antiimperialistas del foquismo latinoamericano y las experiencias de la resistencia partisana italiana. Sus textos teóricos argumentaban que el Estado italiano era un Estado imperialista de las multinacionales (SIM) al que era necesario desestabilizar mediante el 'ataque al corazón del Estado'. Su estrategia táctica evolucionó desde el sabotaje industrial y la intimidación de mandos intermedios hasta la agresión selectiva, el secuestro de magistrados, políticos y empresarios, y el asesinato de figuras institucionales clave. El punto de inflexión y clímax de su estrategia fue el secuestro y posterior asesinato de Aldo Moro en 1978, acontecimiento que precipitó una masiva reacción estatal, una profunda condena social y el aislamiento político de la organización. A comienzos de los años ochenta, una combinación de severas leyes antiterroristas, el uso de arrepentidos (colaboradores de justicia) y la infiltración policial desarticularon progresivamente sus estructuras.",
+    "documentos": [
+      "Resolución de la Dirección Estratégica (1974)",
+      "Comunicados del 'Tribunal Popular' durante el caso Moro (1978)",
+      "Manifiesto de la 'Cárcel Especial' de Asinara (1980)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Atacar al corazón del Estado significa golpear el centro de mando político-militar de la burguesía imperialista.",
+        "fuente": "Documento fundacional de las Brigadas Rojas, 1972"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El nombre 'Brigadas Rojas' fue elegido deliberadamente para evocar a las formaciones partisanos comunistas que combatieron al fascismo y al nazismo en el norte de Italia durante la Segunda Guerra Mundial.",
+        "fuente": "Historiografía de los Años de Plomo"
+      }
+    ],
+    "referencias": {
+      "cine": "Buongiorno, notte (Marco Bellocchio, 2003) y La meglio gioventù (Marco Tullio Giordana, 2003)",
+      "libros": "I nostri anni settanta de Marco Revelli y Il caso Moro de Leonardo Sciascia",
+      "musica": "Canciones de protesta y repertorio de cantautores como Francesco Guccini y Fabrizio De André"
+    },
+    "fecha": "2026-12-08"
   }
 ]
