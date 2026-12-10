@@ -171,5 +171,46 @@
       "musica": "Canciones de protesta y repertorio de cantautores como Francesco Guccini y Fabrizio De André"
     },
     "fecha": "2026-12-08"
+  },
+  {
+    "espectro": "Extrema Izquierda · Anarquismo Insurreccionalista / Marxismo-Leninismo",
+    "periodo": "1979 - 1982 · Francia",
+    "titulo": "Action Directe (Acción Directa)",
+    "subtitulo": "Organización armada francesa surgida de la convergencia entre autonomismo y guerrilla urbana, que intentó articular la lucha antiimperialista en Europa occidental.",
+    "wikiImgs": [
+      {
+        "query": "Action Directe (grupo armado)",
+        "caption": "Militantes de Action Directe durante su etapa de clandestinidad y confrontación con el Estado francés."
+      },
+      {
+        "query": "Autonomía obrera",
+        "caption": "Movimiento de autonomía y revuelta urbana en la Europa de finales de los años setenta."
+      }
+    ],
+    "historicoSocial": "Action Directe emergió en el contexto de la crisis económica post-industrial de finales de los años setenta en Francia, caracterizada por el aumento del desempleo juvenil y el desgaste de la izquierda institucional. El Estado francés enfrentaba una reestructuración económica que generó fuertes tensiones laborales y protestas urbanas. En este clima, sectores radicalizados del movimiento autónomo y de la extrema izquierda rechazaron la vía parlamentaria, influenciados por la experiencia de grupos armados en Alemania e Italia. La organización capitalizó el descontento social y la polarización ideológica de la época, operando inicialmente a través de sabotajes y atentados contra intereses estatales y empresariales, antes de evolucionar hacia una estructura clandestina militarizada que buscaba conectar las luchas locales con la geopolítica de la Guerra Fría.",
+    "teorico": "Doctrinalmente, Action Directe combinó elementos del anarquismo insurreccionalista, el maoísmo y la teoría del 'espacio político antimperialista'. Sus comunicados rechazaban tanto el capitalismo occidental como el socialismo real soviético, postulando la necesidad de una 'guerrilla metropolitana' para desestabilizar el Estado burgués. Establecieron alianzas tácticas y logísticas con otros grupos europeos, como la Fracción del Ejército Rojo (RAF) alemana, formalizando un frente común contra la OTAN y las políticas de defensa europeas. La lógica estratégica priorizaba el ataque selectivo a figuras clave del complejo industrial-militar y financiero. El desenlace del grupo llegó a mediados de los años ochenta con una intensa represión policial, la cooperación transnacional de inteligencia y la detención de sus principales líderes, lo que condujo a su desarticulación definitiva y a largas condenas de reclusión.",
+    "documentos": [
+      "Manifiesto fundacional y llamamiento a la lucha armada contra el Estado capitalista (1979)",
+      "Comunicado conjunto de la RAF y Action Directe sobre la estrategia antimperialista en Europa (1985)",
+      "Actas del proceso judicial contra los dirigentes históricos de Action Directe (1987)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La guerrilla urbana no es un sustituto de las masas, sino el detonante que debe revelar la violencia intrínseca del Estado capitalista.",
+        "fuente": "Documento interno de discusión doctrinal de Action Directe, 1981"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante su fase clandestina, Action Directe utilizó métodos de extorsión a grandes empresas francesas para financiar sus operaciones, llegando a denominar 'impuesto revolucionario' a estas expropiaciones.",
+        "fuente": "Archivos de investigación policial antiterrorista francesa"
+      }
+    ],
+    "referencias": {
+      "cine": "L'Ordre et la Morale (2011) de Mathieu Kassovitz",
+      "libros": "Action directe : Du local à l'international de Jean-Marc Rouillan",
+      "musica": "Canciones y proclamas del movimiento autónomo francés y punk underground de la época"
+    },
+    "fecha": "2026-12-10"
   }
 ]

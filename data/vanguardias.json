@@ -154,5 +154,41 @@
       "musica": "Variaciones Goldberg de Johann Sebastian Bach, modelo clásico de variación matemática que fascinaba a los miembros del taller."
     },
     "fecha": "2026-12-08"
+  },
+  {
+    "corriente": "Vanguardia histórica · 1909–1944",
+    "titulo": "Futurismo: La apoteosis de la velocidad y el vértigo mecánico",
+    "subtitulo": "El estrépito de las máquinas como nueva sinfonía de una Europa al borde del abismo industrial",
+    "wikiImgs": [
+      {
+        "query": "Futurismo",
+        "caption": "Manifiesto y principios fundacionales del movimiento vanguardista italiano."
+      },
+      {
+        "query": "Formas únicas de continuidad en el espacio",
+        "caption": "Escultura icónica de Umberto Boccioni que materializa el dinamismo corporal."
+      }
+    ],
+    "historicoSocial": "Nacido en la Italia de principios del siglo XX, el Futurismo emergió en una península que lidiaba con un proceso de industrialización tardío y un fuerte complejo de inferioridad frente a las potencias de Francia y Gran Bretaña. En este contexto de agitación social, surgimiento de masas urbanas y fervor nacionalista, la burguesía conservadora se aferraba a un pasado clásico que los futuristas consideraban un lastre sofocante. La fe ciega en el progreso técnico, la expansión del ferrocarril, el motor de combustión interna y la electricidad propiciaron un clima mental donde la velocidad y la máquina se convirtieron en divinidades seculares. Este ímpetu modernizador, trágicamente entrelazado con el militarismo y la apología de la guerra como 'única higiene del mundo', canalizó las ansias de una juventud impaciente por dinamitar las estructuras decimonónicas, desembocando paradójicamente en las antesala ideológica del fascismo italiano.",
+    "teorico": "Inaugurado oficialmente por el poeta Filippo Tommaso Marinetti con la publicación del 'Manifiesto del Futurismo' en el diario parisino Le Figaro en 1909, el movimiento propuso una ruptura radical con la tradición estética, exigiendo la destrucción de museos, bibliotecas y academias. Los futuristas teorizaron la belleza de la velocidad, proclamando que un automóvil de carreras rugiendo sobre metralla era más hermoso que la Victoria de Samotracia. En el plano formal, la pintura y la escultura buscaron representar el movimiento simultáneo y la interpenetración de los cuerpos en el espacio —el dinamismo plástico—. Simultáneamente, en la literatura, Marinetti abolió la sintaxis tradicional, introdujo las 'palabras en libertad', usó verbos en infinitivo y onomatopeyas mecánicas para capturar el ruido estridente de la guerra y la fábrica moderna, subordinando el pensamiento lineal al impacto sensorial directo.",
+    "obrasClave": "1. 'Dinamismo de un perro con correa' (Giacomo Balla, 1912) - Estudio pionero de la descomposición del movimiento por superposición.\n2. 'Formas únicas de continuidad en el espacio' (Umberto Boccioni, 1913) - Escultura que funde la figura humana con las corrientes aerodinámicas.\n3. 'Zang Tumb Tumb' (Filippo Tommaso Marinetti, 1914) - Libro de poesía visual y tipográfica que recrea el asedio de Adrianópolis.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Afirmamos que la magnificencia del mundo se ha enriquecido con una nueva belleza: la belleza de la velocidad. Un automóvil de carreras con su cofre adornado con tubos gruesos parecidos a serpientes de aliento explosivo... un automóvil rugiente, que parece correr sobre la metralla, es más hermoso que la Victoria de Samotracia.",
+        "fuente": "Filippo Tommaso Marinetti, Manifiesto del Futurismo (1909)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Los banquetes futuristas eran experiencias multisensoriales extremas donde se prohibía el uso del tenedor para fomentar el contacto táctil con la comida, se rociaban los platos con perfumes para inhalarlos mientras se masticaba y se reproducían rugidos de motores de avión de fondo.",
+        "fuente": "La cucina futurista (Marinetti y Fillia, 1932)"
+      }
+    ],
+    "referencias": {
+      "cine": "Aelita (Yakov Protazanov, 1924) y Entreacto (René Clair, 1924).",
+      "libros": "Manifiestos del Futurismo (Filippo Tommaso Marinetti) y Poesía italiana de vanguardia (ed. Mario Richter).",
+      "musica": "The Art of Noises (Luigi Russolo) y Pacific 231 (Arthur Honegger)."
+    },
+    "fecha": "2026-12-10"
   }
 ]
