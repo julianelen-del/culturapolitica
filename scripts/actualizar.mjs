@@ -10,22 +10,47 @@ if (!API_KEY) {
 }
 
 const hoy = new Date().toISOString().split("T")[0];
+const MODELOS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"];
+const ESPERAS_MS = [10000, 20000, 40000];
+
+const esperar = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function llamarGemini(prompt) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${API_KEY}`;
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: { responseMimeType: "application/json", temperature: 0.9 }
-    })
-  });
+  let ultimoError = new Error("No se pudo conectar con Gemini API");
 
-  const data = await res.json();
-  if (!res.ok) throw new Error(data.error?.message || "Error en Gemini API");
-  const texto = data.candidates[0].content.parts[0].text.replace(/```json|```/g, "").trim();
-  return JSON.parse(texto);
+  for (let ronda = 0; ronda <= ESPERAS_MS.length; ronda++) {
+    for (const modelo of MODELOS) {
+      try {
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent?key=${API_KEY}`;
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: { responseMimeType: "application/json", temperature: 0.9 }
+          })
+        });
+
+        const data = await res.json();
+        if (!res.ok) {
+          throw new Error(data.error?.message || `HTTP ${res.status}`);
+        }
+
+        const texto = data.candidates[0].content.parts[0].text.replace(/```json|```/g, "").trim();
+        return JSON.parse(texto);
+      } catch (err) {
+        ultimoError = err;
+        console.warn(`Aviso (${modelo}, intento ${ronda + 1}): ${err.message}`);
+      }
+    }
+
+    if (ronda < ESPERAS_MS.length) {
+      console.log(`Servidores ocupados. Esperando ${ESPERAS_MS[ronda] / 1000}s para reintentar...`);
+      await esperar(ESPERAS_MS[ronda]);
+    }
+  }
+
+  throw ultimoError;
 }
 
 async function actualizarArchivo(rutaRelativa, construirPrompt) {
