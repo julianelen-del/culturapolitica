@@ -212,5 +212,42 @@
       "musica": "Canciones y proclamas del movimiento autónomo francés y punk underground de la época"
     },
     "fecha": "2026-12-10"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo y Antiimperialismo",
+    "periodo": "1971 - 1982 · Estados Unidos",
+    "titulo": "Weather Underground (Weather Underground Organization)",
+    "subtitulo": "Escisión radical de la Students for a Democratic Society que adoptó la lucha armada clandestina contra la intervención estadounidense en Vietnam y el racismo sistémico.",
+    "wikiImgs": [
+      {
+        "query": "Weather Underground",
+        "caption": "Miembros del Weather Underground en la clandestinidad, 1970."
+      },
+      {
+        "query": "Students for a Democratic Society",
+        "caption": "Protestas estudiantiles contra la guerra de Vietnam en Estados Unidos."
+      }
+    ],
+    "historicoSocial": "La emergencia del Weather Underground se inserta en la profunda polarización sociopolítica de los Estados Unidos a finales de la década de 1960. Marcada por la escalada militar en la guerra de Vietnam, el movimiento por los derechos civiles, el asesinato de líderes como Martin Luther King Jr. y Malcolm X, y la persistencia de la discriminación racial institucional, una fracción del movimiento estudiantil percibió el agotamiento de las vías de protesta pacífica. Agrupados inicialmente en la Students for a Democratic Society (SDS), estos jóvenes universitarios de clase media radicalizada consideraron que el Estado estadounidense era irreformable y actuaba como el epicentro del imperialismo global. La represión policial contra las protestas y la radicalización de la contracultura crearon un caldo de cultivo propicio para la adopción de tácticas de guerrilla urbana inspiradas en movimientos de liberación del tercer mundo.",
+    "teorico": "El marco ideológico del grupo combinaba el marxismo-leninismo, el maoísmo y el tercermundismo, incorporando elementos del Black Power. Su documento doctrinal fundamental, 'Prairie Fire: The Politics of Revolutionary Anti-Imperialism' (1974), argumentaba que la lucha armada debía desarrollarse desde las entrañas de la metrópoli imperialista para abrir un 'frente interno' que debilitara al Estado desde dentro y apoyara la victoria de los movimientos revolucionarios globales. Estratégicamente, optaron por la clandestinidad y el sabotaje material mediante atentados con bomba contra instalaciones gubernamentales, comisarías y corporaciones, evitando deliberadamente la pérdida de vidas humanas, aunque este principio colapsó en la práctica tras el accidente de Greenwich Village en 1970. El grupo se disolvió formalmente a principios de los ochenta tras la desarticulación policial y la normalización política post-Vietnam.",
+    "documentos": "Manifesto Prairie Fire: The Politics of Revolutionary Anti-Imperialism (1974); Declaración de guerra de diciembre de 1969 ('You Don't Need a Weatherman to Know Which Way the Wind Blows').",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Estamos dentro de la ballena. [...] Hay que atacar al imperio desde sus propias entrañas, convirtiendo las ciudades imperiales en campos de batalla.",
+        "fuente": "Prairie Fire: The Politics of Revolutionary Anti-Imperialism, 1974"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El nombre de la organización proviene de un verso de la canción 'Subterranean Homesick Blues' de Bob Dylan: 'You don't need a weatherman to know which way the wind blows'. Varios de sus líderes fundadores, como Bill Ayers y Bernardine Dohrn, lograron eludir largos años de prisión por la prescripción de cargos y la anulación de pruebas obtenidas ilegalmente por el FBI, convirtiéndose posteriormente en respetados académicos universitarios.",
+        "fuente": "Archivos del FBI y biografía política contemporánea"
+      }
+    ],
+    "referencias": {
+      "cine": "The Weather Underground (Documental, 2002); The Company You Keep (Dirigida por Robert Redford, 2012)",
+      "libros": "Dan Berger, 'Outlaws of America: The Weather Underground and the Politics of Solidarity'; Ron Jacobs, 'The Way the Wind Blew: A History of the Weather Underground'",
+      "musica": "Bob Dylan, 'Subterranean Homesick Blues'; The Doors, 'The Unknown Soldier'"
+    },
+    "fecha": "2026-12-11"
   }
 ]

@@ -190,5 +190,41 @@
       "musica": "The Art of Noises (Luigi Russolo) y Pacific 231 (Arthur Honegger)."
     },
     "fecha": "2026-12-10"
+  },
+  {
+    "corriente": "Vanguardia histórica · 1924–1969",
+    "titulo": "Surrealismo: El imperio de los sueños y la liberación del inconsciente",
+    "subtitulo": "La exploración sistemática del pensamiento vedado a la lógica y la subversión de la realidad a través del deseo",
+    "wikiImgs": [
+      {
+        "query": "Surrealism",
+        "caption": "Manifiesto y expansión internacional del movimiento fundado por André Breton."
+      },
+      {
+        "query": "The Persistence of Memory",
+        "caption": "La persistencia de la memoria (1931), obra maestra de Salvador Dalí."
+      }
+    ],
+    "historicoSocial": "Nacido en el París de entreguerras, el Surrealismo surge como una respuesta visceral al fracaso ético y político de la Primera Guerra Mundial, conflicto que evidenció la bancarrota de la razón burguesa y el positivismo decimonónico. Enmarcado por la crisis económica global de los años treinta y el auge de los totalitarismos en Europa, el movimiento canalizó el descontento intelectual hacia una revolución no solo estética, sino ontológica. Fuertemente influenciado por el psicoanálisis de Sigmund Freud y la teoría marxista, los surrealistas buscaron reconciliar el sueño con la vigilia, creando una realidad absoluta o «sobre-realidad». Desde su núcleo en Francia, la corriente trascendió fronteras geográficas e ideológicas, encontrando en América Latina un terreno fértil de hibridación con el realismo mágico y el pensamiento autóctono, resistiendo al fascismo y configurando una de las constelaciones intelectuales más duraderas del siglo XX.",
+    "teorico": "Formalizado por André Breton en su primer «Manifiesto del Surrealismo» (1924), el movimiento postulaba la dictadura del pensamiento, con la absoluta ausencia de control ejercido por la razón y al margen de toda preocupación estética o moral. Su método cardinal fue la escritura automática, diseñada para sortear los filtros de la censura consciente y extraer el material bruto del inconsciente. A nivel plástico y literario, rechazaron el realismo mimético en favor del extrañamiento, la juxtaposcición insólita de objetos incongruentes, el azar objetivo y el humor negro. Lejos de ser un mero estilo pictórico, el surrealismo operaba como una actitud vital subversiva, un dispositivo de liberación espiritual capaz de transformar la vida cotidiana mediante el escándalo poético, el erotismo como fuerza reveladora y la demolición de los valores burgueses tradicionales.",
+    "obrasClave": "1. André Breton, *Nadja* (1928), novela pionera que explora el azar objetivo y la locura urbana en París.\n2. Salvador Dalí, *La persistencia de la memoria* (1931), icono pictórico de los relojes blandos y la relatividad temporal del sueño.\n3. Max Ernst, *Una semana de bondade* (1934), novela en collage compuesta mediante grabados victorianos intervenidos.\n4. Remedios Varo, *La llamada* (1961), cumbre del surrealismo latinoamericano que fusiona alquimia, misticismo y precisión técnica.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El surrealismo se basa en la creencia en la realidad superior de ciertas formas de asociación desatendidas hasta entonces, en la omnipotencia del sueño, en el juego desinteresado del pensamiento.",
+        "fuente": "André Breton, Manifiesto del Surrealismo (1924)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante una de sus reuniones, los surrealistas practicaban el juego del 'cadáver exquisito', donde varios autores escribían o dibujaban por turnos sobre un papel doblado sin ver la contribución anterior, dando como resultado criaturas y poemas colectivos insólitos.",
+        "fuente": "Historia de las reuniones en el Café du Caire"
+      }
+    ],
+    "referencias": {
+      "cine": "Un perro andaluz (Luis Buñuel y Salvador Dalí, 1929) y La sangre de un poeta (Jean Cocteau, 1930).",
+      "libros": "Manifiestos del Surrealismo de André Breton y Antología de la literatura fantástica (Borges, Bioy Casares, Ocampo).",
+      "musica": "Gymnopédies de Erik Satie y las composiciones vanguardistas de los Seis de París."
+    },
+    "fecha": "2026-12-11"
   }
 ]
