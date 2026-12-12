@@ -249,5 +249,46 @@
       "musica": "Bob Dylan, 'Subterranean Homesick Blues'; The Doors, 'The Unknown Soldier'"
     },
     "fecha": "2026-12-11"
+  },
+  {
+    "espectro": "Extrema Izquierda · Maoísmo / Trotskismo / Tercermundismo",
+    "periodo": "1971 - 1982 · Japón",
+    "titulo": "Ejército Rojo Japonés",
+    "subtitulo": "Organización armada internacionalista surgida de la fragmentación de la Nueva Izquierda japonesa y alineada con la causa palestina.",
+    "wikiImgs": [
+      {
+        "query": "Ejército Rojo Japonés",
+        "caption": "Miembros del Ejército Rojo Japonés durante su etapa de operación internacional."
+      },
+      {
+        "query": "Fusako Shigenobu",
+        "caption": "Fusako Shigenobu, fundadora y principal dirigente de la organización."
+      }
+    ],
+    "historicoSocial": "El surgimiento del Ejército Rojo Japonés (Nihon Sekigun) debe situarse en el contexto de la profunda crisis de la Nueva Izquierda japonesa tras el fracaso del movimiento estudiantil de las revueltas universitarias de 1968-1969 y la severa represión policial. Ante el callejón sin salida de la lucha política interna y la desilusión con el reformismo partidista, una facción radicalizada del movimiento decidió adoptar la tesis del 'foco guerrillero' y la internacionalización de la revolución. Influenciados por el clima de polarización de la Guerra Fría y la radicalización del movimiento contra la guerra de Vietnam, estos militantes consideraron que Japón constituía un bastión imperialista avanzado que debía ser sacudido mediante la acción armada transnacional. La organización encontró su refugio operativo y su alianza estratégica en el Medio Oriente, vinculándose estrechamente con el Frente Popular para la Liberación de Palestina (FPLP).",
+    "teorico": "Doctrinalmente, el grupo combinó elementos del marxismo-leninismo, el maoísmo y el internacionalismo proletario radical, operando bajo la premisa de que la revolución mundial requería la apertura de múltiples frentes contra el imperialismo estadounidense y el sionismo. Su estrategia se basó en la 'guerra revolucionaria global', ejecutando golpes de alto impacto mediático y propagandístico, siendo el más célebre la masacre del Aeropuerto de Lod en Israel en 1972, perpetrada en colaboración con el FPLP. A diferencia de otros grupos armados nacionales, el Ejército Rojo Japonés priorizó la proyección exterior sobre la inserción en el tejido social nipón, lo que aceleró su aislamiento político. El desenlace de la organización estuvo marcado por la persecución policial internacional, la captura progresiva de sus principales líderes en el extranjero y, finalmente, la disolución formal anunciada por Fusako Shigenobu desde prisión en el año 2001.",
+    "documentos": [
+      "Manifiesto fundacional sobre la base internacionalista y la guerra antiimperialista (1971)",
+      "Comunicados de reivindicación de secuestros y atentados en el extranjero (1972-1988)",
+      "Declaración de disolución y autocrítica de Fusako Shigenobu (2001)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Nuestra lucha no conoce fronteras; el combate contra el imperialismo internacional exige la creación de frentes unidos revolucionarios en todo el globo.",
+        "fuente": "Fusako Shigenobu, escritos clandestinos y declaraciones doctrinales, 1973"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Tras pasar más de tres décadas en la clandestinidad, principalmente en el Líbano, Fusako Shigenobu fue arrestada en Osaka en el año 2000 tras regresar discretamente a Japón usando un pasaporte falso.",
+        "fuente": "Historial de investigaciones policiales de la Agencia Nacional de Policía de Japón"
+      }
+    ],
+    "referencias": {
+      "cine": "United Red Army (Kôji Wakamatsu, 2007) y Los fantasmas de Lod (Daniel Cohen, 2005)",
+      "libros": "Fusako Shigenobu, 'My Love, My Revolutionary' (2001) y William Andrews, 'The Tatami Galaxy of Terrorism'",
+      "musica": "Canciones y homenajes de la escena underground japonesa de punk y rock alternativo de los años 70 y 80"
+    },
+    "fecha": "2026-12-12"
   }
 ]

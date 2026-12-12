@@ -226,5 +226,41 @@
       "musica": "Gymnopédies de Erik Satie y las composiciones vanguardistas de los Seis de París."
     },
     "fecha": "2026-12-11"
+  },
+  {
+    "corriente": "Neo-vanguardia · 1962–1974",
+    "titulo": "Arte Povera: La sacralización del residuo y la materia humilde",
+    "subtitulo": "El rechazo a la mercantilización del arte mediante el uso de elementos primarios, orgánicos y cotidianos.",
+    "wikiImgs": [
+      {
+        "query": "Arte Povera",
+        "caption": "Instalación típica de Arte Povera mostrando la tensión entre la naturaleza y la industria."
+      },
+      {
+        "query": "Merz (arte)",
+        "caption": "Precedente conceptual del uso de materiales de desecho en la vanguardia italiana."
+      }
+    ],
+    "historicoSocial": "Surgido en la Italia de la década de 1960, en pleno auge del milagro económico pero también de una profunda crisis social y política marcada por la polarización ideológica, el movimiento Arte Povera respondió con radicalidad a la mercantilización de la cultura de masas. En un país que transitaba aceleradamente de una sociedad agraria y devastada por la posguerra hacia un capitalismo industrial voraz, artistas de Turín, Milán, Roma y Génova decidieron replegarse sobre la materia elemental. Rechazaron los circuitos comerciales tradicionales de las galerías y los soportes canónicos como el lienzo o el bronce. En su lugar, adoptaron elementos marginales, perecederos y cotidianos como tierra, ramas, trapos, carbón, vidrio y animales vivos. Esta postura no era solo una crítica al fetichismo de la mercancía capitalista, sino también una reconexión con una autenticidad perdida frente a la alienación del consumo masivo y la industrialización galopante.",
+    "teorico": "Bautizado por el crítico Germano Celant en 1967, el Arte Povera postuló una guerrilla estética contra la autonomía formal del objeto artístico. Inspirados parcialmente por el legado de Alberto Burri y el anti-arte de Piero Manzoni, los creadores de esta corriente eliminaron la distancia jerárquica entre el sujeto que contempla y el objeto contemplado. Su teoría se basaba en la energía pura de la materia y en el proceso sobre el producto final. Utilizando elementos pobres que sufrían la corrosión del tiempo —como la oxidación del hierro, la descomposición de la fruta o el derretimiento de la parafina—, las obras evidenciaban la transitoriedad de la existencia. La intervención del artista se reducía a un gesto mínimo que revelaba la tensión intrínseca entre la naturaleza y la cultura, lo orgánico y lo industrial, lo pesado y lo ingrávido, configurando una experiencia fenomenológica total donde el espectador habitaba el espacio de la obra.",
+    "obrasClave": "Venus de los andrajos (Michelangelo Pistoletto, 1967), una escultura clásica de yeso frente a un gigantesco túmulo de ropa usada; Sin título (Jannis Kounellis, 1969), que consistió en la exhibición de caballos vivos amarrados a las paredes de una galería romana; Mappa (Alighiero Boetti, 1971), un mapamundi textil bordado por artesanas afganos donde los países adoptan sus banderas nacionales según la geopolítica cambiante.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Ya no hay que representar el mundo, hay que vivirlo; la obra de arte es el lugar donde el hombre se funde con la energía elemental del cosmos.",
+        "fuente": "Germano Celant, Arte Povera (1969)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Jannis Kounellis escandalizó al público y al vecindario al introducir doce caballos vivos dentro de la galería L'Attico en Roma, exponiendo el olor, el calor y el estiércol real como materiales artísticos legítimos.",
+        "fuente": "Crónica de la exposición de Jannis Kounellis, 1969"
+      }
+    ],
+    "referencias": {
+      "cine": "Desierto rojo (Michelangelo Antonioni, 1964) y La comunidad de los diez días (Pier Paolo Pasolini, 1968).",
+      "libros": "Arte Povera: History and Stories por Germano Celant y Arte Povera de Carolyn Christov-Bakargiev.",
+      "musica": "Composiciones de la época del Canti di Liberazione de Luigi Nono y la experimentación sonora de Gruppo di Improvvisazione Nuova Consonanza."
+    },
+    "fecha": "2026-12-12"
   }
 ]
