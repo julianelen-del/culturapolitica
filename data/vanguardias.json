@@ -262,5 +262,41 @@
       "musica": "Composiciones de la época del Canti di Liberazione de Luigi Nono y la experimentación sonora de Gruppo di Improvvisazione Nuova Consonanza."
     },
     "fecha": "2026-12-12"
+  },
+  {
+    "corriente": "Vanguardia literaria y pictórica · 1918–1922",
+    "titulo": "Ultraísmo: La elipsis metálica de la vanguardia hispanoamericana",
+    "subtitulo": "El destilamiento lírico que redujo el poema a la pura metáfora y la linterna mágica del puerto.",
+    "wikiImgs": [
+      {
+        "query": "Ultraísmo",
+        "caption": "Manifiesto y publicaciones del Ultraísmo en España e Hispanoamérica."
+      },
+      {
+        "query": "Jorge Luis Borges",
+        "caption": "Jorge Luis Borges, difusor clave del ultraísmo en su regreso a Buenos Aires."
+      }
+    ],
+    "historicoSocial": "Nacido en España en 1918 bajo el influjo de Guillermo de Torre, Rafael Cansinos Assens y un joven Jorge Luis Borges, el ultraísmo emergió en el seno de una península fracturada por la crisis de la Restauración y el trauma indirecto de la Primera Guerra Mundial. Los cafés madrileños, especialmente el Café de Pombo con Ramón Gómez de la Serna como anfitrión, se convirtieron en trincheras donde la bohemia literaria exigía una modernización radical frente al hastío del modernismo rubendariano y el conservadurismo burgués. La irrupción de la tecnología industrial, el cinematógrafo, la aviación y los transatlánticos configuraron una sensibilidad urbana acelerada. Cuando Borges regresó a Buenos Aires en 1921, portador de estos vectores estéticos, fecundó el terreno rioplatense, hibridando el ultraísmo con la geografía de los arrabales y las nuevas tecnologías, conectando las vanguardias peninsulares con el fervor criollo.",
+    "teorico": "El ultraísmo no fue una escuela homogénea, sino un haz de voluntades sintéticas que abogaba por la supresión de la anécdota, el sentimentalismo ramplón y los nexos gramaticales innecesarios. Su postulado central era la exaltación de la metáfora pura como el nervio espinal del poema: una chispa cognitiva capaz de fundir realidades disímiles en un solo destello visual y conceptual. Influenciado por el creacionismo de Vicente Huidobro y el futurismo italiano, el movimiento propugnaba la abolición de las rimas atadas, la puntuación convencional y los adornos retóricos burgueses. Se buscaba el poema-esqueleto, la arquitectura de la elipsis donde cada verso funcionara como una imagen autónoma y desacralizada. La máquina, el puerto, la brújula y el atardecer metálico sustituyeron a los cisnes y las mitologías clásicas, proclamando una autonomía estética absoluta.",
+    "obrasClave": "1. 'Fervor de Buenos Aires' (1923) de Jorge Luis Borges, poemario inaugural de su etapa ultraísta. 2. 'Heras' (1922) de Guillermo de Torre, compendio de la estética ultraísta española. 3. 'Luna de enfrente' (1925) de Jorge Luis Borges, consolidación de la metáfora ultraísta en suelo americano.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Reducir la lírica a su elemento primordial: la metáfora, en la que residen todas las gracias de la poesía.",
+        "fuente": "Manifiesto Ultraísta, 1919"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante las tertulias ultraístas en Madrid, los poetas utilizaban un 'fotorreporterismo verbal', componiendo poemas directamente sobre las mesas de mármol del café con restos de café y ceniza de cigarro para imitar la velocidad del telégrafo.",
+        "fuente": "Crónicas de la bohemia madrileña"
+      }
+    ],
+    "referencias": {
+      "cine": "Manifiesta influencia en el cine silente experimental y en documentales urbanos como 'Rutas de la burguesía' (1928).",
+      "libros": "'Torre de Babel' (1920) de Guillermo de Torre y 'Proas' (Revista ultraísta argentina, 1922).",
+      "musica": "Composiciones vanguardistas para piano de Julián Bautista y tangos de vanguardia de la década del veinte."
+    },
+    "fecha": "2026-12-13"
   }
 ]

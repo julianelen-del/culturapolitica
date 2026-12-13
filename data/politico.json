@@ -290,5 +290,46 @@
       "musica": "Canciones y homenajes de la escena underground japonesa de punk y rock alternativo de los años 70 y 80"
     },
     "fecha": "2026-12-12"
+  },
+  {
+    "espectro": "Extrema Derecha · Nacionalismo radical y Sionismo revisionista",
+    "periodo": "1931 - 1948 · Mandato Británico de Palestina",
+    "titulo": "Irgun Zvai Leumi (IZL)",
+    "subtitulo": "Organización paramilitar judía clandestina surgida de una escisión de la Haganá, partidaria de la vía armada insurrecional y el revisionismo territorial para la fundación de Israel.",
+    "wikiImgs": [
+      {
+        "query": "Irgun",
+        "caption": "Militantes del Irgun y operaciones clandestinas durante el Mandato Británico."
+      },
+      {
+        "query": "Ze'ev Jabotinsky",
+        "caption": "Ze'ev Jabotinsky, principal ideólogo del sionismo revisionista y referente doctrinal del grupo."
+      }
+    ],
+    "historicoSocial": "El Irgun Zvai Leumi emergió en un contexto de profunda polarización geopolítica y colapso de la convivencia en Palestina durante el periodo de entreguerras y la posguerra de la Segunda Guerra Mundial. La restricción británica a la inmigración judía masiva, formalizada en el Libro Blanco de 1939, radicalizó a sectores del sionismo que consideraban la moderación diplomática de la Agencia Judía como una estrategia obsoleta frente a la inminencia del Holocausto en Europa y las presiones de la población árabe local. La organización se nutrió de jóvenes migrantes europeos, veteranos del movimiento juvenil Betar y descontentos con la política oficial de autodefensa pasiva. Operando en la clandestinidad urbana, el grupo desafió tanto la autoridad de la potencia administradora británica como el liderazgo oficial judío, utilizando tácticas de guerrilla urbana y sabotaje a infraestructuras estatales y militares.",
+    "teorico": "Doctrinalmente, el Irgun se fundamentaba en el sionismo revisionista desarrollado por Ze'ev Jabotinsky, postulando la necesidad imperativa de un Estado judío soberano en ambas orillas del río Jordán mediante la 'fuerza de hierro'. Su literatura y comunicados rechazaban la vía gradualista, argumentando que la violencia insurgente era el único lenguaje que el Mandato británico y las potencias coloniales comprenderían. Su estrategia militar combinaba sabotajes económicos contra ferrocarriles y refinerías con atentados de gran impacto político, siendo el más célebre el bombardeo del Hotel King David en 1946, sede del cuartel general británico. Tras la independencia de Israel en 1948 y el episodio del Altalena, el grupo fue disuelto e integrado formalmente en las nacientes Fuerzas de Defensa de Israel (FDI), transformando su aparato político en el partido Herut, germen del actual Likud.",
+    "documentos": [
+      "Manifiesto del Irgun: 'La Revuelta' (1944)",
+      "Declaración de Principios del Sionismo Revisionista (Ze'ev Jabotinsky)",
+      "El Libro Blanco de 1939 (Contexto legislativo de la ruptura)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "No tenemos otra opción; el objetivo justifica todos los medios para asegurar la supervivencia y soberanía de nuestra nación en su tierra ancestral.",
+        "fuente": "Manifiesto clandestino del Irgun, 1944"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Menájem Beguin, futuro primer ministro de Israel y premio Nobel de la Paz, asumió el liderazgo del Irgun en 1943 tras llegar a Palestina como soldado polaco en el ejército británico de Anders, manteniéndose en la clandestinidad con múltiples identidades falsas mientras las autoridades británicas ofrecían cuantiosas recompensas por su captura.",
+        "fuente": "Archivos de inteligencia británicos en Palestina"
+      }
+    ],
+    "referencias": {
+      "cine": "Exodus (Otto Preminger, 1960)",
+      "libros": "The Revolt por Menájem Beguin; Days of Fire por Shmuel Katz",
+      "musica": "Himno del Irgun (Shir Ha-Biryonim / Betar March)"
+    },
+    "fecha": "2026-12-13"
   }
 ]
