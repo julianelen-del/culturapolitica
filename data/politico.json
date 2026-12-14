@@ -331,5 +331,46 @@
       "musica": "Himno del Irgun (Shir Ha-Biryonim / Betar March)"
     },
     "fecha": "2026-12-13"
+  },
+  {
+    "espectro": "Extrema Derecha · Ultranacionalismo y Terrorismo Neofascista",
+    "periodo": "1977 - 1981 · Italia",
+    "titulo": "Nuclei Armati Rivoluzionari (NAR)",
+    "subtitulo": "Organización terrorista neofascista italiana caracterizada por el espontaneismo armado, el rechazo a la estructura jerárquica tradicional y una estética contracultural.",
+    "wikiImgs": [
+      {
+        "query": "Nuclei Armati Rivoluzionari",
+        "caption": "Militantes de los NAR durante los años de plomo en Italia."
+      },
+      {
+        "query": "Strage di Bologna",
+        "caption": "Estación de Bolonia tras el atentado de 1980 atribuido a los NAR."
+      }
+    ],
+    "historicoSocial": "Los Nuclei Armati Rivoluzionari surgieron en el contexto de los 'Años de Plomo' en Italia, un periodo convulso marcado por una profunda polarización política, crisis económica y una severa inestabilidad institucional. Nacidos en el seno del movimiento neofascista romano, específicamente en el distrito de Prati y vinculados al partido Movimiento Social Italiano (MSI), los jóvenes fundadores repudiaron la estrategia de la tensión y la tibieza de la derecha institucional frente al Estado. Frente al inmovilismo de las organizaciones anteriores, los NAR adoptaron la táctica de la acción directa y el 'espontaneismo armado', rompiendo con los esquemas paramilitares rígidos para operar en células autónomas. Este fenómeno reflejó la radicalización juvenil de sectores marginados por el sistema, inmersos en una subcultura de la violencia urbana, el enfrentamiento callejero contra la extrema izquierda y la desconfianza hacia las instituciones democráticas y policiales.",
+    "teorico": "Ideológicamente, los NAR se nutrieron de una heterogénea y sui generis amalgama doctrinal que combinaba el tradicionalismo radical, referencias al nacionalsocialismo europeo, la obra de Julius Evola y elementos estéticos tomados de la contracultura de derechas y del cómic. Rechazaban el fascismo clásico de Estado y el corporativismo mussoliniano en favor de una visión mística, guerrera y nihilista de la política, denominada a menudo 'tercera posición'. Su estrategia militar priorizó los atentados selectivos contra jueces, policías y militantes de izquierda, así como la autofinanciación mediante violentos robos a bancos. El punto de inflexión y su máxima expresión criminal fue el atentado con bomba en la estación de Bolonia el 2 de agosto de 1980, que causó 85 muertos. La posterior represión judicial, combinada con el testimonio de arrepentidos como Valerio Fioravanti y Francesca Mambro, condujo al desmantelamiento de la red a principios de la década de 1980.",
+    "documentos": [
+      "Manifiestos y comunicados reivindicativos de los NAR (1977-1981)",
+      "Sentencias judiciales del Tribunal de Apelación de Bolonia sobre la masacre de 1980",
+      "Actas del juicio y testimonios de los arrepentidos Valerio Fioravanti y Francesca Mambro"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "No somos hombres del pasado ni nostalgiosos profesionales; somos la vanguardia de una revolución que no pide permiso ni al Estado ni a los partidos.",
+        "fuente": "Comunicado clandestino de los NAR, 1979"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A diferencia de las Brigadas Rojas, que mantenían una estructura militar y leninista jerarquizada, los NAR operaban como una 'banda juvenil armada' donde las relaciones interpersonales, los noviazgos y las afinidades musicales pesaban más que la disciplina ideológica formal.",
+        "fuente": "Historiografía de los Años de Plomo en Italia"
+      }
+    ],
+    "referencias": {
+      "cine": "Romanzo Criminale (Dir. Michele Placido, 2005) y L'uomo che verrà (Dir. Giorgio Diritti, 2009)",
+      "libros": "A mano armata. Vita e delitti di Valerio Fioravanti di Giovanni Bianconi y La notte della Repubblica di Sergio Zavoli",
+      "musica": "Canciones y himnos del circuito alternativo de la extrema derecha italiana de los años 70 y repertorio de música contestataria de la época."
+    },
+    "fecha": "2026-12-14"
   }
 ]

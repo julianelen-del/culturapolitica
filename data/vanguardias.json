@@ -298,5 +298,41 @@
       "musica": "Composiciones vanguardistas para piano de Julián Bautista y tangos de vanguardia de la década del veinte."
     },
     "fecha": "2026-12-13"
+  },
+  {
+    "corriente": "Vanguardia japonesa · 1957–1964",
+    "titulo": "Grupo Jikken Kōbō: El laboratorio experimental de la modernidad tokiota",
+    "subtitulo": "La síntesis interdisciplinaria entre tecnología industrial, vanguardia occidental y tradición performativa.",
+    "wikiImgs": [
+      {
+        "query": "Jikken Kōbō",
+        "caption": "Cartel y registro fotográfico de las presentaciones multimedia del Experimental Workshop en Tokio."
+      },
+      {
+        "query": "Toru Takemitsu",
+        "caption": "Tōru Takemitsu, compositor clave y miembro fundador del colectivo."
+      }
+    ],
+    "historicoSocial": "Surgido en el Tokio de la posguerra (1957), el Grupo Jikken Kōbō (Taller Experimental) emergió en un Japón azotado por la devastación atómica pero rápidamente volcado hacia la reconstrucción industrial y el crecimiento económico acelerado. En medio de la ocupación estadounidense y la tensión de la Guerra Fría, este colectivo multidisciplinario reunió a jóvenes compositores, artistas plásticos, poetas, diseñadores de iluminación y teóricos que rechazaban tanto el academicismo nacionalista tradicional como el realismo socialista imperante. La agrupación aprovechó la introducción de nuevas tecnologías en el mercado nipón —como la cinta magnetofónica, la fotografía de alta sensibilidad, la diapositiva y los sintetizadores primitivos— para construir un lenguaje estético inédito en Asia. Lejos de aislarse en el trauma bélico, el taller dialogó intensamente con la vanguardia europea y estadounidense, reinterpretando el surrealismo, la música concreta y la abstracción geométrica desde una sensibilidad profundamente urbana y tecnológica.",
+    "teorico": "El colectivo no publicó un manifiesto dogmático, sino que operó bajo el principio del laboratorio permanente y la colaboración interartística radical. Su postulado central era la disolución de las fronteras entre disciplinas: la música ya no era solo sonido, sino espacio y luz; las artes visuales debían incorporar el movimiento, el tiempo y la proyección lumínica. Influenciados por la estética de la Bauhaus y el concepto de la 'obra de arte total' (Gesamtkunstwerk), los miembros del Jikken Kōbō investigaron cómo la máquina y el objeto industrial podían humanizarse a través del gesto artístico. Criticaron la separación burguesa entre la alta cultura y la técnica moderna, postulando que el artista contemporáneo debía dominar los medios de comunicación de masas y los dispositivos óptico-acústicos. Sus montajes en vivo —pioneros del arte multimedia global— integraban proyecciones simultáneas de diapositivas, danza contemporánea, música electroacústica y poesía fonética, anticipando en años las prácticas del happening y el arte de los nuevos medios.",
+    "obrasClave": "• 'Joyas de la distancia' (1951-1953), ballet audiovisual con música de Tōru Takemitsu y escenografía de Shūzō Takiguchi.\n• 'Ballet Joy' (1955), obra multimedia que combinaba proyecciones lumínicas automatizadas y música concreta.\n• 'La piel de la tortuga' (1952), concierto-performance experimental que integraba ruidos industriales y poesía fonética.\n• Exposiciones colectivas en la Galería Takashimaya (Tokio, 1953), hitos del arte objeto y el diseño constructivista en Japón.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "No buscamos ilustrar la tecnología con arte, ni adornar la ciencia con belleza; buscamos un nuevo organismo donde el sonido, la luz y la materia nazcan al mismo tiempo.",
+        "fuente": "Shūzō Takiguchi, notas de catálogo del Jikken Kōbō (1953)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Para realizar sus conciertos experimentales, el grupo fabricaba sus propios instrumentos rudimentarios utilizando resortes de colchón, latas de metal y circuitos de radio reciclados del mercado negro de Tokio.",
+        "fuente": "Crónica de la posguerra tokiota"
+      }
+    ],
+    "referencias": {
+      "cine": "Documentales sobre el arte de posguerra en Japón y cortometrajes experimentales de Matsumoto Toshio.",
+      "libros": "'Japanese Art after 1945: Scream Against the Sky' de Alexandra Munroe.",
+      "musica": "'Requiem para cuerdas' de Tōru Takemitsu y composiciones de música concreta de Kuniharu Akiyama."
+    },
+    "fecha": "2026-12-14"
   }
 ]
