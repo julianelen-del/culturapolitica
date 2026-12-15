@@ -372,5 +372,42 @@
       "musica": "Canciones y himnos del circuito alternativo de la extrema derecha italiana de los años 70 y repertorio de música contestataria de la época."
     },
     "fecha": "2026-12-14"
+  },
+  {
+    "espectro": "Extrema Derecha · Nacionalismo Colonial / Militarismo Contra-insurgente",
+    "periodo": "1961-1962 · Argelia francesa y Francia metropolitana",
+    "titulo": "Organisation armée secrète (OAS)",
+    "subtitulo": "Organización paramilitar clandestina opuesta a la independencia de Argelia mediante el terrorismo urbano, el sabotaje y el magnicidio.",
+    "wikiImgs": [
+      {
+        "query": "Organisation armée secrète",
+        "caption": "Simbología e iconografía distintiva de la OAS durante el conflicto francobelga-argelino."
+      },
+      {
+        "query": "Raoul Salan",
+        "caption": "El general Raoul Salan, oficial de alto rango del ejército francés y cofundador de la OAS."
+      }
+    ],
+    "historicoSocial": "La Organisation armée secrète (OAS) emergió en febrero de 1961, en las etapas finales de la Guerra de Argelia (1954-1962), como reacción violenta ante el viraje geopolítico de la Quinta República Francesa impulsado por Charles de Gaulle hacia la autodeterminación argelina. Integrada por sectores disidentes de las Fuerzas Armadas francesas, colonos europeos (pieds-noirs) y militantes de extrema derecha, la organización canalizó el resentimiento del trauma de la descolonización tras la pérdida de Indochina. El estancamiento socioeconómico argelino, la polarización identitaria entre colonos e indígenas, y la fractura institucional del aparato de seguridad tras el fallido golpe de Estado de los generales en Argel de 1961, proporcionaron el marco histórico para una insurrección clandestina armada orientada a preservar la «Algérie française» a través del terrorismo urbano indiscriminado en Argel, Orán y la metrópoli.",
+    "teorico": "Doctrinalmente, la OAS sintetizó el nacionalismo colonial, el anticomunismo radical de la Guerra Fría y los principios teóricos de la guerra revolucionaria desarrollados por oficiales veteranos de Indochina. Concebía la decolonización no como una transformación histórica irreversible, sino como una conspiración geopolítica y un acto de alta traición ejecutado por el gobierno de París. Su estrategia operacional abarcó desde el sabotaje masivo de infraestructuras y ejecuciones sumarias de civiles argelinos, hasta intentos directos de magnicidio contra De Gaulle, destacando el atentado de Petit-Clamart en 1962. El desmantelamiento de la OAS por los servicios de inteligencia franceses, sumado al aislamiento diplomático tras los Acuerdos de Évian y el éxodo masivo de la población colona, condujo al colapso definitivo de la estructura en 1962 y al posterior encarcelamiento y juzgamiento de su cúpula militar.",
+    "documentos": "Manifiesto de Madrid (1961); Apelaciones y comunicados de la dirección clandestina del general Raoul Salan (1961-1962); Expedientes judiciales del Alto Tribunal Militar en el juicio contra Jean-Marie Bastien-Thiry (1963).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "L'OAS frappe où elle veut, quand elle veut et comme elle veut (La OAS golpea donde quiere, cuando quiere y como quiere).",
+        "fuente": "Consigna y volante propagandístico de la dirección de la OAS, Argel, 1961"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El atentado contra el presidente Charles de Gaulle en Petit-Clamart, organizado por el teniente coronel de la fuerza aérea Jean-Marie Bastien-Thiry usando ametralladoras MAT-49, sirvió como premisa histórica e inspiración directa para la famosa novela de suspenso 'El día del Chacal' de Frederick Forsyth.",
+        "fuente": "Investigación judicial de la Prefectura de Policía de París, 1962"
+      }
+    ],
+    "referencias": {
+      "cine": "Chacal (The Day of the Jackal, 1973) de Fred Zinnemann; La batalla de Argel (1966) de Gillo Pontecorvo.",
+      "libros": "A Savage War of Peace: Algeria 1954-1962 de Alistair Horne; L'OAS: Histoire d'une organisation secrète de Rémi Kauffer.",
+      "musica": "Canciones de resistencia y marchas de la Legión Extranjera vinculadas al ambiente político de los pieds-noirs (1961-1962)."
+    },
+    "fecha": "2026-12-15"
   }
 ]

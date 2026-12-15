@@ -334,5 +334,41 @@
       "musica": "'Requiem para cuerdas' de Tōru Takemitsu y composiciones de música concreta de Kuniharu Akiyama."
     },
     "fecha": "2026-12-14"
+  },
+  {
+    "corriente": "Vanguardia artística y literaria · 1962–1978",
+    "titulo": "CoBrA: La furia infantil de la materia y el mito recuperado",
+    "subtitulo": "Un estallido pictórico transnacional que unió Copenhague, Bruselas y Ámsterdam frente al racionalismo académico.",
+    "wikiImgs": [
+      {
+        "query": "CoBrA (art movement)",
+        "caption": "Murales colectivos y experimentación matérica del grupo CoBrA."
+      },
+      {
+        "query": "Asger Jorn",
+        "caption": "Obra pictórica de Asger Jorn, cofundador y teórico de la corriente."
+      }
+    ],
+    "historicoSocial": "Surgido en París en noviembre de 1948, el movimiento CoBrA —cuyo acrónimo remite a las capitales de sus fundadores: Copenhague, Bruselas y Ámsterdam— nació de las cenizas de una Europa devastada por la Segunda Guerra Mundial. En un continente que intentaba reconstruir su tejido moral e institucional, estos artistas rechazaron tanto el academicismo burgués como el formalismo estéril de la abstracción geométrica y el realismo socialista impuesto. La posguerra exigía una tabula rasa cultural que reconectara con los instintos primarios del ser humano. Influenciados por el marxismo heterodoxo y el psicoanálisis, los miembros del grupo encontraron en el arte de los niños, el folclore nórdico y el arte marginal o 'brut' una vía de escape urgente. Frente a la paranoia de la Guerra Fría y la tecnificación alienante, CoBrA propuso una comunidad artística internacional sin fronteras nacionales, basada en la cooperación radical y el rechazo frontal a la especialización burguesa del trabajo artístico.",
+    "teorico": "El fundamento teórico de CoBrA se anclaba en la espontaneidad absoluta, el automatismo psíquico heredado del surrealismo y la fe inquebrantable en la creatividad popular. Rechazaban la pintura de caballete tradicional y el diseño preconcebido; para ellos, el lienzo era un campo de batalla dinámico donde la materia cobraba vida propia a través del gesto violento, el color crudo y la textura espesa. Sus postulados estéticos abogaban por la recuperación del mito, el tótem y la máscara, entendidos no como repertorio exótico, sino como expresiones universales de un inconsciente colectivo liberado. En sus manifiestos, redactados principalmente por Asger Jorn y Christian Dotremont, defendían que el arte debía ser una actividad vital, colectiva y antropológica, donde la distinción entre creador y espectador se disolviera. La colaboración entre poetas y pintores dio lugar a las llamadas 'pinturas-palabras', obras híbridas donde la caligrafía infantil y el trazo monstruoso devoraban cualquier pretensión de claridad racional.",
+    "obrasClave": "1. Asger Jorn, 'Stalingrad, le non-lieu ou le rire de la courageux' (1957-1972), monumental mural que encarna la tragedia bélica mediante una furiosa amalgama de rostros desfigurados. 2. Karel Appel, 'Questioning Children' (1949), un grito pictórico inspirado en los dibujos infantiles de la posguerra europea. 3. Pierre Alechinsky, 'Night', obra donde la caligrafía automática y el ritmo frenético dominan el plano pictórico.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El arte no es una cuestión de gusto; es una cuestión de vida o muerte.",
+        "fuente": "Asger Jorn, Manifiesto de CoBrA (1948)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante sus encuentros de trabajo colectivo en Dinamarca, los artistas solían pintar simultáneamente sobre el mismo lienzo, borrando las firmas individuales y firmando con el nombre genérico del grupo o simplemente como 'CoBrA'.",
+        "fuente": "Crónica de las comunas artísticas de Silkeborg"
+      }
+    ],
+    "referencias": {
+      "cine": "Documental 'CoBrA' (Jørgen Roos, 1969).",
+      "libros": "Willem Sandberg, 'CoBrA' (Editions de Beaune, 1950) y los ensayos recogidos en la revista 'Le Petit Cobra'.",
+      "musica": "Improvisaciones libres de jazz europeo contemporáneo al movimiento (Ornette Coleman y el free jazz como eco sonoro paralelo)."
+    },
+    "fecha": "2026-12-15"
   }
 ]
