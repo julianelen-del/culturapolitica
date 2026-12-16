@@ -370,5 +370,41 @@
       "musica": "Improvisaciones libres de jazz europeo contemporáneo al movimiento (Ornette Coleman y el free jazz como eco sonoro paralelo)."
     },
     "fecha": "2026-12-15"
+  },
+  {
+    "corriente": "Vanguardia histórica · 1916–1924",
+    "titulo": "Constructivismo ruso: La ingeniería de la utopía proletaria",
+    "subtitulo": "El arte como tecnología revolucionaria al servicio de la construcción de una nueva sociedad soviética.",
+    "wikiImgs": [
+      {
+        "query": "Constructivismo (arte)",
+        "caption": "Ejemplo de estética constructivista aplicada al diseño y la geometría."
+      },
+      {
+        "query": "Monumento a la Tercera Internacional",
+        "caption": "Maqueta de la monumental torre de Vladímir Tatlin, máxima expresión arquitectónica del movimiento."
+      }
+    ],
+    "historicoSocial": "Surgido en el epicentro de la Revolución de Octubre de 1917, el Constructivismo ruso no fue meramente un movimiento estético, sino una respuesta radical a la urgencia de reconstruir un país devastado por la Primera Guerra Mundial y la guerra civil. Los artistas rusos abrazaron el marxismo y el industrialismo, convencidos de que las bellas artes burguesas y la pintura de caballete habían muerto. Ante la necesidad de educar a las masas analfabetas y consolidar el nuevo Estado obrero, el arte salió de los museos para integrarse en la producción fabril, el diseño gráfico, la arquitectura y la propaganda política. La fe ciega en la tecnología, el maquinismo y la ingeniería se convirtió en el motor ideológico de una vanguardia que buscaba materializar la utopía comunista a través de formas geométricas puras, funcionales y colectivizadas.",
+    "teorico": "Los constructivistas rechazaron el arte por el arte y proclamaron la muerte del artista puro para dar paso al «artista-ingeniero». En el histórico debate del Instituto de Cultura Artística (Inkhuk) en Moscú, figuras como Aleksandr Ródchenko, Stepánova y Vladímir Tatlin abandonaron la representación ilusionista para centrarse en la «construcción» material. Reemplazaron la composición pictórica por la tectónica, la textura y la construcción espacial, utilizando materiales industriales como vidrio, hierro, acero y madera contrachapada. El Manifiesto Realista (1920), redactado por Naum Gabo y Antoine Pevsner, aunque divergente en su rechazo al utilitarismo absoluto, cimentó el culto al espacio y al tiempo como elementos plásticos dinámicos. La consigna era clara: el arte debía ser útil, accesible y un engranaje más en la transformación social de la vida cotidiana.",
+    "obrasClave": "1. Monumento a la Tercera Internacional (Vladímir Tatlin, 1919-1920), maqueta utópica en espiral de hierro y vidrio. 2. Cartel propagandístico ¡A los pueblos del mundo! (El Lissitzky, 1919), obra clave del fotomontaje y la tipografía constructivista. 3. Diseños para la revista Lef (Aleksandr Ródchenko, 1923), hitos del diseño gráfico y la fotografía de ángulo picado.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "¡Abajo el arte, viva la técnica industrial! ¡Abajo el arte conservador que oculta la impotencia de la humanidad, el arte es el comunismo!",
+        "fuente": "Manifiesto del Grupo de Trabajadores de Primer Plano (1920)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "La emblemática Torre de Tatlin nunca pudo construirse a escala real debido a la escasez crónica de acero y recursos económicos en la Rusia soviética posterior a la guerra civil, quedando reducida a una de las maquetas más influyentes de la historia de la arquitectura moderna.",
+        "fuente": "Historia de la arquitectura soviética"
+      }
+    ],
+    "referencias": {
+      "cine": "El hombre de la cámara (Dziga Vértov, 1929)",
+      "libros": "El constructivismo ruso (S. O. Khan-Magomedov, 1986)",
+      "musica": "Música para una máquina de aserrar (Aleksandr Mosolov, 1928)"
+    },
+    "fecha": "2026-12-16"
   }
 ]

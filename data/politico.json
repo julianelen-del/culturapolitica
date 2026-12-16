@@ -409,5 +409,46 @@
       "musica": "Canciones de resistencia y marchas de la Legión Extranjera vinculadas al ambiente político de los pieds-noirs (1961-1962)."
     },
     "fecha": "2026-12-15"
+  },
+  {
+    "espectro": "Extrema Izquierda · Narodnik / Anarcocomunismo",
+    "periodo": "1879 - 1883 · Imperio Ruso",
+    "titulo": "Naródnaya Volia (Voluntad del Pueblo)",
+    "subtitulo": "Organización revolucionaria rusa precursora de la violencia política moderna y del tiranicidio sistemático contra la autocracia zarista.",
+    "wikiImgs": [
+      {
+        "query": "Narodnaya Volya",
+        "caption": "Miembros del comité ejecutivo de Naródnaya Volia, responsables del regicidio de Alejandro II."
+      },
+      {
+        "query": "Sofía Perévskaya",
+        "caption": "Sofía Perévskaya, dirigente clave que planificó y supervisó el atentado mortal contra el Zar."
+      }
+    ],
+    "historicoSocial": "Naródnaya Volia surgió en el contexto del fracaso del movimiento 'Id a el pueblo' (V narod), en el cual intelectuales narodniks intentaron politizar infructuosamente al campesinado ruso. La profunda rigidez autocrática del Imperio Ruso, combinada con una crisis agraria persistente, la represión sistemática de cualquier forma de disidencia pacífica y la ausencia de canales institucionales de representación, catalizaron un giro radical. Los revolucionarios concluyeron que el derrocamiento del zarismo requería la destrucción de la cúspide del Estado a través del terrorismo centralizado. Al priorizar el impacto político directo sobre la agitación de masas a largo plazo, la organización estructuró un modelo celular clandestino que sentó las bases operativas para los futuros movimientos revolucionarios del siglo XX en Europa y Eurasia.",
+    "teorico": "Doctrinalmente, la organización combinó elementos del socialismo agrario ruso con tácticas insurreccionales derivadas del blanquismo y del anarquismo. Su principal aportación teórica fue la sistematización del 'terrorismo político' como herramienta para desestabilizar el poder autocrático, fracturar el aparato de seguridad estatal y provocar una insurrección popular generalizada. A través de documentos internos y su órgano de prensa homónimo, argumentaron que el asesinato del zar Alejandro II desencadenaría una crisis terminal del régimen. Paradójicamente, aunque lograron su objetivo táctico con el regicidio de 1881, el resultado estratégico fue opuesto al previsto: el Estado ruso respondió con una represión implacable, la ejecución de la cúpula dirigente y el reforzamiento policial bajo Alejandro III, desarticulando por completo la estructura organizativa.",
+    "documentos": [
+      "Programa del Comité Ejecutivo de Naródnaya Volia (1879)",
+      "Carta al Zar Alejandro III de los miembros del Comité Ejecutivo (1881)",
+      "Manifiesto a todos los campesinos rusos (1880)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Un partido revolucionario es defensor de los intereses del pueblo y de la libertad de Rusia solo cuando marcha firmemente hacia su objetivo, sin temor a ningún sacrificio.",
+        "fuente": "Programa del Comité Ejecutivo de Naródnaya Volia, 1879"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Entre los conspiradores que fabricaron las bombas utilizadas para atentar contra el zar Alejandro II se encontraba Nikolai Kibalchich, quien, estando encarcelado y a la espera de su ejecución en la horca, diseñó los planos de un prototipo temprano de motor de reacción espacial.",
+        "fuente": "Archivos judiciales del juicio a los perovtsianos, 1881"
+      }
+    ],
+    "referencias": {
+      "cine": "The Sofya Perovskaya (Sofya Perovskaya, 1967)",
+      "libros": "Los demonios de Fiódor Dostoyewski (referencia literaria e ideológica contemporánea) y 'Road to Revolution' de Franco Venturi",
+      "musica": "Himnos revolucionarios rusos adaptados y coros cosacos clandestinos del siglo XIX"
+    },
+    "fecha": "2026-12-16"
   }
 ]
