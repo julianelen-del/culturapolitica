@@ -406,5 +406,41 @@
       "musica": "Música para una máquina de aserrar (Aleksandr Mosolov, 1928)"
     },
     "fecha": "2026-12-16"
+  },
+  {
+    "corriente": "Neo-vanguardia intermedial · 1961–1978",
+    "titulo": "Fluxus: La disolución del arte en el flujo de la vida cotidiana",
+    "subtitulo": "La subversión anti-institucional de la acción musical, el evento efímero y la poética de la insignificancia.",
+    "wikiImgs": [
+      {
+        "query": "Fluxus",
+        "caption": "Festival Fluxus de Música Novísima en Wiesbaden (1962), concierto inaugural del movimiento."
+      },
+      {
+        "query": "George Maciunas",
+        "caption": "George Maciunas, diseñador, artista y principal articulador del colectivo Fluxus."
+      }
+    ],
+    "historicoSocial": "Surgido a principios de la década de 1960 en un entorno geopolítico signado por la Guerra Fría, la reconstrucción posbélica en Europa Occidental y la pujanza del consumismo industrial estadounidense, Fluxus emergió como un colectivo transnacional de artistas, músicos y poetas sin sede geográfica fija. Con núcleos operativos en Nueva York, Wiesbaden, Tokio y París, el movimiento reaccionó críticamente contra la mercantilización del objeto artístico dentro del sistema de galerías posmoderno y la hegemonía del Expresionismo Abstracto. La conmoción política de la época, los movimientos por los derechos civiles y las crecientes tensiones anticapitalistas alimentaron una actitud de desconfianza radical hacia el elitismo cultural burgués. En este escenario de transformación mediática y desilusión ideológica, Fluxus promovió una red de distribución alternativa —basada en cajas de edición, publicaciones por correo y festivales autogestionados— que buscaba democratizar la creación estética y desafiar los límites institucionales del arte contemporáneo.",
+    "teorico": "Influenciado decisivamente por la pedagogía del silencio de John Cage y la herencia iconoclasta de Marcel Duchamp, Fluxus postuló la erradicación de las fronteras entre disciplinas artísticas a través del concepto de 'intermedia', acuñado por Dick Higgins. Teóricamente vertebrado por el Manifiesto Fluxus (1963) de George Maciunas, el colectivo abogó por un 'anti-arte' purgado de pretensión genial, centrándose en el Event Score o partitura de acción: instrucciones verbales mínimas que transformaban gestos ordinarios —como encender una vela, beber agua o pelar una manzana— en acontecimientos estéticos. La obra ya no residía en un objeto aurático e inmutable, sino en la vivencia temporal, el azar, el humor absurdo y la participación activa del espectador. Al desacralizar la autoría y valorar la materia efímera, Fluxus subvirtió la noción tradicional de maestría técnica, proponiendo que la vida misma, en su banalidad y espontaneidad, constituye la materia prima fundamental de la creación.",
+    "obrasClave": "1. Piano Piece for David Tudor #1 (La Monte Young, 1960): Partitura conceptual que instruye al intérprete a alimentar un piano con hierba y darle de beber.\n2. Cut Piece (Yoko Ono, 1964): Performance medular donde la artista permanecía sentada mientras el público cortaba gradualmente su ropa con tijeras.\n3. Fluxkit (George Maciunas et al., 1964–1965): Maletín recopilatorio de objetos, juegos y partituras producido mecánicamente para eludir el mercado del arte.\n4. Zen for Head (Nam June Paik, 1962): Acción en la que Paik sumergió su cabeza en tinta y tomate para trazar una línea sobre un rollo de papel.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Purga el mundo de la enfermedad burguesa, de la cultura intelectual, profesional e industrializada... Promueve una marea de no-arte, de realidad no-artística para ser captada por todas las personas.",
+        "fuente": "George Maciunas, Manifiesto Fluxus (1963)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante el Festum Fluxorum Fluxus de Wiesbaden en 1962, los artistas destrozaron públicamente un piano de cola en el escenario como parte de una 'composición musical'. El público burgués alemán quedó horrorizado, pero el director de la televisión local compró las ruinas del instrumento creyendo que era una inversión de arte vanguardista altamente rentable.",
+        "fuente": "Crónica de la vanguardia alemana de posguerra"
+      }
+    ],
+    "referencias": {
+      "cine": "Film No. 4 (Bottoms) (Yoko Ono, 1966); Good Morning, Mr. Orwell (Nam June Paik, 1984).",
+      "libros": "Postface / Jefferson's Birthday (Dick Higgins, 1964); Fluxus Codex (Jon Hendricks, 1988).",
+      "musica": "Composition 1960 #7 (La Monte Young, 1960); Water Music (John Cage, 1952)."
+    },
+    "fecha": "2026-12-17"
   }
 ]

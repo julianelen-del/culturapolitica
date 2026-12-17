@@ -450,5 +450,46 @@
       "musica": "Himnos revolucionarios rusos adaptados y coros cosacos clandestinos del siglo XIX"
     },
     "fecha": "2026-12-16"
+  },
+  {
+    "espectro": "Extrema Derecha · Neonazismo y Terrorismo Blanco",
+    "periodo": "1991 - 2003 · Reino Unido",
+    "titulo": "Combat 18",
+    "subtitulo": "Organización terrorista neonazi británica surgida como brazo de seguridad del partido National Front, caracterizada por su violencia indiscriminada y su estrategia de líderless resistance.",
+    "wikiImgs": [
+      {
+        "query": "Combat 18",
+        "caption": "Insignia y símbolos asociados a la red clandestina Combat 18 en el Reino Unido."
+      },
+      {
+        "query": "National Front (UK)",
+        "caption": "Contexto político de la extrema derecha británica durante las décadas de 1980 y 1990."
+      }
+    ],
+    "historicoSocial": "Combat 18 emergió a principios de la década de 1990 en un contexto de desindustrialización profunda, aumento del desempleo juvenil urbano y crecientes tensiones raciales en los suburbios británicos. El fracaso electoral de los partidos nacionalistas tradicionales y el descontento de las bases con las formas legales impulsaron la radicalización hacia tácticas de acción directa paramilitar y violencia callejera. El grupo se nutrió inicialmente de las facciones más violentas de los hooligans del fútbol, articulando una red descentralizada inspirada en el modelo estadounidense de resistencia sin líderes. Su aparición coincidió con un auge del racismo cotidiano y agresiones contra minorías étnicas, inmigrantes y militantes de izquierda, desafiando la capacidad operativa y de inteligencia de las fuerzas de seguridad del Estado británico en un periodo de transición geopolítica posterior a la Guerra Fría.",
+    "teorico": "Ideológicamente, Combat 18 carecía de una formulación intelectual sofisticada, abrevando directamente del nacionalsocialismo clásico, el supremacismo blanco y las tesis de la 'resistencia sin líderes' popularizadas por el terrorista estadounidense Louis Beam en su manual 'Leaderless Resistance'. Su nombre hacía referencia numérica a la primera y octava letras del alfabeto (A y H), en homenaje directo a Adolf Hitler. Doctrinalmente, abogaban por la violencia descentralizada y autónoma de células o individuos aislados para evitar la infiltración policial, considerando la agresión física y el terror como los únicos medios legítimos para alcanzar la supremacía racial y colapsar el sistema democrático liberal. El desenlace del grupo estuvo marcado por intensas luchas internas por el liderazgo, asesinatos de sus propios miembros por sospechas de delación, y una masiva operación policial internacional a finales de los noventa que desarticuló sus principales células operativas.",
+    "documentos": [
+      "The White Man's Guide to Fallujah / Putsch Magazine",
+      "Manual de Resistencia sin Líderes (Louis Beam, adaptado para redes europeas)",
+      "Archivos de inteligencia de la operación policial 'Operation Omega'"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Combat 18 operaba bajo la premisa de que la política convencional estaba muerta y que solo la violencia pura y descentralizada podía purificar la nación.",
+        "fuente": "Informe sociológico sobre extremismo británico, 1998"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A pesar de su retórica antiestatal y ultranacionalista, investigaciones posteriores revelaron múltiples vínculos e infiltraciones de confidentes y agentes de inteligencia británicos dentro de la cúpula directiva del grupo.",
+        "fuente": "Investigaciones periodísticas e informes parlamentarios desclasificados"
+      }
+    ],
+    "referencias": {
+      "cine": "This Is England (Dir. Shane Meadows, 2006)",
+      "libros": "White Riot: The Violent Story of Combat 18 por Nick Lowles",
+      "musica": "Canciones y recopilatorios del sello Blood & Honour"
+    },
+    "fecha": "2026-12-17"
   }
 ]
