@@ -442,5 +442,41 @@
       "musica": "Composition 1960 #7 (La Monte Young, 1960); Water Music (John Cage, 1952)."
     },
     "fecha": "2026-12-17"
+  },
+  {
+    "corriente": "Neo-vanguardia latinoamericana · 1959–1961",
+    "titulo": "Neoconcretismo: La fenomenología del cuerpo y la vivencia del objeto",
+    "subtitulo": "La reorientación orgánica que liberó a la geometría abstracta del racionalismo mecanicista en Brasil.",
+    "wikiImgs": [
+      {
+        "query": "Neoconcretismo",
+        "caption": "Página del Manifiesto Neoconcreto publicado en el Jornal do Brasil en 1959."
+      },
+      {
+        "query": "Lygia Clark",
+        "caption": "Retrato de Lygia Clark, figura tutelar del movimiento neoconcreto brasileño."
+      }
+    ],
+    "historicoSocial": "El neoconcretismo emergió en Río de Janeiro a fines de la década de 1950, en una coyuntura marcada por el despegue desarrollista del presidente Juscelino Kubitschek y la feérica construcción de Brasília como utopía arquitectónica. Brasil experimentaba una acelerada modernización industrial y urbana que alimentaba un optimismo tecnocrático. Sin embargo, este proceso de transformación acelerada también generó fracturas sociales profundas y tensiones políticas que desembocarían en el golpe militar de 1964. Frente a la rigidez del arte concreto paulista, alineado con el positivismo industrialista y la lógica matemática, los artistas cariocas reaccionaron rechazando la conversión de la experiencia estética en una mera fórmula ingenieril. En este marco de ebullición social y debate sobre la identidad nacional, el neoconcretismo propuso una revisión crítica de la modernidad, exigiendo una humanización del arte que vinculara la forma geométrica con el cuerpo vivo y la praxis democrática.",
+    "teorico": "Sintetizado en el Manifiesto Neoconcreto de 1959 redactado por el poeta Ferreira Gullar, el movimiento buscó superar el racionalismo mecanicista del Grupo Ruptura de São Paulo. Fuertemente influenciados por la fenomenología de la percepción de Maurice Merleau-Ponty y la psicología de la Gestalt, los neoconcretos rechazaron la concepción de la obra como un objeto estático o una mera ilustración matemática. Postularon que la forma no existe independientemente de la vivencia del espectador; la obra se transforma en un «no-objeto», un ser viviente que cobra existencia mediante el acto perceptivo y la manipulación física. La pintura abandonó el plano bidimensional para expandirse en el espacio tridimensional mediante pliegues, relieves y estructuras habitables. La geometría abstracta perdió su frialdad científica para convertirse en una experiencia sensorial, táctil y existencial que redefinió de manera radical las fronteras entre el artista, el objeto y el público.",
+    "obrasClave": "1. Lygia Clark – Bichos (1960): Esculturas articuladas de aluminio plano que el espectador debe manipular libremente, reconfigurando la estructura geométrica de manera infinita.\n2. Hélio Oiticica – Parangolés (1964): Capas y estandartes textiles con color, capas superpuestas y texto, diseñados para ser vestidos y activados a través del baile de la favela.\n3. Lygia Pape – Livro da Criação (1959-1960): Obra tridimensional sin palabras compuesta por estructuras geométricas de cartulina que cuentan la creación del mundo a través del gesto manual del participante.\n4. Ferreira Gullar – Teoria do Não-Objeto (1959): Ensayo fundacional que teoriza la crisis de las categorías tradicionales del arte y la emergencia del arte participativo.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La obra neoconcreta no es un objeto, es una cuasi-corporeidad; su espacio no es un marco, es el propio espacio del mundo en el que existimos.",
+        "fuente": "Ferreira Gullar, Manifiesto Neoconcreto (1959)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante la exposición Opinião 65 en el Museo de Arte Moderno de Río de Janeiro, Hélio Oiticica intentó ingresar a la galería acompañado por bailarines de la escuela de samba de la favela Mangueira vistiendo sus Parangolés. La dirección del museo les prohibió la entrada por considerarlo un acto marginal, obligando a los artistas a realizar la acción performática en los jardines exteriores del museo.",
+        "fuente": "Inauguración de la exposición Opinião 65, MAM-Rio (1965)"
+      }
+    ],
+    "referencias": {
+      "cine": "Terra em Transe (Glauber Rocha, 1967); Hélio Oiticica (César Oiticica Filho, 2012)",
+      "libros": "Manifesto Neoconcreto e Teoria do Não-Objeto (Ferreira Gullar, 1959); Lygia Clark: De la superficie al cuerpo (Yve-Alain Bois, 1994)",
+      "musica": "Tropicália ou Panis et Circencis (Caetano Veloso, Gilberto Gil y Os Mutantes, 1968); Invenção (Rogério Duprat, 1968)"
+    },
+    "fecha": "2026-12-18"
   }
 ]

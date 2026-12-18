@@ -491,5 +491,42 @@
       "musica": "Canciones y recopilatorios del sello Blood & Honour"
     },
     "fecha": "2026-12-17"
+  },
+  {
+    "espectro": "Extrema Izquierda · Nacionalismo Québécois y Anticolonialismo",
+    "periodo": "1963-1970 · Canadá (Quebec)",
+    "titulo": "Front de libération du Québec (FLQ)",
+    "subtitulo": "Organización clandestina insurreccional que combinó el marxismo-leninismo con el nacionalismo de liberación nacional para forzar la independencia de Quebec.",
+    "wikiImgs": [
+      {
+        "query": "Front de libération du Québec",
+        "caption": "Símbolo del habitant del siglo XIX con escopeta, utilizado en la gráfica clandestina del FLQ."
+      },
+      {
+        "query": "Crisis de octubre",
+        "caption": "Soldados del Ejército Canadiense patrullando las calles de Montreal tras la promulgación de la Ley de Medidas de Guerra en 1970."
+      }
+    ],
+    "historicoSocial": "El desarrollo del Front de libération du Québec (FLQ) se sitúa en la rápida transformación socioeconómica de Quebec durante la llamada Revolución Tranquila de los años sesenta. Históricamente, la minoría francófona de la provincia sufría una patente marginación económica, caracterizada por la hegemonía patronal anglocanadiense y el dominio de una élite administrativa británica sobre los recursos clave. Este estancamiento estructural, combinado con la tardía industrialización y la secularización de las instituciones sociales que antes controlaba la Iglesia católica, alimentó un agudo resentimiento de clase y cultural. El triunfo de los movimientos de descolonización en Argelia, Vietnam y el Caribe impactó profundamente en la intelectualidad obrera e intelectual de Montreal. Así, un sector radicalizado teorizó que la independencia de Quebec no podía lograrse mediante las vías constitucionales del parlamentarismo burgués, sino a través de una ruptura armada anticolonialista contra el Estado federal canadiense.",
+    "teorico": "Doctrinalmente, el FLQ sintetizó el marxismo-leninismo con el nacionalismo de liberación popular, inspirándose explícitamente en Frantz Fanon, el Frente de Liberación Nacional argelino y el guevarismo. Su modelo organizativo adoptó una estructura de células clandestinas autónomas e inconexas —como las células Chenier y Libération— orientadas al sabotaje de infraestructuras anglófonas, robos de armamento y atentados con explosivos contra instituciones gubernamentales. La estrategia alcanzó su cenit y posterior colapso durante la Crisis de Octubre de 1970, con los secuestros del diplomático británico James Cross y del ministro provincial Pierre Laporte. La ulterior ejecución de Laporte provocó la drástica intervención del gobierno de Pierre Trudeau mediante la promulgación de la Ley de Medidas de Guerra, militarizando la provincia y suspendiendo las libertades civiles. Este trágico desenlace desarticuló operativamente a la organización y aisló políticamente la vía violenta frente al ascenso del nacionalismo electoralista del Parti Québécois.",
+    "documentos": "Manifiesto del FLQ (emitido por Radio-Canada, 1970); Periódico clandestino La Cognée (1963-1967); Informe de la Comisión Keable sobre actuaciones policiales (1981).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El Front de libération du Québec no es un movimiento de agresión, sino una respuesta a la agresión ejercida por el colonialismo anglocanadiense contra el pueblo trabajador de Quebec.",
+        "fuente": "Manifiesto del FLQ, leído en cadena nacional por Radio-Canada (8 de octubre de 1970)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Como condición irrevocable para liberar al diplomático británico James Cross, la célula secuestradora exigió y logró la transmisión íntegra de su manifiesto marxista en horario de máxima audiencia por la televisión pública estatal, marcando un hito mediático sin precedentes en la historia de Canadá.",
+        "fuente": "Registros históricos de la Crisis de Octubre de 1970"
+      }
+    ],
+    "referencias": {
+      "cine": "Les Ordres (Michel Brault, 1974); Octobre (Pierre Falardeau, 1994).",
+      "libros": "FLQ: Histoire d'un mouvement clandestin (Louis Fournier, 1982); The October Crisis, 1970: An Insider's View (William Tetley, 2006).",
+      "musica": "Canciones de protesta de Robert Charlebois y Paul Piché asociadas al auge del movimiento independentista québécois."
+    },
+    "fecha": "2026-12-18"
   }
 ]
