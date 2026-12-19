@@ -528,5 +528,46 @@
       "musica": "Canciones de protesta de Robert Charlebois y Paul Piché asociadas al auge del movimiento independentista québécois."
     },
     "fecha": "2026-12-18"
+  },
+  {
+    "espectro": "Extrema Izquierda · Nacionalismo Revolucionario y Marxismo",
+    "periodo": "1963 - 1970 · Perú",
+    "titulo": "Ejército de Liberación Nacional (ELN - Perú)",
+    "subtitulo": "Organización guerrillera rural inspirada en la Revolución Cubana que intentó reproducir el foco foquista en los Andes peruanos.",
+    "wikiImgs": [
+      {
+        "query": "Ejército de Liberación Nacional (Perú)",
+        "caption": "Miembros del ELN operando en la región de Tep Tep, Valle del río Jequetepeque."
+      },
+      {
+        "query": "Héctor Béjar",
+        "caption": "Héctor Béjar, principal líder político e intelectual del movimiento."
+      }
+    ],
+    "historicoSocial": "El surgimiento del Ejército de Liberación Nacional (ELN) en el Perú de 1963 se inscribe en un contexto de agudas tensiones agrarias, profunda desigualdad estructural y el impacto político de la Revolución Cubana en América Latina. Tras el fracaso de las vías electorales reformistas y la persistencia de un régimen oligárquico que marginaba a la población indígena y campesina, diversos sectores intelectuales y juveniles radicalizados concluyeron que la vía armada era el único medio para subvertir el orden establecido. Respaldados inicialmente por la euforia continental del foquismo guevarista, estos grupos intentaron articular el descontento rural con una vanguardia urbana intelectual, desafiando a un Estado peruano que aún no había implementado las reformas estructurales que transformarían la tenencia de la tierra en la década siguiente.",
+    "teorico": "Doctrinalmente, el ELN fundamentó su estrategia en la teoría del foco guerrillero desarrollada por Ernesto 'Che' Guevara y Régis Debray, postulando que el núcleo armado en zonas rurales actuaría como catalizador para generar la conciencia revolucionaria y desatar el levantamiento general de las masas campesinas. Su documento fundacional, el 'Manifiesto de Tep Tep', delineaba la necesidad de una revolución antiimperialista y socialista. Estratégicamente, la organización operó en el centro y norte del país, destacando la campaña del Valle del río Jequetepeque en 1965. Sin embargo, el aislamiento geográfico, la falta de arraigo orgánico previo entre el campesinado local y la eficaz contraofensiva contrainsurgente de las Fuerzas Armadas peruanas —que combinó operaciones militares con incipientes acciones cívicas— condujeron a su rápida derrota militar y a la captura de sus principales dirigentes.",
+    "documentos": [
+      "Manifiesto de Tep Tep (1965)",
+      "«Perú: 1965, notas sobre una experiencia guerrillera» por Héctor Béjar",
+      "Informes de inteligencia del Ministerio de Guerra del Perú"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La guerrilla no es una aventura romántica, es una guerra prolongada, difícil, en la que el enemigo utiliza todos sus recursos para destruirnos.",
+        "fuente": "Héctor Béjar, 'La revolución sin maquinaria', 1969"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A pesar de su derrota militar, paradoxalmente, muchos de los oficiales del ejército peruano que combatieron al ELN y al MIR en 1965 asimilaron el diagnóstico socioeconómico de los guerrilleros sobre la miseria rural, influyendo ideológicamente en el golpe de Estado reformista del general Juan Velasco Alvarado en 1968.",
+        "fuente": "Historiografía contemporánea de la transición militar peruana"
+      }
+    ],
+    "referencias": {
+      "cine": "Documentales y archivos históricos sobre la insurgencia en América Latina en los años sesenta.",
+      "libros": "«Retorno a la muerte: el ELN peruano: 1965» por Héctor Béjar.",
+      "musica": "Nueva Canción Latinoamericana y repertorio de protesta andina de la época."
+    },
+    "fecha": "2026-12-19"
   }
 ]

@@ -478,5 +478,41 @@
       "musica": "Tropicália ou Panis et Circencis (Caetano Veloso, Gilberto Gil y Os Mutantes, 1968); Invenção (Rogério Duprat, 1968)"
     },
     "fecha": "2026-12-18"
+  },
+  {
+    "corriente": "Vanguardia multidisciplinaria brasileña · 1967–1968",
+    "titulo": "Tropicalismo: La antropofagia sónica y la devoración de la dictadura",
+    "subtitulo": "Una guerrilla estética que devoró la cultura pop global y el folclore local para dinamitar el canon artísitico en el Brasil de la dictadura militar.",
+    "wikiImgs": [
+      {
+        "query": "Tropicália",
+        "caption": "Instalación ambiental Tropicália de Hélio Oiticica (1967), obra de arte penetrable que dio nombre al movimiento."
+      },
+      {
+        "query": "Hélio Oiticica",
+        "caption": "Hélio Oiticica, artista plástico fundamental cuya concepción espacial y participativa inspiró la estética tropicalista."
+      }
+    ],
+    "historicoSocial": "Emergido en el convulso Brasil posterior al golpe militar de 1964, el Tropicalismo irrumpió como una respuesta estética audaz frente a la creciente represión estatal y al dogmatismo de la izquierda tradicional. Entre 1967 y 1968, mientras la junta militar preparaba la promulgación del draconiano Acto Institucional N.º 5 (AI-5) que institucionalizó la censura y la tortura, una generación de jóvenes artistas bahianos y paulistas desafió la polarización ideológica de la Guerra Fría. La dictadura promovía un nacionalismo rancio y proteccionista, mientras la izquierda académica defendía un arte purista y puramente folclórico. En este sofocante clima de vigilancia policial y agitación estudiantil, el Tropicalismo utilizó la provocación visual y sonora como una forma de resistencia existencial, convirtiendo el escenario televisivo y las galerías en trincheras de libertad formal antes de que sus líderes fueran arrestados y exiliados a Londres en 1969.",
+    "teorico": "Teóricamente basado en el Manifiesto Antropófago (1928) de Oswald de Andrade, el Tropicalismo postuló la necesidad de devorar críticamente la cultura de masas occidental —el pop art, el rock psicodélico y la televisión— para digerirla junto con la bossa nova, el bolero kitsch y los ritmos afrobrasileños. Los tropicalistas rechazaron el concepto del folclore inmaculado, abrazando la contradicción entre la modernización industrial y la miseria arcaica del país. Mediante la yuxtaposición paródica, la disonancia armónica y el collage de vanguardia, desmontaron la jerarquía entre alta y baja cultura. La instalación Tropicália de Hélio Oiticica ofreció la espacialización de este concepto: la penetración física del espectador en un laberinto sensorial de plantas, guacamayos, tierra y aparatos de televisión, disolviendo el objeto artístico en una experiencia participativa, libertaria e irreverente.",
+    "obrasClave": "1. Tropicália (Hélio Oiticica, 1967): Instalación ambiental de penetración sensorial que combinaba arena, vegetación viva, guacamayos y televisores, nombrando involuntariamente al movimiento.\n2. Tropicália ou Panis et Circencis (Varios artistas, 1968): Álbum manifiesto colectivo producido por Rogério Duprat con Caetano Veloso, Gilberto Gil, Os Mutantes, Gal Costa y Tom Zé.\n3. É Proibido Proibir (Caetano Veloso, 1968): Canción y performance ruidosa presentada en el III Festival Internacional de la Canción, desatando la furia del público conservador y la izquierda estalinista.\n4. Parangolés (Hélio Oiticica, 1964–1968): Capas, estandartes y banderas textiles diseñados para ser vestidos y puestos en movimiento mediante la danza de los habitantes de las favelas.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La cultura brasileña no necesita ser protegida, necesita ser devorada. Debemos asimilar la guitarra eléctrica sin perder la samba.",
+        "fuente": "Caetano Veloso, 1968"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante la célebre interpretación de 'É Proibido Proibir' en el Teatro Tuca de São Paulo, el público indignado por la presencia de las guitarras eléctricas dio la espalda al escenario y arrojó tomates a los músicos. Caetano Veloso detuvo la música e improvisó un célebre discurso furioso contra el conformismo de la juventud estudiantil.",
+        "fuente": "III Festival Internacional da Canção (1968)"
+      }
+    ],
+    "referencias": {
+      "cine": "Terra em Transe (Glauber Rocha, 1967); Brasil Ano 2000 (Walter Lima Jr., 1969).",
+      "libros": "Verdade Tropical (Caetano Veloso, 1997); Tropicália: Alegria, Alegria (Celso Favaretto, 1979).",
+      "musica": "Tropicália ou Panis et Circencis (Caetano Veloso, Gilberto Gil, Os Mutantes, 1968); Os Mutantes (Os Mutantes, 1968)."
+    },
+    "fecha": "2026-12-19"
   }
 ]
