@@ -569,5 +569,46 @@
       "musica": "Nueva Canción Latinoamericana y repertorio de protesta andina de la época."
     },
     "fecha": "2026-12-19"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo / Teoría del Foco",
+    "periodo": "1962 - 1968 · Guatemala",
+    "titulo": "Movimiento Revolucionario 13 de Noviembre (MR-13)",
+    "subtitulo": "Organización guerrillera de origen castrense que inauguró la lucha armada rural en Centroamérica bajo la influencia directa de la Revolución Cubana.",
+    "wikiImgs": [
+      {
+        "query": "Movimiento Revolucionario 13 de Noviembre",
+        "caption": "Militantes y combatientes del MR-13 en las zonas montañosas de la región oriental de Guatemala."
+      },
+      {
+        "query": "Luis Turcios Lima",
+        "caption": "Marco Antonio Yon Sosa y Luis Turcios Lima, oficiales disidentes del Ejército de Guatemala y fundadores de la organización."
+      }
+    ],
+    "historicoSocial": "El MR-13 emergió en el contexto de la profunda inestabilidad política y social de Guatemala tras el golpe de Estado de 1954, patrocinado por la CIA, que derrocó al gobierno democrático de Jacobo Árbenz y clausuró las vías de reforma agraria y modernización capitalista. La frustración ante el cierre sistemático de los canales democráticos, la subordinación del Estado a los intereses de la oligarquía terrateniente y el enclave bananero estadounidense, sumados al influjo geopolítico de la Revolución Cubana de 1959, radicalizaron a sectores del movimiento popular y a jóvenes oficiales del Ejército. Estos oficiales, descontentos con la corrupción castrense y el entreguismo gubernamental, protagonizaron la asonada militar fallida del 13 de noviembre de 1960. Tras el fracaso, los sublevados sobrevivientes se replegaron a las áreas rurales del oriente guatemalteco, donde establecieron bases guerrilleras e intentaron articular el descontento campesino y indígena en una estrategia insurreccional prolongada.",
+    "teorico": "Doctrinalmente, el MR-13 se nutrió inicialmente del nacionalismo antiimperialista y de la insubordinación castrense, evolucionando rápidamente hacia el marxismo-leninismo y adoptando la teoría del foco (foquismo) popularizada por Ernesto Che Guevara y Régis Debray. Su tesis central postulaba que el núcleo guerrillero rural, actuando como 'foco' insurreccional, podía acelerar las condiciones objetivas para la revolución mediante la acción armada directa, desencadenando la respuesta del Estado y aglutinando al campesinado. Teóricamente fragmentado por disputas internas sobre la subordinación político-militar y la influencia trotskista en facciones lideradas por Yon Sosa, el grupo sufrió profundas escisiones, destacando la salida del sector de Luis Turcios Lima para fundar las Fuerzas Armadas Rebeldes (FAR). El desenlace del MR-13 estuvo marcado por la contrainsurgencia militar respaldada por asesores estadounidenses, la fragmentación de la izquierda armada y la aniquilación operativa de sus estructuras rurales a finales de la década de 1960.",
+    "documentos": [
+      "Manifiesto del Movimiento Revolucionario 13 de Noviembre (1960)",
+      "Declaración Político-Militar del MR-13 y su programa agrario (1964)",
+      "Tesis de la guerra popular prolongada y el foquismo en Guatemala"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La lucha armada es el único camino que nos queda a los revolucionarios para rescatar la soberanía patria y sacudirnos el yugo de la oligarquía y el imperialismo.",
+        "fuente": "Manifiesto fundacional del MR-13, 1962"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El MR-13 fue una de las pocas experiencias guerrilleras latinoamericanas en las que sus fundadores principales no provenían de la universidad o los partidos políticos tradicionales, sino de las filas de oficiales formados en la Escuela Politécnica del propio Ejército de Guatemala.",
+        "fuente": "Historiografía contemporánea sobre los orígenes del conflicto armado en Guatemala"
+      }
+    ],
+    "referencias": {
+      "cine": "Gaspar Ilom (Documental histórico sobre las raíces de la guerrilla en Guatemala)",
+      "libros": "Sociología de un golpe: Guatemala 1954 de Edelberto Torres Rivas / Guatemala: La historia silenciada de Carlos Figueroa Ibarra",
+      "musica": "Canciones de protesta y nueva trova centroamericana vinculadas a la memoria histórica de los movimientos armados de los años sesenta."
+    },
+    "fecha": "2026-12-20"
   }
 ]

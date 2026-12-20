@@ -514,5 +514,41 @@
       "musica": "Tropicália ou Panis et Circencis (Caetano Veloso, Gilberto Gil, Os Mutantes, 1968); Os Mutantes (Os Mutantes, 1968)."
     },
     "fecha": "2026-12-19"
+  },
+  {
+    "corriente": "Vanguardia literaria y artística · 1916–1924",
+    "titulo": "Creacionismo: El poema como artefacto absoluto y autónomo",
+    "subtitulo": "La emancipación de la palabra de su servidumbre descriptiva para fundar realidades puramente estéticas.",
+    "wikiImgs": [
+      {
+        "query": "Vicente Huidobro",
+        "caption": "Vicente Huidobro, máximo exponente y teórico del Creacionismo."
+      },
+      {
+        "query": "Altazor (poemario)",
+        "caption": "Portada de 'Altazor o el viaje en paracaídas', obra cumbre del movimiento."
+      }
+    ],
+    "historicoSocial": "Surgido en el fragor de la Primera Guerra Mundial, el Creacionismo floreció en los cafés parisinos y en el exilio cosmopolita, donde la intelectualidad latinoamericana y europea presenció la bancarrota moral de la civilización occidental. En este clima de crisis de la representación tradicional, poetas como el chileno Vicente Huidobro articularon una respuesta radical frente al colapso de los valores burgueses y el desencanto positivista. La modernidad técnica, la aceleración urbana y la irrupción de las máquinas exigían un lenguaje que no se limitara a reflejar el mundo dado, sino que compitiera con la naturaleza misma. El movimiento operó como un puente transatlántico entre la vanguardia parisina de Apollinaire o Reverdy y la agitación lírica del cono sur, consolidando una sensibilidad donde el artista asumía una soberanía absoluta frente a la realidad fenoménica.",
+    "teorico": "El postulado fundamental del Creacionismo, acuñado célebremente por Huidobro en su manifiesto 'Non Serviam' (1916) y profundizado en sus conferencias en París, dictaminaba que el poeta no debe imitar ni describir las cosas, sino crear realidades que no existirían sin él. La obra literaria se concebía como un artefacto autónomo, un objeto verbal cerrado sobre sí mismo que prescindía de la anécdota, el sentimentalismo y la función documental. Formalmente, esto implicaba la abolición de la puntuación convencional, la disposición gráfica audaz de los versos en la página a la manera de caligramas, el uso de metáforas disyuntivas donde los términos distantes se funden por shock eléctrico, y la supremacía de la imagen pura. El poema dejaba de ser ventana para convertirse en vitral autosuficiente.",
+    "obrasClave": "1. 'Horizon carré' (1917) de Vicente Huidobro, poemario bilingüe publicado en París que materializa la estética de la imagen pura. 2. 'Ecuatorial' (1918) de Vicente Huidobro, libro clave estructurado como un gran canto lírico a la aviación y la ruptura espacial. 3. 'Altazor o el viaje en paracaídas' (1931) de Vicente Huidobro, obra maestra donde la caída libre del yo poético disuelve el lenguaje hasta el balbuceo metafísico y la glossolalia.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Por qué cantáis la rosa, ¡oh poetas! / Hacedla florecer en el poema.",
+        "fuente": "Vicente Huidobro, 'Arte Poética' (1916)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Vicente Huidobro protagonizó una célebre y tempestuosa disputa de autoría con el poeta francés Pierre Reverdy sobre quién había inventado realmente el Creacionismo, lo que fracturó permanentemente su estrecha amistad en el París de la posguerra.",
+        "fuente": "Crónica literaria de las vanguardias parisinas"
+      }
+    ],
+    "referencias": {
+      "cine": "L'Inhumaine (Marcel L'Herbier, 1924) y Entr'acte (René Clair, 1924).",
+      "libros": "Manifestones de Vicente Huidobro y 'Antología de la poesía creacionista' de diversos autores.",
+      "musica": "Composiciones para piano de Erik Satie y las 'Cinco piezas para orquesta' de Arnold Schoenberg."
+    },
+    "fecha": "2026-12-20"
   }
 ]
