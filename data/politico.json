@@ -610,5 +610,46 @@
       "musica": "Canciones de protesta y nueva trova centroamericana vinculadas a la memoria histórica de los movimientos armados de los años sesenta."
     },
     "fecha": "2026-12-20"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo y Antikolonialismus",
+    "periodo": "1960 - 1972 · República Federal de Alemania y Berlín Occidental",
+    "titulo": "Sozialistisches Patientenkollektiv (SPK)",
+    "subtitulo": "Colectivo radical surgido en la Universidad de Heidelberg que postulaba la enfermedad mental como producto insalubre del capitalismo tardío y cuya célula armada se integró en la órbita de la RAF.",
+    "wikiImgs": [
+      {
+        "query": "Sozialistisches Patientenkollektiv",
+        "caption": "Sede del Sozialistisches Patientenkollektiv en Heidelberg, 1970."
+      },
+      {
+        "query": "Wolfgang Huber",
+        "caption": "Wolfgang Huber, psiquiatra y cofundador del SPK."
+      }
+    ],
+    "historicoSocial": "El surgimiento del Sozialistisches Patientenkollektiv (SPK) a finales de la década de 1960 debe entenderse en el contexto de la agitación estudiantil alemana, el Mayo francés y el profundo rechazo a las estructuras académicas y psiquiátricas tradicionales de la posguerra. La República Federal de Alemania experimentaba una intensa polarización política, marcada por el cuestionamiento generacional al pasado nazi de las instituciones estatales, la Guerra de Vietnam y la consolidación del Estado de bienestar capitalista. En este escenario, la Universidad de Heidelberg se convirtió en un foco de experimentación sociopolítica donde las teorías antipsiquiátricas de la época confluyeron con el marxismo revolucionario. La medicina y la psiquiatría institucional fueron percibidas por sectores radicalizados no como ciencias neutrales, sino como mecanismos de control social y normalización al servicio de la burguesía industrial y el orden estatal.",
+    "teorico": "Doctrinalmente, el SPK se fundamentó en la premisa radical de que 'la enfermedad es el arma del hombre contra las condiciones capitalistas'. Su ideólogo principal, el psiquiatra Wolfgang Huber, postulaba que el sufrimiento psíquico no era un desorden orgánico individual, sino la manifestación patológica inevitable de la opresión socioeconómica del capitalismo tardío. Bajo el lema '¡Hagan de la enfermedad un arma!', la organización exigía la destrucción del sistema médico burgués y la transformación de los pacientes en sujetos revolucionarios. Teóricamente, el SPK evolucionó desde la agitación institucional y la terapia colectiva hacia la clandestinidad y la acción armada directa, a medida que la represión estatal y el cierre de sus espacios de actuación se intensificaron. Varios de sus miembros clave, tras el colapso del colectivo en 1971 y la detención de sus líderes, pasaron a engrosar las filas de la Fracción del Ejército Rojo (RAF), fusionando la crítica psiquiátrica con la guerrilla urbana.",
+    "documentos": [
+      "SPK: Aus der Krankheit eine Waffe machen (Manifiesto fundacional y recopilación teórica, 1972)",
+      "Actas del proceso judicial contra Wolfgang Huber y otros miembros del SPK (Stuttgart, 1973)",
+      "Comunicados internos del Colectivo de Pacientes Socialistas sobre la abolición del hospital psiquiátrico"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La enfermedad es el arma del hombre contra las condiciones capitalistas de existencia; la curación sólo puede lograrse mediante la destrucción de este sistema.",
+        "fuente": "Manifiesto del Sozialistisches Patientenkollektiv (SPK), 1970"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A diferencia de otros grupos armados de la época que operaban desde la exterioridad estudiantil o obrera, el SPK operaba formalmente dentro de una clínica universitaria pública, utilizando consultas médicas reales como plataformas de proselitismo político antes de su paso a la clandestinidad.",
+        "fuente": "Historiografía de los movimientos armados en la RFA"
+      }
+    ],
+    "referencias": {
+      "cine": "Der Baader Meinhof Complex (Dir. Uli Edel, 2008) - Contextualiza la transición de militantes de Heidelberg a la RAF.",
+      "libros": "Gerd Koenen: Vesper, Ensslin, Baader. Aus den Terrorjahren der Bundesrepublik.",
+      "musica": "Ton Steine Scherben - Canciones de agitación y protesta de la contracultura alemana de los años 70."
+    },
+    "fecha": "2026-12-21"
   }
 ]

@@ -550,5 +550,41 @@
       "musica": "Composiciones para piano de Erik Satie y las 'Cinco piezas para orquesta' de Arnold Schoenberg."
     },
     "fecha": "2026-12-20"
+  },
+  {
+    "corriente": "Vanguardia literaria y artística · 1921–1927",
+    "titulo": "Zenit: El baluarte yugoslavo del cenitismo y la barbarie pacífica",
+    "subtitulo": "La síntesis balcánica entre el constructivismo, el futurismo y la utopía de un hombre nuevo europeo.",
+    "wikiImgs": [
+      {
+        "query": "Zenit (magazine)",
+        "caption": "Portada de la revista Zenit, epicentro de la vanguardia internacional en Belgrado y Zagreb."
+      },
+      {
+        "query": "Ljubomir Micić",
+        "caption": "Ljubomir Micić, fundador y principal ideólogo del movimiento cenitista."
+      }
+    ],
+    "historicoSocial": "Surgido en los escombros humeantes de la Primera Guerra Mundial y el colapso de los imperios austrohúngaro y otomano, el cenitismo (Zenitizam) brotó en el Reino de los Serbios, Croatas y Eslovenos. Los intelectuales de la región experimentaron una profunda desilusión ante una Europa occidental industrializada y tecnócrata, a la que acusaban de haber corrompido la cultura con su racionalismo burgués. En este contexto de reconfiguración geopolítica radical, el movimiento propuso una vía balcánica original: rechazar el chovinismo nacionalista y abrazar un internacionalismo estético. La revista *Zenit*, fundada en Zagreb en 1921 y trasladada posteriormente a Belgrado bajo la dirección de Ljubomir Micić, se convirtió en un puente magnético que conectó los Balcanes con el dadaísmo berlinés, el constructivismo ruso y el futurismo italiano, desafiando las fronteras políticas mediante el activismo tipográfico y la agitación cultural.",
+    "teorico": "El andamiaje teórico del cenitismo giraba en torno al concepto del 'hombre nuevo' (*barbarogenije* o 'barbarogenio'), una figura mítica y telúrica proveniente de los Balcanes que, incorrupta por la decadencia occidental, poseía la fuerza vital necesaria para regenerar la cultura universal. Los manifiestos cenitistas abogaban por una 'barbarie pacífica y creadora', exigiendo la destrucción total de las formas académicas y el arte burgués de caballete. Formalmente, la corriente hibridó la dinamización espacial del futurismo con la severidad geométrica del constructivismo y la audacia tipográfica del dadaísmo. La página impresa dejó de ser un mero soporte neutral para transformarse en un campo de batalla visual donde los caracteres tipográficos colisionaban, los lemas políticos se cruzaban con la poesía fonética y el arte se concebía como una herramienta de transformación social y espiritual absoluta.",
+    "obrasClave": "1. Revista Zenit (1921-1926), fundada y dirigida por Ljubomir Micić como órgano difusor internacional. 2. El manifiesto 'Zenitizam' (1921), documento fundacional que proclama la llegada del barbarogenio. 3. Los fotomontajes y diseños tipográficos de Lissitzky y Mihailo Petrov publicados en el ciclo cenitista. 4. El poemario 'Stotina sopstvenih sela' (Cien de mis propias aldeas, 1922) de Branko Ve Poljanski.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "¡Abajo el arte burgués! ¡Viva el Zenitismo, el arte cósmico del hombre nuevo que brota de la barbarie purificadora de los Balcanes!",
+        "fuente": "Ljubomir Micić, Manifiesto Zenitista, 1921"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El gobierno monárquico serbocroataesloveno prohibió y confiscó el último número de la revista *Zenit* en 1926, acusando a Micić de 'propaganda comunista disimulada bajo el modernismo estético', lo que obligó al líder vanguardista a exiliarse temporalmente en Francia.",
+        "fuente": "Archivos históricos de la policía de Belgrado, 1926"
+      }
+    ],
+    "referencias": {
+      "cine": "Manifiesta la atmósfera de la época: 'Misterios de un organismo de cine' (Ernst Hofbauer / Oskar Fischinger, 1926).",
+      "libros": "'Zenit i zenitizam (1921-1926)' de Irini Subotić; 'El barbarogenio en los Balcanes' de Ljubomir Micić.",
+      "musica": "Composiciones experimentales y ruidistas de Luigi Russolo y las vanguardias sonoras de entreguerras."
+    },
+    "fecha": "2026-12-21"
   }
 ]
