@@ -651,5 +651,46 @@
       "musica": "Ton Steine Scherben - Canciones de agitación y protesta de la contracultura alemana de los años 70."
     },
     "fecha": "2026-12-21"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo y Maoísmo",
+    "periodo": "1968 - 1993 · Turquía",
+    "titulo": "Devrimci Sol (Izquierda Revolucionaria)",
+    "subtitulo": "Organización político-militar clandestina escindida de THKP-C, protagonista de la radicalización urbana y la resistencia a los golpes militares en Turquía.",
+    "wikiImgs": [
+      {
+        "query": "Devrimci Sol",
+        "caption": "Emblema y representación gráfica utilizada por la organización clandestina Devrimci Sol."
+      },
+      {
+        "query": "Mahir Çayan",
+        "caption": "Mahir Çayan, principal teórico del THKP-C, cuyas tesis sobre la 'guerra popular urbana' influyeron decisivamente en Devrimci Sol."
+      }
+    ],
+    "historicoSocial": "El surgimiento de Devrimci Sol en 1978 se inserta en una profunda crisis socioeconómica e institucional en la Turquía de la Guerra Fría, caracterizada por una alta polarización ideológica, inestabilidad gubernamental, inflación descontrolada y una intensa conflictividad laboral. En este escenario de violencia sectaria entre paramilitares de extrema derecha (como los Lobos Grises) y grupos de la izquierda radical, el Estado turco operaba bajo la sombra de la tutela militar. La incapacidad estatal para contener la polarización propició un entorno donde las organizaciones clandestinas asumieron un rol de autodefensa armada. Tras el golpe de Estado de 1980 liderado por el general Kenan Evren, el grupo sufrió una severa represión, detenciones masivas y torturas sistemáticas, lo que obligó a sus estructuras a reorganizarse en la clandestinidad y el exilio europeo para sobrevivir al asedio militar.",
+    "teorico": "Doctrinalmente, Devrimci Sol heredó el concepto de la 'Guerra Revolucionaria Permanente' y el 'Frente' desarrollados por el Partido-Frente de Liberación Popular de Turquía (THKP-C) y su principal ideólogo, Mahir Çayan. Rechazando el economicismo y el etapismo ortodoxo, el grupo postulaba que la intervención armada mediante atentados selectivos contra figuras del aparato estatal, la policía y la OTAN rompería la pasividad de las masas y catalizaría la insurrección urbana. Su estrategia priorizaba la acción armada urbana sobre el foquismo rural. A pesar de los golpes represivos del régimen militar, la organización demostró una notable capacidad de resiliencia organizativa a lo largo de la década de 1980. Sin embargo, las fricciones internas, las deserciones y las operaciones antiterroristas estatales a principios de los años noventa condujeron a su fragmentación y a la transformación posterior de sus siglas en el Partido-Frente de Liberación Popular-Devrimci (DHKP-C).",
+    "documentos": [
+      "Manifiesto fundacional de Devrimci Sol (1978)",
+      "Documentos doctrinales del THKP-C: La revolución ininterrumpida (Kesintisiz Devrim)",
+      "Informes de juicios militares del tribunal de martial law de Estambul (1981-1985)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La lucha armada no es un medio aislado de las masas, sino la forma superior de la lucha de clases destinada a destruir el aparato represivo de la oligarquía fascista.",
+        "fuente": "Resolución interna de Devrimci Sol, compilada en archivos judiciales turcos de 1980"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A pesar de la brutal represión desatada por la junta militar tras el golpe de 1980, militantes de Devrimci Sol protagonizaron una de las fugas más espectaculares de la historia penitenciaria turca al escapar de la prisión de máxima seguridad de Sağmalcılar en Estambul en 1988 mediante un túnel cavado durante meses.",
+        "fuente": "Historiografía contemporánea sobre los movimientos armados en Turquía"
+      }
+    ],
+    "referencias": {
+      "cine": "Beni Unutma (No me olvides) y documentales sobre el golpe de Estado de 1980 en Turquía.",
+      "libros": "Tim Jacoby, 'Socialism, Nationalism and the State in Modern Turkey' y publicaciones académicas sobre la violencia política turca de los años 70.",
+      "musica": "Canciones de protesta del grupo Grup Yorum, estrechamente vinculado al entorno cultural de la izquierda radical turca."
+    },
+    "fecha": "2026-12-22"
   }
 ]

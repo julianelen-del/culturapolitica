@@ -586,5 +586,41 @@
       "musica": "Composiciones experimentales y ruidistas de Luigi Russolo y las vanguardias sonoras de entreguerras."
     },
     "fecha": "2026-12-21"
+  },
+  {
+    "corriente": "Vanguardia de posguerra · 1946–1960s",
+    "titulo": "Letrismo: La deconstrucción del lenguaje y la tiranía de la letra",
+    "subtitulo": "La radicalización poética que redujo el arte a la sílaba, el fonema y el signo visual en el París de posguerra",
+    "wikiImgs": [
+      {
+        "query": "Isidore Isou",
+        "caption": "Isidore Isou, fundador e ideólogo principal del movimiento letrista en el París de posguerra."
+      },
+      {
+        "query": "Lettrism",
+        "caption": "Composición hipergráfica letrista, donde se fusionan signos alfabéticos, pictogramas y notaciones abstractas."
+      }
+    ],
+    "historicoSocial": "El letrismo emergió en el París de 1946, en medio del desolador panorama posterior a la Segunda Guerra Mundial. Con una Europa devastada por el trauma del Holocausto, la masacre atómica y el colapso del humanismo tradicional, una nueva generación de jóvenes expatriados, encabezados por el poeta rumano Isidore Isou, experimentó un profundo desencanto hacia las instituciones culturales consolidadas. En el efervescente barrio de Saint-Germain-des-Prés, rodeados por el existencialismo sartreano y la reconstrucción política de la posguerra, los letristas consideraron que el lenguaje occidental había quedado moralmente corrupto y exhausto por la propaganda bélica y la literatura burguesa. El movimiento encarnó una revuelta generacional radical que rechazó tanto el realismo socialista del Partido Comunista Francés como la decadencia del surrealismo, exigiendo una tabula rasa cultural capaz de refundar el arte desde sus cimientos más primarios.",
+    "teorico": "La arquitectura teórica del letrismo, formulada por Isidore Isou en 'Introduction à une nouvelle poésie et à une nouvelle musique' (1947), se basa en la ley de la alternancia entre fases 'amplias' de creación y fases 'ciselantes' de destrucción. Isou sostenía que las formas artísticas tradicionales habían agotado su capacidad semántica, por lo que era necesario 'cincelar' el lenguaje hasta pulverizar la palabra y reducirla a su mínima unidad atómica: la letra y el fonema. Posteriormente, el movimiento evolucionó hacia la 'hipergrafía' o metagráfica, una técnica que integraba en una misma superficie notaciones musicales, ideogramas, alfabetos inventados y jeroglíficos. Esta estética no solo destruía la narratividad lineal, sino que buscaba crear una síntesis universal de las artes visuales y sonoras, influyendo directamente en el desarrollo posterior del cine experimental, la poesía visual y la Internacional Situacionista.",
+    "obrasClave": "1. 'Introduction à une nouvelle poésie et à une nouvelle musique' (Isidore Isou, 1947) - Manifiesto fundador y tratado formal de la poesía fonética letrista.\n2. 'Traité de bave et d'éternité' (Isidore Isou, 1951) - Película experimental emblemática que introduce la técnica de 'cine discrepante', separando de forma radical la banda sonora de la imagen deconstruida.\n3. 'Les Journaux des Dieux' (Gabriel Pomerand, 1950) - La primera novela hipergráfica de la historia, compuesta enteramente por pictogramas, notaciones alfabéticas y símbolos abstractos.\n4. 'Hurlements en faveur de Sade' (Guy Debord, 1952) - Obra cinematográfica letrista sin imágenes, consistente en alternancias de pantalla blanca con voz en off y pantalla negra en silencio total.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La poesía ya no tiene que expresar ideas o sentimientos; debe ser destruida hasta llegar a la letra, la única materia pura que queda tras el naufragio del lenguaje.",
+        "fuente": "Isidore Isou, Manifiesto letrista (1946)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "En la Semana Santa de 1950, miembros del ala radical letrista perpetraron el 'Escándalo de Notre-Dame': Michel Mourre, disfrazado de monje dominico, accedió al púlpito de la catedral durante la misa de Pascua televisada y leyó un texto blasfemo proclamando que Dios había muerto de indigestión, desatando una revuelta ciudadana en las puertas del templo.",
+        "fuente": "Acontecimiento de la Vanguardia Letrista, París (1950)"
+      }
+    ],
+    "referencias": {
+      "cine": "Traité de bave et d'éternité (Isidore Isou, 1951) y Le film est déjà commencé? (Maurice Lemaître, 1951).",
+      "libros": "Introduction à une nouvelle poésie et à une nouvelle musique (Isidore Isou, 1947) y Bilan letriste (Gabriel Pomerand, 1950).",
+      "musica": "Symphonie letriste (Isidore Isou, 1947) y Poèmes phonétiques (Maurice Lemaître, 1952)."
+    },
+    "fecha": "2026-12-22"
   }
 ]
