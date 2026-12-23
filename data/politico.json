@@ -692,5 +692,42 @@
       "musica": "Canciones de protesta del grupo Grup Yorum, estrechamente vinculado al entorno cultural de la izquierda radical turca."
     },
     "fecha": "2026-12-22"
+  },
+  {
+    "espectro": "Extrema Izquierda · Maoísmo / Antifascismo",
+    "periodo": "1975–2006 · España",
+    "titulo": "Grupos de Resistencia Antifascista Primero de Octubre (GRAPO)",
+    "subtitulo": "Brazo clandestino del PCE(r) enfocado en la desestabilización violenta de la Transición democrática española.",
+    "wikiImgs": [
+      {
+        "query": "Grupos de Resistencia Antifascista Primero de Octubre",
+        "caption": "Simbología de los GRAPO en panfletos y propaganda de la década de 1970."
+      },
+      {
+        "query": "Manuel Pérez Martínez",
+        "caption": "Manuel Pérez Martínez ('Camarada Arenas'), principal referente ideológico del PCE(r) y de los GRAPO."
+      }
+    ],
+    "historicoSocial": "La aparición de los GRAPO se contextualiza en la compleja Transición democrática española tras la muerte de Francisco Franco en noviembre de 1975. En un clima sociopolítico signado por el descontento obrero, la incertidumbre institucional y las tensiones entre el aparato estatal heredado del tardofranquismo y la demanda de reformas, ciertos sectores marxistas-leninistas rechazaron la vía pactada de la reforma constitucional. Influenciados por doctrinas antifascistas de ruptura radical y apoyados teóricamente por la escisión clandestina del Partido Comunista de España (reconstituido), consideraron la Transición como un mero recambio cosmético del régimen. Este desencanto popular y la persistencia de estructuras represivas franquistas sirvieron de sustrato sociocultural para reclutar a jóvenes militantes procedentes de barriadas industriales y movimientos estudiantiles radicalizados durante la segunda mitad de la década de 1970.",
+    "teorico": "Doctrinalmente, los GRAPO asumieron un marxismo-leninismo con marcada impronta maoísta y antifascista radical, estructurado en torno a la necesidad de articular una 'guerra popular' urbana contra el Estado capitalista español y el imperialismo norteamericano. Su estrategia combinó atentados selectivos, secuestros de alto perfil —como los de Oriol y Villaescusa en 1976 y 1977— y robos de financiación, buscando provocar la represión estatal para deslegitimar las instituciones democráticas nacientes. Sin embargo, carecieron de una base de apoyo masiva y sufrieron una pronta infiltración y desarticulación por parte de las fuerzas de seguridad estatales. Tras sucesivas caídas de sus cúpulas en las décadas de 1980 y 1990, la organización vio erradicada su capacidad operativa a principios del siglo XXI, concluyendo su trayectoria histórica en la absoluta marginalidad política y la persecución penal.",
+    "documentos": "Manifiesto de constitución del PCE(r) y los GRAPO (1975-1976); Comunicado reivindicativo de los secuestros de Antonio María de Oriol y Emilio Villaescusa (1976-1977); Sentencia de la Audiencia Nacional sobre la ilicitud penal del PCE(r)-GRAPO (2002).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La reforma democrática no es más que una maniobra para maquillar al franquismo sin Franco y preservar la dominación de la oligarquía y del imperialismo sobre las masas populares.",
+        "fuente": "Órgano de prensa clandestino 'El Guerrillero', PCE(r)-GRAPO, 1976"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A diferencia de la mayoría de los grupos insurgentes europeos de la Guerra Fría que desaparecieron tras la caída del Muro de Berlín, los GRAPO continuaron ejecutando operaciones aisladas hasta 2006, convirtiéndose en una de las organizaciones armadas clandestinas más longevas de Europa occidental.",
+        "fuente": "Análisis del Instituto de Criminología y Ciencia Penal de la Universidad de Valencia"
+      }
+    ],
+    "referencias": {
+      "cine": "Documental 'La Transición' (TVE, 1995, episodio 9); 'El caso Almería' (Dir. Pedro Costa Musté, 1984).",
+      "libros": "'Los GRAPO: Terrorismo y represión en la Transición española' de Pío Moa; 'Historia del PCE(r) y los GRAPO' de Javier Cervera.",
+      "musica": "'Salve' (1984) de La Polla Records; 'Manifiesto de la Canción de Autor' (1976) de diversos artistas de la canción de protesta española."
+    },
+    "fecha": "2026-12-23"
   }
 ]

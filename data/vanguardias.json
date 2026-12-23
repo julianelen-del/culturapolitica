@@ -622,5 +622,41 @@
       "musica": "Symphonie letriste (Isidore Isou, 1947) y Poèmes phonétiques (Maurice Lemaître, 1952)."
     },
     "fecha": "2026-12-22"
+  },
+  {
+    "corriente": "Vanguardia británica · 1914–1915",
+    "titulo": "Vorticismo: La espiral de energía en el epicentro de la máquina",
+    "subtitulo": "La fulgurante respuesta británica a la modernidad industrial y el colapso bélico",
+    "wikiImgs": [
+      {
+        "query": "Vorticism",
+        "caption": "Portada del primer número de la revista BLAST (1914), diseñada por Wyndham Lewis."
+      },
+      {
+        "query": "Wyndham Lewis",
+        "caption": "Wyndham Lewis, pintor, escritor y fundador principal del movimiento vorticista."
+      }
+    ],
+    "historicoSocial": "El vorticismo emergió en Gran Bretaña en la víspera inminente de la Primera Guerra Mundial, un período signado por la hegemonía del Imperio británico, la acelerada industrialización y la profunda agitación social provocada por el movimiento sufragista y las huelgas masivas de obreros. En este ambiente convulso, un grupo de artistas disidentes de la Omega Workshops, liderado por Wyndham Lewis y el poeta estadounidense Ezra Pound, rechazó la melancolía victoriana y el decorativismo postimpresionista imperante en Londres. Frente al inminente estallido del conflicto bélico en 1914, el vorticismo celebró la energía salvaje del entorno urbano e industrial inglés, percibiendo a Gran Bretaña como el verdadero motor de la era mecánica. Sin embargo, la brutalidad destructiva de la Gran Guerra en las trincheras europeas mutiló prematuramente al grupo: la muerte del escultor Henri Gaudier-Brzeska en el frente en 1915 y el trauma compartido del conflicto sepultaron de forma definitiva la fe ciega en la tecnología que había alimentado su vorágine creativa.",
+    "teorico": "Teóricamente formulado en las páginas de la estridente revista BLAST, el vorticismo buscó sintetizar la dinámica geométrica del futurismo italiano con la severidad estructural del cubismo francés, erradicando toda nostalgia organicista. Concebido por Ezra Pound, el «vórtice» representaba un punto de inmovilidad concentrada desde el cual se irradiaba una energía vital y mecánica absoluta. A diferencia del futurismo, al que criticaban por su impresionismo cinético y su superficial fascinación por el movimiento puro, los vorticistas aspiraban a congelar el dinamismo en formas angularmente duras, tajantes y arquitectónicas. Sus postulados plásticos y literarios proclamaban una estética de líneas aristas, composiciones abstractas desprovistas de sentimentalismo y una agresividad verbal manifestada mediante manifiestos tipográficos rompedores. El movimiento buscó erigir un arte deshumanizado, metálico y cortante que actuara como un vórtice energético capaz de depurar la cultura occidental de su decadencia burguesa.",
+    "obrasClave": "1. BLAST (1914–1915) – Wyndham Lewis et al.: Revista-manifiesto de formato magenta y tipografía violenta que sirvió como órgano oficial del movimiento.\n2. Workshop (c. 1914–1915) – Wyndham Lewis: Óleo sobre lienzo con estructuras mecánicas entrecruzadas y ángulos cortantes de carácter arquitectónico.\n3. Hieratic Head of Ezra Pound (1914) – Henri Gaudier-Brzeska: Escultura monumental en piedra que sintetiza la abstracción geométrica con la solidez arcaica.\n4. The Rock Drill (1913–1915) – Jacob Epstein: Escultura radical que integraba un taladro industrial real con una figura androide de yeso.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El vórtice es el punto de máxima energía. Representa, en el arte, el momento en que la energía se concentra en la forma pura.",
+        "fuente": "Ezra Pound, revista BLAST nº 1 (1914)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "La publicación del primer número de BLAST causó un enorme escándalo en la sociedad londinense por su estridente portada color rosa magenta y por sus listas de 'maldiciones' y 'bendiciones', donde maldecían la cortesía victoriana, la humedad del clima británico y el academicismo, mientras bendecían a los marineros y a las industrias pesadas.",
+        "fuente": "Lanzamiento de la revista BLAST (Londres, julio de 1914)"
+      }
+    ],
+    "referencias": {
+      "cine": "Rebel Art: The Vorticists (BBC Documentary, 2010), estudio audiovisual sobre la efímera vanguardia británica.",
+      "libros": "Tarr (Wyndham Lewis, 1918), novela vanguardista que traslada la agresiva estética vorticista a la narrativa literaria.",
+      "musica": "Ballet Mécanique (George Antheil, 1924), obra musical de pulsión mecánica y ritmo percusivo afín al espíritu del vórtice."
+    },
+    "fecha": "2026-12-23"
   }
 ]
