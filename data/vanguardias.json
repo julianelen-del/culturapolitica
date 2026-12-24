@@ -658,5 +658,41 @@
       "musica": "Ballet Mécanique (George Antheil, 1924), obra musical de pulsión mecánica y ritmo percusivo afín al espíritu del vórtice."
     },
     "fecha": "2026-12-23"
+  },
+  {
+    "corriente": "Vanguardia literaria y artística · 1920–1927",
+    "titulo": "Zenit: El baluarte yugoslavo del cenitismo y la barbarie pacífica",
+    "subtitulo": "La expansión balcánica del espíritu nuevo que unió la fe en la máquina con la revolución espiritual de los Balcanes.",
+    "wikiImgs": [
+      {
+        "query": "Zenit (magazine)",
+        "caption": "Portada de la revista Zenit, epicentro de la vanguardia yugoslava y plataforma internacional."
+      },
+      {
+        "query": "Ljubomir Micić",
+        "caption": "Ljubomir Micić, fundador y principal ideólogo del movimiento cenitista."
+      }
+    ],
+    "historicoSocial": "Surgido en Zagreb y Belgrado tras las devastadoras ruinas de la Primera Guerra Mundial y el colapso del Imperio Austro-Húngaro, el cenitismo (*Zenitizam*) emergió en el corazón del recién creado Reino de los Serbios, Croatas y Eslovenos. En un contexto de intensa polarización geopolítica, inestabilidad económica y la urgente búsqueda de una identidad balcánica moderna, los intelectuales zenitistas rechazaron tanto el provincianismo cultural como la imitación servil de las metrópolis occidentales. La revista *Zenit*, fundada en 1921 por Ljubomir Micić, se convirtió en un puente transfronterizo que conectó la frágil periferia yugoslava con las vanguardias más radicales de Europa central y oriental —desde el constructivismo ruso hasta el expresionismo alemán—. La corriente operaba bajo la sombra de crecientes tensiones nacionalistas y la permanente amenaza de la censura estatal, que finalmente clausuró el proyecto en 1926 por su supuesta propaganda comunista y subversión moral.",
+    "teorico": "El cenitismo se articuló como una síntesis explosiva entre el futurismo, el constructivismo y un primitivismo visceral profundamente arraigado en el ser balcánico, al que Micić denominó el 'hombre bárbaro'. Lejos de asumir la barbarie como incivilización, el zenitismo la propuso como una fuerza redentora y regeneradora capaz de destruir la decrépita civilización burguesa occidental, a la que consideraba moralmente en bancarrota tras la Gran Guerra. El movimiento abogaba por el internacionalismo radical, el antimilitarismo y la emancipación total del arte a través de la mecanización y el futurismo técnico, sin renunciar al alma telúrica de los Balcanes. Formalmente, los zenitistas rompieron con la sintaxis tradicional mediante la poesía tipográfica, el fotomontaje y la abstracción geométrica, exigiendo un arte total que fundiera la arquitectura, la literatura y la política en una sola praxis revolucionaria de alcance cósmico.",
+    "obrasClave": "1. Ljubomir Micić, *Stota asekuracija* (El centésimo seguro, 1922), novela clave de la prosa cenitista. 2. Branko Ve Poljanski, *Pantocrator* (1922), poemario visual de intensa ruptura tipográfica. 3. Josip Seissel (Zenitist), *AgitPROP* (1924), obra gráfica constructivista publicada en la revista.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "¡Abajo la cultura europea! ¡Viva la barbarie oriental! El balcánico es el único hombre nuevo, libre de la hipocresía burguesa.",
+        "fuente": "Ljubomir Micić, Manifiesto Cenitista, 1921"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Ljubomir Micić tuvo que exiliarse en París tras la prohibición de la revista Zenit en 1926, donde vivió en la pobreza extrema, custodiando celosamente los archivos de la vanguardia yugoslava en baúles que apenas sobrevivieron a la Segunda Guerra Mundial.",
+        "fuente": "Historiografía de la vanguardia yugoslava"
+      }
+    ],
+    "referencias": {
+      "cine": "Manifiesto (Julian Rosefeldt, 2015) y obras experimentales de la yugoslavia moderna.",
+      "libros": "Zenit and Zenitism (1921–1926) de Irina Subotić y antologías de poesía cenitista.",
+      "musica": "Composiciones de vanguardia eslava y ruidos industriales inspirados en el maquinismo."
+    },
+    "fecha": "2026-12-24"
   }
 ]

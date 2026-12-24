@@ -729,5 +729,46 @@
       "musica": "'Salve' (1984) de La Polla Records; 'Manifiesto de la Canción de Autor' (1976) de diversos artistas de la canción de protesta española."
     },
     "fecha": "2026-12-23"
+  },
+  {
+    "espectro": "Extrema Izquierda · Nacionalismo Revolucionario e Independentismo",
+    "periodo": "1966 - 1983 · España (País Vasco)",
+    "titulo": "Euskadi Ta Askatasuna (ETA)",
+    "subtitulo": "Organización armada vasca surgida del nacionalismo radical frente al franquismo, evolucionada hacia el terrorismo de inspiración marxista-leninista.",
+    "wikiImgs": [
+      {
+        "query": "Euskadi Ta Askatasuna",
+        "caption": "Evolución histórica y contexto operativo del grupo."
+      },
+      {
+        "query": "Javier de Arana",
+        "caption": "Raíces doctrinales del nacionalismo vasco tradicional."
+      }
+    ],
+    "historicoSocial": "Euskadi Ta Askatasuna (ETA) emergió en 1958 como escisión radical de Euzko Gaztedi (EGI), las juventudes del Partido Nacionalista Vasco (PNV), ante la pasividad de este frente a la dictadura franquista y el estancamiento cultural del euskera. Fundada formalmente en 1959, la organización articuló su discurso sobre el mito del pueblo vasco oprimido, la defensa de la etnicidad (euskalduntasun) y la lucha de liberación nacional frente al centralismo del Estado español. El contexto socioeconómico del País Vasco, marcado por una intensa industrialización y la masiva llegada de población migrante del resto de España, generó profundas tensiones identitarias y laborales. La represión sistemática del régimen franquista contra cualquier manifestación de la cultura y la lengua vascas propició una rápida radicalización hacia posturas de acción directa, integrando el marxismo-leninismo en su ideario durante la década de 1960 para justificar una lucha armada de carácter global.",
+    "teorico": "El corpus doctrinal de ETA se estructuró en torno a la teoría de la 'acción-represión-acción', formulada principalmente en la V Asamblea de 1966 y consolidada por teóricos como Federico Krutwig y Txomin Iturbe. Este principio dictaba que los atentados contra representantes del Estado provocarían una respuesta represiva indiscriminada, lo cual radicalizaría a la población vasca y precipitaría un levantamiento popular independentista. Su literatura clandestina combinaba el independentismo radical con el antiimperialismo y el socialismo revolucionario. A pesar de la muerte de Franco y la transición a la democracia en España, que instauró un régimen autonómico avanzado, ETA incrementó su violencia bajo la tesis de que la democracia liberal era una mera fachada del franquismo. El aislamiento político progresivo, la eficiente cooperación policial franco-española, la condena social generalizada y el rechazo institucional llevaron al debilitamiento operativo de la organización, culminando en su cese definitivo de la actividad armada en 2011.",
+    "documentos": [
+      "Declaración de Principios y Estatutos de ETA (1962)",
+      "Documento Zutik (Boletines internos de la organización)",
+      "Alternativa Kets (1995)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La violencia no es un fin en sí mismo, sino un medio inevitable para la liberación nacional y social de Euskal Herria.",
+        "fuente": "Manifiesto fundacional de ETA, 1959"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El acrónimo ETA fue acuñado inicialmente como un grupo de estudio universitario antes de estructurarse como una organización clandestina de combate.",
+        "fuente": "Historiografía contemporánea del nacionalismo vasco"
+      }
+    ],
+    "referencias": {
+      "cine": "La pelota vasca, la piel contra la piedra (2003) de Julio Medem; Maixabel (2021) de Icíar Bollaín.",
+      "libros": "Historia de ETA (2006) de Luis María Díez de Salazar; Patria (2016) de Fernando Aramburu.",
+      "musica": "Canciones de lucha y resistencia de cantautores vascos de los años 70 como Mikel Laboa."
+    },
+    "fecha": "2026-12-24"
   }
 ]
