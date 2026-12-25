@@ -694,5 +694,41 @@
       "musica": "Composiciones de vanguardia eslava y ruidos industriales inspirados en el maquinismo."
     },
     "fecha": "2026-12-24"
+  },
+  {
+    "corriente": "Vanguardia histórica · 1905–1911",
+    "titulo": "Die Brücke: El puente tembloroso hacia la urgencia expresionista",
+    "subtitulo": "La hermandad de Dresde que transformó la angustia vital en un grito cromático visceral",
+    "wikiImgs": [
+      {
+        "query": "Die Brücke",
+        "caption": "Manifiesto gráfico tallado en madera por Ernst Ludwig Kirchner."
+      },
+      {
+        "query": "Ernst Ludwig Kirchner",
+        "caption": "Obra representativa del expresionismo alemán inicial."
+      }
+    ],
+    "historicoSocial": "Surgido en Dresde en 1905, el grupo Die Brücke (El Puente) se consolidó en el corazón del Imperio alemán durante el periodo guillermino, una época marcada por una industrialización galopante, una moral burguesa profundamente hipócrita y una creciente alienación urbana. Los jóvenes fundadores —estudiantes de arquitectura que decidieron abandonar los cánones académicos— percibían la sociedad moderna como un mecanismo triturador del espíritu humano. En medio de un clima de asfixia cultural y ante la inminencia de un colapso geopolítico europeo que culminaría en la Gran Guerra, estos artistas buscaron refugio en la naturaleza, el primitivismo y los bajos fondos de la bohemia. Su rechazo frontal al academicismo y al impresionismo francés los llevó a constituir una comuna creativa donde el arte y la vida cotidiana se fundían en una sola praxis de insumisión estética.",
+    "teorico": "El nombre del grupo, acuñado por Karl Schmidt-Rottluff, aludía al programa redactado por Ernst Ludwig Kirchner en 1906: servir de puente para unir a todas las fuerzas revolucionarias y aglutinadoras contra el arte establecido. Teóricamente, Die Brücke no poseía un sistema dogmático cerrado, sino una fe absoluta en la expresión directa, instintiva y visceral de la emoción por encima de la mímesis fotográfica. Influenciados por el arte africano y oceánico —entonces relegado a la categoría de etnografía—, así como por la crudeza formal de los grabados góticos alemanes y la xilografía medieval, los miembros del grupo recuperaron técnicas rudimentarias para dotar a su obra de una rusticidad intencionada. La línea quebrada, la distorsión anatómica deliberada y el uso de colores arbitrarios, ácidos y contrastantes no buscaban la belleza ornamental, sino violentar la sensibilidad del espectador burgués y desnudar la verdad psicológica.",
+    "obrasClave": "1. Ernst Ludwig Kirchner, 'Marcella' (1910). 2. Erich Heckel, 'Dos hombres acostados' (1909). 3. Karl Schmidt-Rottluff, 'Casas al atardecer' (1912). 4. Max Pechstein, 'Tres desnundos en un bosque' (1911).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Con la fe en el desarrollo y en una nueva generación de creadores y admiradores, convocamos a toda la juventud. Y como portadores del futuro, queremos conquistar la libertad de nuestras manos y de nuestra vida frente a las fuerzas establecidas de viejo cuño.",
+        "fuente": "Ernst Ludwig Kirchner, Manifiesto de Die Brücke (1906)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Los artistas de Die Brücke vivían en comunión en un antiguo taller de carnicería en Dresde, donde decoraban las paredes con pinturas murales primitivas y fabricaban sus propios muebles toscos, practicando el nudismo y la vida libre antes de que tales conceptos fueran asimilados por la contracultura moderna.",
+        "fuente": "Crónica de la bohemia expresionista alemana"
+      }
+    ],
+    "referencias": {
+      "cine": "El gabinete del doctor Caligari (Robert Wiene, 1920)",
+      "libros": "El expresionismo (Wolf-Dieter Dube, 1972)",
+      "musica": "Erwartung, Op. 17 (Arnold Schoenberg, 1909)"
+    },
+    "fecha": "2026-12-25"
   }
 ]

@@ -770,5 +770,42 @@
       "musica": "Canciones de lucha y resistencia de cantautores vascos de los años 70 como Mikel Laboa."
     },
     "fecha": "2026-12-24"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo y Antiimperialismo",
+    "periodo": "1975-2002 · Grecia",
+    "titulo": "Organización Revolucionaria 17 de Noviembre (17N)",
+    "subtitulo": "Grupo clandestino urbano griego gestado tras el colapso de la Junta de los Coroneles, caracterizado por su rigurosa compartimentación operativa y un antiimperialismo visceral.",
+    "wikiImgs": [
+      {
+        "query": "Organización Revolucionaria 17 de Noviembre",
+        "caption": "Símbolo histórico de la 17N con la estrella roja de cinco puntas utilizada en sus comunicados."
+      },
+      {
+        "query": "Alexandros Giotopoulos",
+        "caption": "Alexandros Giotopoulos, considerado el principal ideólogo y organizador de la estructura clandestina."
+      }
+    ],
+    "historicoSocial": "La emergencia de la Organización Revolucionaria 17 de Noviembre se sitúa en la convulsa transición política tras la caída de la Dictadura de los Coroneles (1967-1974) en Grecia. La profunda indignación social generada por la sangrienta represión de la insurrección estudiantil del Politécnico de Atenas en noviembre de 1973, combinada con el resentimiento popular ante el apoyo explícito del gobierno de los Estados Unidos a la junta militar, configuró un terreno fértil para el radicalismo. En este contexto de posdictadura, caracterizado por la fragilidad institucional del proceso de metapolitefsi y el descontento de la izquierda radical con la moderación de los partidos tradicionales, surgieron células clandestinas que consideraban insuficiente la reforma parlamentaria. La 17N canalizó las demandas del antiimperialismo, el antiamericanismo estructural y la lucha de clases, articulando una campaña de violencia selectiva en entornos urbanos orientada a desestabilizar el orden estatal y la presencia militar extranjera en territorio heleno.",
+    "teorico": "Doctrinalmente, la 17N fusionó el marxismo-leninismo con un nacionalismo de izquierda enfocado en la soberanía nacional contra la OTAN y la hegemonía estadounidense. A diferencia de otros grupos europeos contemporáneos de amplia estructura, la 17N operó como una célula fuertemente compartimentada y de reducida militancia, encabezada ideológicamente por Alexandros Giotopoulos. Su estrategia operativa priorizó los atentados dirigidos, asesinatos tácticos de diplomáticos norteamericanos, militares, industriales y políticos griegos, así como atracos bancarios para la autofinanciación. Durante casi tres décadas, la organización mantuvo un insólito nivel de impunidad debido al hermetismo de su estructura y el apoyo pasivo de ciertos sectores sociales desilusionados. Sin embargo, la detonación accidental de un dispositivo explosivo en 2002 por parte del militante Savvas Xiros desencadenó una rápida investigación policial que desmanteló la cúpula directiva, conduciendo al encarcelamiento masivo de sus miembros y al colapso definitivo del grupo.",
+    "documentos": "Manifiesto inaugural tras el asesinato del jefe de la estación de la CIA Richard Welch (1975); Comunicado 'Respuesta a los partidos políticos y a las fuerzas del sistema' (1977); Sumario y sentencias del juicio masivo ante el Tribunal de Apelaciones de Atenas (2003).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Nuestras acciones son respuestas directas al imperialismo norteamericano y a la oligarquía local que vendió la soberanía de la nación durante la dictadura. No nos detendremos hasta que las bases extranjeras sean desmanteladas.",
+        "fuente": "Comunicado oficial de la 17N reivindicando un atentado contra personal militar de EE. UU., Atenas, 1988"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante 27 años de actividad armada, la 17N jamás sufrió la detención ni la identificación de uno solo de sus miembros por parte de los servicios de inteligencia griegos o de la CIA, hasta que el fallo fortuito en el detonador de un dispositivo en el puerto de El Pireo provocó heridas al operativo Savvas Xiros y destapó toda la red clandestina.",
+        "fuente": "Informe de la Unidad Antiterrorista de la Policía Helénica y archivos judiciales, Atenas, 2002"
+      }
+    ],
+    "referencias": {
+      "cine": "Documental '17 November: The End of an Era' (ERT, 2003) y el filme analítico 'The Third Night' (2002).",
+      "libros": "'17N: The Inside Story' de Alexis Papachelas y Tassos Telloglou (2002); 'November 17: Greece's Secret War' de George Kassimeris (2001).",
+      "musica": "Canciones de protesta social de Manos Loïzos y Maria Farantouri que retratan la tensión antiimperialista en la Grecia de la década de 1970."
+    },
+    "fecha": "2026-12-25"
   }
 ]
