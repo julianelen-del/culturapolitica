@@ -807,5 +807,46 @@
       "musica": "Canciones de protesta social de Manos Loïzos y Maria Farantouri que retratan la tensión antiimperialista en la Grecia de la década de 1970."
     },
     "fecha": "2026-12-25"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo y Antimperialismo",
+    "periodo": "1970-1982 · Turquía",
+    "titulo": "Türkiye Halk Kurtuluş Partisi-Cephesi (THKP-C)",
+    "subtitulo": "Organización político-militar clandestina surgida de la ruptura con la izquierda tradicional turca, que intentó aplicar la teoría del foco guerrillero urbano en un contexto de aguda polarización y tutela militar estatal.",
+    "wikiImgs": [
+      {
+        "query": "Türkiye Halk Kurtuluş Partisi-Cephesi",
+        "caption": "Emblema y estructura operativa del THKP-C durante el periodo de movilización estudiantil en Estambul y Ankara."
+      },
+      {
+        "query": "Mahir Çayan",
+        "caption": "Mahir Çayan, principal teórico del THKP-C y formulador de la estrategia de la 'guerrilla urbana' y la 'lucha armada continua'."
+      }
+    ],
+    "historicoSocial": "El THKP-C emergió a finales de los años sesenta y principios de los setenta en el marco de una profunda crisis socioeconómica en Turquía, caracterizada por el estancamiento agrario, una rápida y desordenada urbanización con la proliferación de barrios marginales ('gecekondu'), y una intensa agitación en las universidades. El Estado turco, operando bajo la tutela permanente de las Fuerzas Armadas tras el golpe de Estado de 1960, enfrentaba una fuerte presión de los sectores conservadores y terratenientes frente al auge de la movilización obrera y estudiantil. En este escenario de polarización extrema, caracterizado por la represión estatal y el surgimiento de grupos paramilitares de extrema derecha como los Lobos Grises, sectores radicalizados de la juventud consideraron obsoletas las vías electorales y reformistas, optando por la vía armada bajo la premisa de que la intervención militar directa era inminente y debía ser contrarrestada mediante la confrontación revolucionaria.",
+    "teorico": "Doctrinalmente, el THKP-C se nutrió del marxismo-leninismo, el foquismo latinoamericano y, de manera muy significativa, de las formulaciones teóricas de su líder Mahir Çayan, plasmadas en su obra principal 'Kesintisiz Devrim' (Revolución Continua). Çayan criticaba el etapismo del Partido Comunista Turco tradicional y argumentaba que en los países dependientes del imperialismo occidental, el Estado operaba mediante una superestructura fuertemente militarizada y burocrática que no podía ser derribada mediante la simple acumulación pacífica de fuerzas. Propuso la 'estrategia de la guarnición' y la ofensiva política a través de acciones armadas ejemplares de guerrilla urbana para desestabilizar el aparato de poder, provocar una crisis de dominación y despertar la conciencia revolucionaria de las masas campesinas y proletarias. Tras la declaración de la ley marcial y la masacre de Maltepe en 1971, la organización fue severamente golpeada por las fuerzas de seguridad, resultando en la muerte de Çayan y la desarticulación de su cúpula operativa.",
+    "documentos": [
+      "Kesintisiz Devrim I-II-III (Revolución Continua I-II-III) por Mahir Çayan (1971)",
+      "Manifiesto del THKP-C a la opinión pública turca y a la clase trabajadora (1970)",
+      "Actas del juicio militar de Ankara contra los miembros del THKP-C (1971-1972)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La revolución en los países coloniales y semicoloniales no se desarrolla mediante un proceso gradual de acumulación de fuerzas pacíficas, sino a través de la guerra de guerrillas que rompe el equilibrio del Estado oligárquico.",
+        "fuente": "Mahir Çayan, 'Kesintisiz Devrim II', 1971"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El THKP-C protagonizó uno de los episodios más singulares de la Guerra Fría en Turquía al secuestrar en 1971 a tres técnicos de radar británicos de la OTAN en Ünye, en un intento fallido de evitar la ejecución de los dirigentes estudiantiles Deniz Gezmiş, Yusuf Aslan y Hüseyin İnan.",
+        "fuente": "Archivos de investigación histórica sobre el periodo previo al golpe de 1971 en Turquía"
+      }
+    ],
+    "referencias": {
+      "cine": "Película 'Kader' o documentales contemporáneos sobre la historia del movimiento revolucionario en la Turquía de los años 70",
+      "libros": "Ahmet İnsel (ed.), 'Modern Türkiye'de Siyasi Düşünce: Sol' e İrfan Aktan, escritos sobre la historia de la izquierda armada turca",
+      "musica": "Canciones de protesta tradicionales turcas interpretadas por Grup Yorum y adaptaciones musicales de los movimientos estudiantiles de la época"
+    },
+    "fecha": "2026-12-26"
   }
 ]

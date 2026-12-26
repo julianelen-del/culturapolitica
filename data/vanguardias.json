@@ -730,5 +730,41 @@
       "musica": "Erwartung, Op. 17 (Arnold Schoenberg, 1909)"
     },
     "fecha": "2026-12-25"
+  },
+  {
+    "corriente": "Vanguardia literaria y artística · 1924–1930",
+    "titulo": "Zenit: El baluarte yugoslavo del zenitismo y la barbarie pacífica",
+    "subtitulo": "La dinamita balcánica que quiso europeizar los Balcanes mediante la barbarie constructiva y el grito panglobal.",
+    "wikiImgs": [
+      {
+        "query": "Zenit (magazine)",
+        "caption": "Portada de la revista Zenit, estandarte del movimiento zenitista."
+      },
+      {
+        "query": "Ljubomir Micić",
+        "caption": "Ljubomir Micić, fundador y principal ideólogo del zenitismo."
+      }
+    ],
+    "historicoSocial": "Nacido en el seno de un Reino de los Serbios, Croatas y Eslovenos exhausto y fracturado tras la Gran Guerra, el zenitismo emergió en Zagreb y Belgrado en 1921 como una respuesta furibunda a la decadencia de la civilización occidental europea. En un contexto de crisis económica galopante, inestabilidad monárquica y el peso asfixiante de los imperialismos vecinos, los intelectuales zenitistas visualizaron los Balcanes no como la periferia atrasada de Europa, sino como el epicentro de un hombre nuevo y regenerado. Frente a la cultura burguesa tradicional a la que acusaban de esterilidad moral y de haber provocado la carnicería bélica, el movimiento propuso un internacionalismo radical pero profundamente arraigado en la vitalidad telúrica eslava, buscando conectar las urgencias locales con el pulso vertiginoso de las vanguardias rusas, alemanas y francesas en un territorio limítrofe marcado por profundas cicatrices geopolíticas.",
+    "teorico": "El zenitismo se articuló teóricamente a través de la revista homónima y sus diversos manifiestos, acuñando el concepto de la «barbarie pacífica» y el «hombre zenitista» (Zenitista). Esta figura mítica representaba la superación del humanismo clásico mediante una síntesis entre el espíritu primitivo de los Balcanes y el maquinismo tecnológico de la modernidad industrial. En el plano formal, la corriente abogaba por una destrucción radical de la sintaxis tradicional y de las formas pictóricas académicas, fusionando elementos del constructivismo, el dadaísmo y el futurismo. Los textos combinaban tipografías estridentes, exclamaciones tipográficas y neologismos, exigiendo un arte que fuera simultáneamente cósmico y político. La poesía y el diseño gráfico debían actuar como dinamita pura contra el arte burgués, proclamando la autonomía absoluta de la creación y la urgencia de una revolución espiritual que trascendiera las fronteras nacionales hacia un horizonte universal.",
+    "obrasClave": "1. 'Zenit' (revista, 1921-1926), dirigida por Ljubomir Micić como órgano central del movimiento. 2. 'El hombre zenitista' (Zenitistički čovek, 1922), manifiesto literario y filosófico de Ljubomir Micić. 3. 'Aeroplano en el cosmos' (Aeroplan u kosmosu, 1926), poemario vanguardista de Branko Ve Poljanski. 4. Composiciones constructivistas y portadas dinámicas de Mihailo S. Petrov y Josip Šedivyi.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "¡Bárbaros de todos los países, uníos bajo el signo del Zenitismo! Nosotros traemos la nueva fe, el nuevo arte, el hombre nuevo.",
+        "fuente": "Ljubomir Micić, Manifiesto Zenitista, 1921"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El movimiento llegó a ser prohibido en Belgrado en 1926 y su director, Ljubomir Micić, fue perseguido y obligado al exilio en Francia después de que la policía decomisara el número 43 de la revista por considerarlo «subversivo y comunista», aunque los zenitistas rechazaban las etiquetas políticas dogmáticas.",
+        "fuente": "Historia de la censura en Yugoslavia"
+      }
+    ],
+    "referencias": {
+      "cine": "Manifiesta influencia en los noticieros experimentales y el cine de vanguardia de la Europa del Este de entreguerras.",
+      "libros": "'Zenit i zenitizam (1921-1926)' de Irini Subotić; 'A Critical History of the Zenitist Movement' de Vida Golubović.",
+      "musica": "Composiciones ruidistas inspiradas en 'The Art of Noises' y adaptadas al folclor balcánico futurista."
+    },
+    "fecha": "2026-12-26"
   }
 ]
