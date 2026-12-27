@@ -766,5 +766,41 @@
       "musica": "Composiciones ruidistas inspiradas en 'The Art of Noises' y adaptadas al folclor balcánico futurista."
     },
     "fecha": "2026-12-26"
+  },
+  {
+    "corriente": "Vanguardia histórica · 1909–1920",
+    "titulo": "Neoclasicismo polaco / Formismo: La geometría mística del espíritu eslavo",
+    "subtitulo": "La síntesis audaz entre el constructivismo geométrico, el cubismo y las raíces populares de la tradición polaca.",
+    "wikiImgs": [
+      {
+        "query": "Formism (art)",
+        "caption": "Ejemplo de pintura formista polaca caracterizada por la estilización angulosa y la síntesis cubista."
+      },
+      {
+        "query": "Tytus Czyżewski",
+        "caption": "Retrato de Tytus Czyżewski, uno de los fundadores y teóricos más lúcidos del movimiento formista."
+      }
+    ],
+    "historicoSocial": "Surgido en la Cracovia de 1917, en plena convulsión de la Primera Guerra Mundial y ante el inminente renacimiento de la independencia polaca tras más de un siglo de particiones, el Formismo (inicialmente autodenominado 'expresionismo polaco') respondió a la necesidad urgente de dotar a la nueva nación de un lenguaje artístico moderno. En un contexto donde la política oscilaba entre el fervor nacionalista y la reconstrucción estatal, los intelectuales polacos rechazaron tanto el academicismo decimonónico como el naturalismo burgués. La ciudad, con sus cafés literarios como el Jama Michalika, se convirtió en el crisol donde convergieron las influencias de París, Viena y Berlín. Los artistas formistas buscaron emancipar el arte polaco de su aislamiento periférico, integrando las vanguardias occidentales con el rico sustrato de la iconografía religiosa popular, el arte de los iconos y las formas decorativas de las tierras altas de Podhale.",
+    "teorico": "Los postulados teóricos del formismo, articulados por figuras como Tytus Czyżewski, Leon Chwistek y Stanisław Ignacy Witkiewicz (Witkacy), defendían la primacía de la forma autónoma sobre la mera imitación de la naturaleza. Rechazando el impresionismo y la representación mimética, los formistas propusieron una construcción de la realidad basada en la geometrización de los planos, la estilización arcaizante y la distorsión expresiva. Witkacy desarrolló además la teoría de la 'Pura Forma', postulando que el valor estético supremo residía en la tensión interna de los elementos plásticos y la capacidad de la obra para generar una experiencia metafísica de extrañamiento. La ruptura formal no era un mero ejercicio estilístico, sino un intento de capturar la complejidad espiritual del hombre moderno mediante la síntesis audaz del cubismo, el futurismo y el arte popular autóctono.",
+    "obrasClave": "1. 'Retrato de la reina de Rumanía' de Tytus Czyżewski (1920). 2. 'Composición geométrica' de Leon Chwistek (c. 1919). 3. 'Paisaje de Zakopane' de Stanisław Ignacy Witkiewicz (1921). 4. 'Adoración de los pastores' de Andrzej Pronaszko (1922).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El arte no es la imitación de la naturaleza, sino la creación de una nueva realidad regida por leyes formales puras y necesarias.",
+        "fuente": "Manifiesto del Formismo (1919)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Stanisław Ignacy Witkiewicz (Witkacy) fundó la 'Compañía de Retratos' bajo reglas estrictas: el cliente no podía criticar el resultado y el artista a menudo consumía drogas psicoactivas durante la sesión para alterar su percepción formal.",
+        "fuente": "Crónica de la bohemia de Zakopane"
+      }
+    ],
+    "referencias": {
+      "cine": "La hora del murciélago (1985) de Wojciech Jerzy Has (influencia estética).",
+      "libros": "Nuevas formas en la pintura y otros escritos sobre el arte puro de Stanisław Ignacy Witkiewicz.",
+      "musica": "Mitos op. 30 de Karol Szymanowski."
+    },
+    "fecha": "2026-12-27"
   }
 ]

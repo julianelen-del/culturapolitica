@@ -848,5 +848,45 @@
       "musica": "Canciones de protesta tradicionales turcas interpretadas por Grup Yorum y adaptaciones musicales de los movimientos estudiantiles de la época"
     },
     "fecha": "2026-12-26"
+  },
+  {
+    "espectro": "Extrema Izquierda · Marxismo-Leninismo y Antimperialismo",
+    "periodo": "1970 - 1982 · Turquía",
+    "titulo": "Ejército de Liberación Popular de Turquía (Türkiye Halk Kurtuluş Ordusu - THKO)",
+    "subtitulo": "Organización guerrillera marxista-leninista surgida en el contexto de la radicalización estudiantil turca de la Guerra Fría y la oposición a la OTAN.",
+    "wikiImgs": [
+      {
+        "query": "Türkiye Halk Kurtuluş Ordusu",
+        "caption": "Militantes del THKO durante su etapa de actividad armada clandestina."
+      },
+      {
+        "query": "Deniz Gezmiş",
+        "caption": "Deniz Gezmiş, cofundador y principal figura ideológica de la organización."
+      }
+    ],
+    "historicoSocial": "El surgimiento del Ejército de Liberación Popular de Turquía (THKO) a finales de la década de 1960 respondió a una profunda crisis socioeconómica y a la polarización política derivada del subdesarrollo industrial turco, la alta dependencia de la ayuda estadounidense y la tutela militar sobre el sistema político tras el golpe de Estado de 1960. En un contexto de masivas movilizaciones universitarias en Estambul y Ankara, la juventud radicalizada percibió al Estado parlamentario como un régimen oligárquico subordinado al imperialismo occidental. La inestabilidad gubernamental y la represión policial contra los movimientos obreros y estudiantiles radicalizaron a una facción de la izquierda nucleada en torno a la Federación de Ideas de Dev-Genç, la cual concluyó que la vía legal y reformista estaba agotada, optando por la creación de un foco guerrillero rural inspirado en la Revolución Cubana y la teoría del foco.",
+    "teorico": "Doctrinalmente, el THKO combinó el marxismo-leninismo ortodoxo con un fuerte nacionalismo antiimperialista, reivindicando la figura de Mustafa Kemal Atatürk en su lucha contra el imperialismo occidental, aunque reinterpretado desde una perspectiva socialista revolucionaria. Su estrategia se articulaba en torno a la 'guerra popular prolongada', estableciendo bases guerrilleras en las regiones rurales montañosas de Anatolia para rodear las ciudades, táctica expuesta en sus documentos fundacionales y comunicados procesales. Sin embargo, la organización careció de un arraigo campesino sólido y de la infraestructura logística adecuada, lo que facilitó su neutralización por parte de las Fuerzas Armadas Turcas tras el memorándum militar de 1971. La ejecución en la horca de sus principales dirigentes en mayo de 1972 convirtió al THKO en un mito fundacional para las subsiguientes generaciones de la izquierda radical turca.",
+    "documentos": [
+      "Manifiesto del THKO: Por la Independencia Nacional y la Revolución Democrática (1970)",
+      "Declaraciones de defensa de Deniz Gezmiş ante el Tribunal Marcial (1971)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Defiendo la independencia de Turquía y contra el imperialismo y la opresión de los monopolios extranjeros, he luchado por el pueblo turco y continuaré haciéndolo hasta el final de mi vida.",
+        "fuente": "Deniz Gezmiş, Declaración final ante el Tribunal Militar, 1972"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Antes de su ejecución, Deniz Gezmiş solicitó como última voluntad escuchar el 'Concierto para violín en re mayor' de Piotr Ilich Chaikovski.",
+        "fuente": "Memorias de los testigos presenciales de la ejecución, Ankara, 1972"
+      }
+    ],
+    "referencias": {
+      "cine": "Devrim Arabaları (Revolutionary Cars, 2008) y documentales históricos sobre el movimiento estudiantil turco de 1968.",
+      "libros": "Timur Danışman, 'Türkiye'de Sol Hareketler ve THKO' y Ahmet Kahraman, 'Kızıldere'.",
+      "musica": "Canciones populares turcas de protesta (Protest Müzik) y obras dedicadas a Deniz Gezmiş por artistas como Zülfü Livaneli y Grup Yorum."
+    },
+    "fecha": "2026-12-27"
   }
 ]
