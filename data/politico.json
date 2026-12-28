@@ -888,5 +888,45 @@
       "musica": "Canciones populares turcas de protesta (Protest Müzik) y obras dedicadas a Deniz Gezmiş por artistas como Zülfü Livaneli y Grup Yorum."
     },
     "fecha": "2026-12-27"
+  },
+  {
+    "espectro": "Extrema Izquierda · Nacionalismo Revolucionario y Marxismo",
+    "periodo": "1968 - 1994 · Territorios palestinos y operaciones internacionales",
+    "titulo": "Frente Popular para la Liberación de Palestina - Operaciones Externas (FPLP-EO)",
+    "subtitulo": "Fracción escindida del FPLP liderada por Ilich Ramírez Sánchez que internacionalizó la causa palestina mediante secuestros y atentados transnacionales.",
+    "wikiImgs": [
+      {
+        "query": "Frente Popular para la Liberación de Palestina",
+        "caption": "Emblema y manifestación pública del FPLP en un campamento de refugiados."
+      },
+      {
+        "query": "Ilich Ramírez Sánchez",
+        "caption": "Retrato de Ilich Ramírez Sánchez, conocido como 'Carlos el Chacal', principal operador del FPLP-EO."
+      }
+    ],
+    "historicoSocial": "El surgimiento de la facción de operaciones externas del FPLP se inscribe en la profunda crisis geopolítica derivada de la Guerra de los Seis Días en 1967 y el colapso de las expectativas de liberación nacional a través de medios convencionales estatales. En un contexto de polarización de la Guerra Fría, con el auge de los movimientos tercermundistas y la radicalización de la Juventud Global de 1968, el liderazgo del FPLP encabezado por George Habash teorizó que la lucha contra el sionismo y el imperialismo occidental debía trascender las fronteras de Oriente Medio. La organización capitalizó el fracaso de los regímenes árabes tradicionales, atrayendo a militantes de diversas nacionalidades europeas y latinoamericanas desencantados con la vía pacífica, operando en un ecosistema de redes clandestinas transnacionales apoyadas logísticamente por ciertos Estados del bloque soviético y del movimiento no alineado.",
+    "teorico": "Doctrinalmente, el FPLP combinó un marxismo-leninismo de corte secular y antiimperialista con el nacionalismo palestino radical, postulando que el 'enemigo sionista' era un enclave avanzado del imperialismo global liderado por Estados Unidos. Su innovación estratégica consistió en la 'internacionalización del conflicto' mediante secuestros masivos de aviones comerciales, ataques a aeropuertos y la toma de rehenes de alto perfil, como el asalto a la conferencia de la OPEP en Viena en 1975. La lógica buscaba maximizar la cobertura mediática global para visibilizar la causa palestina y forzar la liberación de prisioneros políticos. El desenlace del grupo estuvo marcado por la fragmentación interna, la pérdida de retaguandias seguras tras el colapso de la Unión Soviética y la intensificación de la cooperación policial internacional, culminando con la captura de sus principales figuras en la década de 1990.",
+    "documentos": [
+      "Estrategia para la liberación de Palestina (Documento oficial del FPLP, 1969)",
+      "Declaración sobre la lucha armada y la internacionalización de la revolución (FPLP-EO, 1974)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "El enemigo no es solo Israel como entidad sionista, sino todo el sistema imperialista mundial que la sustenta; por ello, golpear en el corazón de Europa es golpear al enemigo en su propia retaguardia.",
+        "fuente": "George Habash, Entrevista doctrinal y análisis político, 1972"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Durante el asalto a la sede de la OPEP en Viena en 1975, el comando liderado por Carlos el Chacal mantuvo como rehenes a varios ministros de petróleo árabes, exigiendo que se leyera un comunicado sobre la causa palestina en la radio austriaca cada dos horas, convirtiendo el atentado en uno de los primeros espectáculos mediáticos globales en tiempo real.",
+        "fuente": "Archivos de la policía austriaca e investigaciones de inteligencia sobre el operativo de la OPEP"
+      }
+    ],
+    "referencias": {
+      "cine": "Carlos (Miniserie dirigida por Olivier Assayas, 2010)",
+      "libros": "El chacal: Vida y muerte de Ilich Ramírez Sánchez por John Follain (1998)",
+      "musica": "The Clash - 'Carpark Sanity' y referencias en la contracultura de protesta de los setenta"
+    },
+    "fecha": "2026-12-28"
   }
 ]

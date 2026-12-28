@@ -802,5 +802,41 @@
       "musica": "Mitos op. 30 de Karol Szymanowski."
     },
     "fecha": "2026-12-27"
+  },
+  {
+    "corriente": "Vanguardia histórica · 1909–1916",
+    "titulo": "Die Brücke: El puente tembloroso hacia la urgencia expresionista",
+    "subtitulo": "La hermandad pictórica que transformó la angustia existencial moderna en una paleta de colores violentos y formas angulosas.",
+    "wikiImgs": [
+      {
+        "query": "Die Brücke",
+        "caption": "Manifiesto y xilografía fundacional del grupo expresionista."
+      },
+      {
+        "query": "Ernst Ludwig Kirchner",
+        "caption": "Pintura representativa de la urbe berlinesa por el cofundador de Die Brücke."
+      }
+    ],
+    "historicoSocial": "Fundado en Dresde en 1905 por estudiantes de arquitectura liderados por Ernst Ludwig Kirchner, Fritz Bleyl, Erich Heckel y Karl Schmidt-Rottluff, el grupo Die Brücke ('El puente') surgió en el corazón de la Alemania guillermina. Esta sociedad se encontraba atrapada en una profunda contradicción: la vertiginosa industrialización y modernización tecnológica coexistían con un orden político autocrático, rígido y profundamente burgués. Los artistas experimentaron una alienación radical frente a la hipocresía moral y la represión de la sexualidad imperante en la época. Frente a la academia anquilosada, buscaron refugio en la naturaleza, los burdeles y los márgenes sociales, anticipando la catástrofe inminente de la Primera Guerra Mundial. Su mirada se nutrió del arte primitivo y oceánico, hallando en la alteridad una vía de escape contra el academicismo y el confort burgués, canalizando la tensión social en pura pulsión vital.",
+    "teorico": "El manifiesto de Die Brücke, tallado audazmente en madera por Kirchner en 1906, proclamaba la fe en una generación de creadores que llevara consigo la juventud y el futuro, tendiendo un puente sobre todo elemento académico y retrógrado. Teóricamente, el grupo rechazaba la mímesis fotográfica y la perspectiva renacentista en favor de la deformación expresiva, la bidimensionalidad y una carga cromática brutal. No buscaban representar la realidad objetiva, sino la experiencia subjetiva y visceral de la emoción. Influenciados por Friedrich Nietzsche y su concepto de la transmutación vital, operaban mediante la urgencia del gesto: la pincelada debía ser rápida, nerviosa y antinaturalista, priorizando el rojo sanguíneo, el verde ácido y el azul cobalto. La xilografía se convirtió en su medio predilecto, ya que su técnica de corte áspero permitía una inmediatez matérica idónea para expresar la crudeza espiritual de su tiempo.",
+    "obrasClave": "1. Ernst Ludwig Kirchner, 'Marzella' (1910). 2. Karl Schmidt-Rottluff, 'Casas al atardecer' (1912). 3. Erich Heckel, 'Días de vidrio' (1913). 4. Ernst Ludwig Kirchner, 'Nollendorfplatz' (1912).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Con fe en el desarrollo y en una nueva generación de creadores y de espectadores, convocamos a toda la juventud. Y como juventud que lleva el futuro, pretendemos conquistar la libertad para nuestras acciones y nuestra vida frente a las fuerzas establecidas y bien establecidas.",
+        "fuente": "Ernst Ludwig Kirchner, Manifiesto de Die Brücke (1906)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Los miembros de Die Brücke vivían y trabajaban en comunidad en una antigua carnicería de Dresde, donde decoraron las paredes con murales eróticos y fabricaban sus propios muebles toscos. Fomentaban la naturalidad desnudándose en el estudio junto a sus modelos durante las sesiones de pintura.",
+        "fuente": "Crónica de los estudios bohemios de Dresde"
+      }
+    ],
+    "referencias": {
+      "cine": "El gabinete del doctor Caligari (Robert Wiene, 1920)",
+      "libros": "El expresionista (Paul Westheim, 1926) y Die Brücke: The Birth of Expressionism (Magdalena Moeller)",
+      "musica": "Canciones de cabaret de Arnold Schoenberg y Alban Berg"
+    },
+    "fecha": "2026-12-28"
   }
 ]
