@@ -928,5 +928,46 @@
       "musica": "The Clash - 'Carpark Sanity' y referencias en la contracultura de protesta de los setenta"
     },
     "fecha": "2026-12-28"
+  },
+  {
+    "espectro": "Extrema Izquierda · Anarquismo Insurreccional",
+    "periodo": "1980 - 1988 · Grecia",
+    "titulo": "Organización Revolucionaria 1 de Mayo",
+    "subtitulo": "Grupo clandestino anarco-insurreccionalista que combinó la teoría de la autonomía obrera con el terrorismo urbano de alta intensidad contra el Estado griego.",
+    "wikiImgs": [
+      {
+        "query": "Revolutionary_Nuclei",
+        "caption": "Evolución táctica de los grupos armados anarquistas griegos durante la posdictadura."
+      },
+      {
+        "query": "History_of_modern_Greece",
+        "caption": "Contexto político y social de la Tercera República Helénica."
+      }
+    ],
+    "historicoSocial": "La Organización Revolucionaria 1 de Mayo emergió en el turbulento panorama político de la Grecia post-junta militar, en un contexto marcado por la desilusión generalizada hacia las instituciones democráticas tradicionales y la persistencia de una fuerte tradición radical de izquierda. Durante la década de 1980, el país experimentó profundas tensiones socioeconómicas bajo las administraciones del PASOK, combinadas con una intensa polarización ideológica en los campus universitarios y los barrios obreros de Atenas. La proliferación de organizaciones clandestinas reflejó la incapacidad temporal del Estado para integrar a sectores juveniles radicalizados que rechazaban tanto el capitalismo occidental como el eurocomunismo moderado, optando por una vía insurreccional directa que emulaba las experiencias guerrilleras urbanas de Europa occidental pero con un marcado componente libertario y antiimperialista.",
+    "teorico": "Doctrinalmente, la organización se nutrió de la síntesis entre el anarquismo clásico, la autonomía obrera italiana y el foquismo urbano, postulando que la agresión armada sistemática contra los símbolos del poder estatal y capitalista desencadenaría una insurrección popular espontánea. Su corpus teórico rechazaba la construcción de partidos políticos jerárquicos, priorizando la acción directa violenta a través de células clandestinas autónomas. Emplearon tácticas de sabotaje, atentados con explosivos contra comisarías, tribunales y multinacionales, así como asesinatos selectivos de figuras consideradas pilares del orden burgués. Su ciclo de operaciones concluyó a finales de los años ochenta debido a la presión policial, las disensiones internas sobre la eficacia de la violencia y la reconfiguración del mapa político griego, aunque sentaron las bases operativas para la segunda generación de terrorismo radical en el país.",
+    "documentos": [
+      "Manifiesto fundacional: 'Hacia la destrucción del Estado capitalista' (1980)",
+      "Comunicado sobre la estrategia de la violencia revolucionaria urbana (1985)",
+      "Actas del juicio contra los miembros de la red clandestina (1990)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La paz social es la tregua impuesta por los verdugos; nuestra respuesta es la guerra de clases sin cuartel contra el Estado y sus instituciones.",
+        "fuente": "Comunicado reivindicativo de la Organización Revolucionaria 1 de Mayo, 1983"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El nombre del grupo conmemoraba no solo la festividad obrera internacional, sino también los violentos enfrentamientos laborales históricos ocurridos en Grecia a principios del siglo XX.",
+        "fuente": "Archivo de investigaciones antiterroristas de la Policía Helénica"
+      }
+    ],
+    "referencias": {
+      "cine": "Politiki kouzina (Un toque de canela)",
+      "libros": "Greece: The Modernization of Underdevelopment y estudios sobre el terrorismo urbano en el sur de Europa",
+      "musica": "Himnos de resistencia antifascista y rock underground ateniense de los años ochenta"
+    },
+    "fecha": "2026-12-29"
   }
 ]

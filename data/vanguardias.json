@@ -838,5 +838,41 @@
       "musica": "Canciones de cabaret de Arnold Schoenberg y Alban Berg"
     },
     "fecha": "2026-12-28"
+  },
+  {
+    "corriente": "Pintura y Literatura · 1918–1933",
+    "titulo": "Nueva Objetividad: El espejo helado de la República de Weimar",
+    "subtitulo": "El desencanto figurativo que diseccionó las heridas y la decadencia de la Alemania de entreguerras",
+    "wikiImgs": [
+      {
+        "query": "Nueva Objetividad",
+        "caption": "Retrato de la fría desilusión y la disección social tras la Gran Guerra en la República de Weimar."
+      },
+      {
+        "query": "Otto Dix",
+        "caption": "Otto Dix, figura fundamental en la vertiente verista y crítica del movimiento."
+      }
+    ],
+    "historicoSocial": "Tras el desastre de la Primera Guerra Mundial y el colapso del Imperio Alemán, la naciente República de Weimar se convirtió en un escenario cruzado por la hiperinflación, la violencia política entre paramilitares y revolucionarios, y el profundo trauma físico y psíquico de millones de veteranos. En este ambiente de inestabilidad estructural, la euforia utópica y el espiritualismo del expresionismo prebélico se revelaron insuficientes e ingenuos. La Nueva Objetividad (Neue Sachlichkeit) surgió a principios de la década de 1920 como una respuesta amarga y sobria ante la devastación. Mientras la élite buscaba la evasión en el hedonismo de los cabarets berlineses, las calles se llenaban de mutilados de guerra, prostitutas, estafadores e industriales enriquecidos por el estraperlo. Este abismo de clase y la inminente amenaza del nacionalsocialismo configuraron el terreno social sobre el cual los artistas alemanes ejercieron un escrutinio visual quirúrgico, cínico y políticamente implacable.",
+    "teorico": "Bautizada en 1923 por el historiador del arte Gustav Friedrich Hartlaub para una exposición en la Kunsthalle de Mannheim, la Neue Sachlichkeit proclamó el retorno a una figuración hiperdetallada, fría y analítica, rechazando la emotividad desbordada y la abstracción del expresionismo. El movimiento no poseía un manifiesto único, sino una actitud común: documentar la realidad empírica con la precisión de un bisturí. Teóricamente se dividió en dos facciones: los «veristas» (encabezados por George Grosz y Otto Dix), quienes emplearon el realismo implacable como una herramienta de protesta social y sátira política contra las élites burguesas y militares; y los «clasicistas» o realistas mágicos (como Christian Schad y Alexander Kanoldt), centrados en una quietud enigmática, una pincelada lisa y una representación pulcra pero alienante de la vida cotidiana moderna. Ambas vertientes compartían la convicción de que el arte debía reflejar el desencanto del presente sin artificios metafísicos.",
+    "obrasClave": "1. \"Las columnas de la sociedad\" (George Grosz, 1926): Feroz caricatura pictórica que disecciona la corrupción militar, burguesa, eclesiástica y periodística de la época.\n2. \"Retrato de la periodista Sylvia von Harden\" (Otto Dix, 1926): Emblema visual de la «nueva mujer» de Weimar, capturada con rigidez anatómica y estética andrógina en un café berlinés.\n3. \"Autorretrato con modelo\" (Christian Schad, 1927): Pintura de una frialdad erótica distanciada, caracterizada por la transparencia de la indumentaria de viscosa y la mirada ausente de los personajes.\n4. \"El tríptico de la guerra\" (Otto Dix, 1929–1932): Monumental retablo moderno que retrata con horror anatómico la carnicería de las trincheras y la putrefacción de los cuerpos.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Queremos ver las cosas totalmente desnudas, claras, tal como son, casi sin sentimiento ni espíritu.",
+        "fuente": "Gustav Friedrich Hartlaub, 1923"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "En 1937, el régimen nazi catalogó las obras de la Nueva Objetividad como 'Arte Degenerado' (Entartete Kunst). George Grosz tuvo que exiliarse a Estados Unidos tras ser perseguido por las SA, mientras que Otto Dix fue destituido de su cátedra académica, encarcelado brevemente por la Gestapo y obligado a recluirse en el lago Constanza, donde se le prohibió pintar temas de crítica social.",
+        "fuente": "Archivos sobre la persecución del arte moderno durante el Tercer Reich"
+      }
+    ],
+    "referencias": {
+      "cine": "Berlin: Die Sinfonie der Großstadt (Walter Ruttmann, 1927) y M, el vampiro de Düsseldorf (Fritz Lang, 1931).",
+      "libros": "Berlin Alexanderplatz (Alfred Döblin, 1929) y Fabijan: Historia de un moralista (Erich Kästner, 1931).",
+      "musica": "La ópera de los tres centavos (Kurt Weill y Bertolt Brecht, 1928) y las canciones de cabaret de Friedrich Hollaender."
+    },
+    "fecha": "2026-12-29"
   }
 ]
