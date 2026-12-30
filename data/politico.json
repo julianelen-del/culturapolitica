@@ -969,5 +969,42 @@
       "musica": "Himnos de resistencia antifascista y rock underground ateniense de los años ochenta"
     },
     "fecha": "2026-12-29"
+  },
+  {
+    "espectro": "Extrema Derecha · Neofascismo y Estrategia de la Tensión",
+    "periodo": "1960–1976 · Italia",
+    "titulo": "Avanguardia Nazionale",
+    "subtitulo": "Organización neofascista clandestina clave en la estrategia de la tensión e infiltración política en la Italia de los Años de Plomo.",
+    "wikiImgs": [
+      {
+        "query": "Avanguardia Nazionale",
+        "caption": "Símbolo de la organización neofascista italiana fundada por Stefano Delle Chiaie."
+      },
+      {
+        "query": "Stefano Delle Chiaie",
+        "caption": "Stefano Delle Chiaie, ideólogo y fundador clave de Avanguardia Nazionale."
+      }
+    ],
+    "historicoSocial": "Avanguardia Nazionale emergió en la Italia de la posguerra durante el contexto de la Guerra Fría y la estrategia de la tensión (Strage di Stato). Fundada originalmente en 1960 por Stefano Delle Chiaie como una escisión radical del Movimento Sociale Italiano (MSI), la organización respondió a lo que sus miembros percibían como un ablandamiento del fascismo institucional y la inminente amenaza del avance del Partido Comunista Italiano (PCI). La Italia de los años sesenta y setenta atravesaba profundas transformaciones sociodemográficas, huelgas masivas, polarización universitaria y una fuerte inestabilidad gubernamental. En este escenario, Avanguardia Nazionale actuó como un catalizador de la desestabilización social mediante la ejecución de acciones encubiertas, infiltraciones en movimientos de protesta y connivencia con sectores desviados de los servicios de inteligencia italianos y la red Gladio, buscando justificar la implantación de un régimen autoritario militarista frente al supuesto colapso del orden liberal y burgués.",
+    "teorico": "Doctrinalmente, Avanguardia Nazionale combinaba elementos del fascismo clásico de Benito Mussolini con tesis del tradicionalismo radical de Julius Evola y modelos organizativos de la extrema derecha francófona y de la Jeune Europe. Su estrategia política no buscaba la movilización electoral de masas, sino la acción directa, la provocación violenta y el desorden social orquestado para propiciar un golpe de Estado de corte derechista. Operativamente, practicaban la infiltración en grupos de extrema izquierda para atribuirles atentados destructivos, táctica conocida como la «estrategia de la tensión», ejemplificada en sucesos como la revuelta de Reggio Calabria y sospechas sobre la masacre de Piazza Fontana. Tras ser ilegalizada formalmente por el Estado italiano en 1976 bajo las leyes antifascistas, la estructura se disolvió en la clandestinidad internacional, colaborando sus líderes con dictaduras iberoamericanas en la Operación Cóndor y transicionando hacia redes trasnacionales del terrorismo de extrema derecha.",
+    "documentos": "Manifiesto 'La lucha política de la juventud' (1960); Actas del Proceso de disolución judicial bajo la Ley Scelba (1976); Testimonios de las Comisiones Parlamentarias sobre la Estrategia de la Tensión (1995-2001).",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "«Nuestra tarea no es convencer a la mayoría electoral, sino crear el caos suficiente para que el Estado se vea obligado a imponer el orden sagrado a través de las armas.»",
+        "fuente": "Atribuido a panfletos doctrinales de la organización, c. 1969"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Tras la ilegalización del grupo en 1976, su fundador Stefano Delle Chiaie huyó a España y posteriormente a Latinoamérica, donde colaboró como asesor de los servicios de inteligencia militar de la dictadura de Augusto Pinochet en Chile y participó en operaciones transnacionales de la red Cóndor.",
+        "fuente": "Archivos Judiciales del Caso Cóndor e Investigaciones Parlamentarias de Italia"
+      }
+    ],
+    "referencias": {
+      "cine": "Romanzo di una strage (2012) de Marco Tullio Giordana; San Babila ore 20: un delitto inutile (1976) de Carlo Lizzani.",
+      "libros": "La strage di Stato (1970) de Marco Sasini et al.; Puppetmasters: The Political Use of Terrorism in Italy (1998) de Philip Willan.",
+      "musica": "Canciones de protesta de la 'Musica Alternativa di Destra' de los años 70 en Italia; temas de la banda sonora de Romanzo di una strage (Franco Piersanti)."
+    },
+    "fecha": "2026-12-30"
   }
 ]

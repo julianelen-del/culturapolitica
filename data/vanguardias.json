@@ -874,5 +874,41 @@
       "musica": "La ópera de los tres centavos (Kurt Weill y Bertolt Brecht, 1928) y las canciones de cabaret de Friedrich Hollaender."
     },
     "fecha": "2026-12-29"
+  },
+  {
+    "corriente": "Neo-vanguardia literaria y visual · 1952–1967",
+    "titulo": "Poesía Concreta: La arquitectura verbo-voco-visual del signo",
+    "subtitulo": "La disolución de la sintaxis lineal en favor de la espacialización material del lenguaje.",
+    "wikiImgs": [
+      {
+        "query": "Poesía concreta",
+        "caption": "Muestra del diseño tipográfico y estructuración espacial característica de la poesía concreta."
+      },
+      {
+        "query": "Haroldo de Campos",
+        "caption": "Haroldo de Campos, teórico fundamental y cofundador del Grupo Noigandres en São Paulo."
+      }
+    ],
+    "historicoSocial": "En el contexto del desarrollismo económico de la posguerra brasileña durante la presidencia de Juscelino Kubitschek y la edificación utópica de Brasilia, la modernización acelerada exigía un lenguaje gráfico y poético acorde a la era tecnológica. Hacia 1952, en São Paulo, los hermanos Haroldo y Augusto de Campos junto a Décio Pignatari fundaron el Grupo Noigandres, conectando de forma simultánea con los planteamientos del poeta suizo-boliviano Eugen Gomringer. Frente a la lírica discursiva y el subjetivismo intimista de la tradición, esta vanguardia surgió como una respuesta racionalista vinculada al diseño industrial, la cibernética y la semiótica. En un Brasil que buscaba proyectarse hacia el futuro mediante el rigor formal, la poesía concreta encarnó la fe en el progreso técnico, hasta que el golpe militar de 1964 tensionó sus presupuestos hacia un mayor compromiso político.",
+    "teorico": "El 'Plano-Piloto para la Poesía Concreta' (1958) proclamó el fin del poema discursivo y la sintaxis tradicional, instaurando la tensión 'verbo-voco-visual' como principio ordenador. Influenciados por Mallarmé, Joyce, Pound y la música dodecafónica de Anton Webern, los concretistas concibieron la página tipográfica no como mero soporte, sino como un campo espacial dinámico donde la dimensión física de la palabra —su forma plástica, sonido y ubicación topográfica— prevalece sobre la función referencial. El poema se transforma en un 'objeto autónomo', una estructura autorreferencial donde el lenguaje se experimenta simultáneamente como signo abstracto y materia tridimensional. Mediante el uso sintético del espacio, la supresión de nexos gramaticales y la matemática formal, el movimiento buscó una comunicación directa que convierte al lector en un participante activo.",
+    "obrasClave": "• Poetamenos (Augusto de Campos, 1953): Serie de poemas multicolores inspirados en la 'Klangfarbenmelodie' de Anton Webern, donde cada color asigna una entonación tímbrica a la lectura.\n• Constellations (Eugen Gomringer, 1953): Obra fundacional del ala europea que reduce el lenguaje a estructuras geométricas elementales y combinatorias de alta precisión.\n• Tierra (Décio Pignatari, 1956): Poema visual paradigmático que descompone progresivamente la palabra 'terra' en 'trave' y 'vazio', articulando la erosión semántica mediante la forma.\n• Galáxias (Haroldo de Campos, 1963–1976): Obra monumental en la frontera entre la prosa y el poema concreto, concebida como un flujo verbal poliglota y autorreferencial.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La poesía concreta surge de la aprehensión total de las relaciones entre estructura, espacio y lenguaje: una responsabilidad verbo-voco-visual.",
+        "fuente": "Grupo Noigandres, 'Plano-Piloto para la Poesía Concreta' (1958)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "El nombre del 'Grupo Noigandres' fue tomado de un enigmático pasaje del Canto XX de Ezra Pound, quien a su vez utilizaba una palabra provenzal indescifrable atribuida al trovador Arnaut Daniel. Los poetas paulistas adoptaron el vocablo precisamente por su cualidad de enigma verbal autosuficiente.",
+        "fuente": "Origen etimológico del Grupo Noigandres"
+      }
+    ],
+    "referencias": {
+      "cine": "Die Korrespondenz (1967) de Erwin Heerich (experimental) / O Bandido da Luz Vermelha (1968) de Rogério Sganzerla (estética de montaje fragmentario neoconcreto).",
+      "libros": "Teoria da Poesia Concreta (Haroldo de Campos, Augusto de Campos, Décio Pignatari, 1965) / Poesía Concreta Internacional (Eugen Gomringer, 1972).",
+      "musica": "Beba Coca-Cola (1966) de Gilberto Mendes (pieza coral basada en el poema de Pignatari) / Seis Bagatelas Op. 9 de Anton Webern."
+    },
+    "fecha": "2026-12-30"
   }
 ]
