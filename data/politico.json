@@ -1006,5 +1006,46 @@
       "musica": "Canciones de protesta de la 'Musica Alternativa di Destra' de los años 70 en Italia; temas de la banda sonora de Romanzo di una strage (Franco Piersanti)."
     },
     "fecha": "2026-12-30"
+  },
+  {
+    "espectro": "Extrema Izquierda · Nacionalismo Revolucionario e Independentismo",
+    "periodo": "1963 - 1984 · Guayana Francesa",
+    "titulo": "Front de Libération de la Guyane (FLG)",
+    "subtitulo": "Organización independentista clandestina que combinó la agitación anticolonial y la lucha armada contra la administración francesa.",
+    "wikiImgs": [
+      {
+        "query": "Guayana Francesa",
+        "caption": "Territorio ultramarino francés en Sudamérica, escenario de las tensiones independentistas."
+      },
+      {
+        "query": "Descolonización",
+        "caption": "Proceso global de emancipación política que influyó en los movimientos de liberación en América Latina."
+      }
+    ],
+    "historicoSocial": "La emergencia del Front de Libération de la Guyane (FLG) a principios de la década de 1960 se inscribe en el complejo proceso de descolonización y en el descontento estructural frente a la política de asimilación de la República Francesa. La Guayana Francesa sufría profundas disparidades socioeconómicas, marginalización de la población autóctona y criolla frente a la burocracia metropolitana, y una economía dependiente y subdesarrollada a pesar de la presencia del Centro Espacial Kourou. En este contexto de aislamiento geográfico y frustración política, sectores juveniles intelectuales y sindicales radicalizados interpretaron el estatus departamental como una forma moderna de colonialismo. Influenciados por las luchas de liberación del Tercer Mundo, la Revolución Cubana y el anticolonialismo argelino, estos actores convergieron en la necesidad de subvertir el orden institucional mediante la acción directa clandestina.",
+    "teorico": "El marco teórico del FLG hibridaba el marxismo tercermundista, el anticolonialismo clásico y el nacionalismo radical. Sus comunicados y panfletos denunciaban la explotación económica, la depauperación cultural y el desplazamiento demográfico impulsado por París. Estratégicamente, la organización adoptó tácticas de sabotaje y guerrilla urbana de baja intensidad, buscando visibilizar internacionalmente el conflicto colonial guayanés y colapsar la infraestructura estatal. Sin embargo, el movimiento enfrentó severas limitaciones operativas: un escaso arraigo de masas debido a la dependencia económica de gran parte de la población respecto a los subsidios estatales franceses, y una implacable represión policial y judicial por parte de los servicios de seguridad del Estado francés. El desenlace estuvo marcado por la detención y condena de sus principales cuadros a mediados de los años setenta, lo que disolvió su estructura armada.",
+    "documentos": [
+      "Manifiesto fundacional del Front de Libération de la Guyane (1963)",
+      "Boletín clandestino 'La Voix de la Décolonisation' (1967-1970)",
+      "Archivos de los procesos judiciales del Tribunal de Seguridad del Estado de París (1968-1974)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La asimilación francesa no es más que una máscara jurídica para encubrir la expoliación colonial y la negación sistemática de nuestra identidad histórica y soberanía nacional.",
+        "fuente": "Manifiesto político del FLG, Cayenne, 1965"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A pesar de operar en el contexto de la selva amazónica y el Caribe continental, el FLG mantuvo inusitados canales de comunicación logística y teórica con redes estudiantiles anticapitalistas con sede en París y en las Antillas Francesas.",
+        "fuente": "Informes de inteligencia de la DST francesa, 1971"
+      }
+    ],
+    "referencias": {
+      "cine": "Documentales históricos sobre los movimientos de independencia en los departamentos de ultramar franceses.",
+      "libros": "Serge Mamlam-Klotz, 'Les soubresauts de la décolonisation en Guyane française'; Edouard de Pompignan, 'Histoire politique de la Guyane contemporaine'.",
+      "musica": "Canciones protesta y folclore criollo anticolonial de los años 70 en Guayana."
+    },
+    "fecha": "2026-12-31"
   }
 ]

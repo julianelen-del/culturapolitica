@@ -910,5 +910,41 @@
       "musica": "Beba Coca-Cola (1966) de Gilberto Mendes (pieza coral basada en el poema de Pignatari) / Seis Bagatelas Op. 9 de Anton Webern."
     },
     "fecha": "2026-12-30"
+  },
+  {
+    "corriente": "Vanguardia fotográfica y cinematográfica · 1922–1930",
+    "titulo": "Cine-Ojo: La cámara como prótesis de la mirada soviética",
+    "subtitulo": "La emancipación del ojo humano a través de la lente mecánica y el montaje dialéctico",
+    "wikiImgs": [
+      {
+        "query": "Dziga Vertov",
+        "caption": "Dziga Vertov, principal teórico y practicante del movimiento Cine-Ojo."
+      },
+      {
+        "query": "El hombre de la cámara",
+        "caption": "Fotograma emblemático de 'El hombre de la cámara' (1929)."
+      }
+    ],
+    "historicoSocial": "Surgido en la Unión Soviética durante el periodo de la Nueva Política Económica (NEP) y los primeros años de consolidación del Estado socialista, el movimiento del Cine-Ojo (Kino-Glaz) respondió a la urgencia de construir una nueva cultura visual proletaria. En un país devastado por la Primera Guerra Mundial y la Guerra Civil, la vanguardia artística se alió con el proyecto revolucionario para reeducar la percepción de las masas. Los artistas rechazaron el cine de ficción burgués, al que consideraban un opio espiritual heredado del zarismo y del teatro filmado, apostando en su lugar por el registro de la realidad sin mediaciones melodramáticas. La industrialización acelerada y la transformación radical del espacio urbano proporcionaron el pulso dinámico que alimentó esta estética, convirtiendo la tecnología moderna en el estandarte de la emancipación social y cognitiva del nuevo ciudadano soviético.",
+    "teorico": "Encabezado por el documentalista Dziga Vertov y respaldado por el grupo de los Kinoki (los 'cine-ojos'), el movimiento postulaba que la cámara cinematográfica poseía una superioridad intrínseca sobre el ojo humano. Mientras el ojo biológico era imperfecto, perezoso y estaba limitado por el tiempo y el espacio, el 'cine-ojo' podía registrar el mundo desde ángulos imposibles, alterar la velocidad temporal mediante la aceleración o la ralentización, y conectar realidades distantes a través del montaje. Vertov rechazaba tajantemente el guion dramático y los actores profesionales, abogando por el 'factografía' visual: capturar el 'hecho cinematográfico' en bruto. Para los kino-glaz, el montaje no era meramente un recurso técnico para ordenar escenas, sino el método supremo de conocimiento dialéctico, capaz de organizar el caos de las impresiones visuales en un pensamiento comunista coherente.",
+    "obrasClave": "1. 'Kino-Glaz' (Dziga Vertov, 1924), largometraje documental que expone por primera vez de forma sistemática la teoría de la visión mecánica. 2. 'El hombre de la cámara' (Dziga Vertov, 1929), obra maestra absoluta que desentraña el proceso de producción de la imagen y retrata un día en la vida de una ciudad soviética a través de un virtuosismo técnico sin precedentes. 3. 'Entthusiazm (Sinfonía del Donbás)' (Dziga Vertov, 1931), pionera en la exploración del sonido óptico sincronizado que traduce la actividad industrial en polifonía rítmica.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "Yo soy el cine-ojo. Yo soy un constructor. He creado a un hombre más perfecto que el creado por Adán.",
+        "fuente": "Dziga Vertov, manifiesto 'El kinoki. Revolución' (1923)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Para capturar ciertas tomas de 'El hombre de la cámara', el camarógrafo Mikhail Kaufman se arriesgó a ser atropellado por tranvías y trenes en marcha, atando su cámara a puentes colgantes y vehículos en movimiento sin permisos previos.",
+        "fuente": "Rodaje en Moscú, Odesa y Kiev (1928-1929)"
+      }
+    ],
+    "referencias": {
+      "cine": "El hombre de la cámara (Dziga Vertov, 1929); Berlín: Sinfonía de una gran ciudad (Walter Ruttmann, 1927)",
+      "libros": "Kino-Eye: The Writings of Dziga Vertov (Dziga Vertov, ed. Annette Michelson)",
+      "musica": "The Man with the Movie Camera (Banda sonora compuesta por The Cinematic Orchestra, 2003)"
+    },
+    "fecha": "2026-12-31"
   }
 ]
