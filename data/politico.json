@@ -1047,5 +1047,46 @@
       "musica": "Canciones protesta y folclore criollo anticolonial de los años 70 en Guayana."
     },
     "fecha": "2026-12-31"
+  },
+  {
+    "espectro": "Extrema Izquierda · Anarquismo Insurreccional",
+    "periodo": "1980 - 1988 · Italia",
+    "titulo": "Unidades Comunistas Combatientes",
+    "subtitulo": "Organización insurreccional italiana derivada de la galaxia autonomista que priorizó la confrontación armada directa contra las infraestructuras estatales y militares.",
+    "wikiImgs": [
+      {
+        "query": "Autonomia Operaia",
+        "caption": "Contexto de la movilización obrera y estudiantil de los '70 en Italia."
+      },
+      {
+        "query": "Anni di piombo",
+        "caption": "Período de intensa violencia política en la historia italiana contemporánea."
+      }
+    ],
+    "historicoSocial": "Las Unidades Comunistas Combatientes (Unità Comuniste Combattenti, UCC) emergieron a comienzos de la década de 1980 en el norte de Italia, en un contexto de reflujo de los grandes movimientos de masas de la Autonomía Operaia y el fin del ciclo de movilización obrera conocido como el 'Otoño Caliente'. Ante el endurecimiento de la legislación antiterrorista, la masiva represión estatal y el aislamiento político de la vía insurreccional clásica, sectores escindidos del obrerismo radical y del anarquismo insurrecto optaron por la clandestinidad. Estas células clandestinas operaron en los intersticios de una crisis institucional caracterizada por la reestructuración capitalista de las grandes fábricas (emblemáticamente en la crisis de FIAT), la precarización laboral y la consolidación de una sociedad postindustrial que fragmentó la solidaridad de clase tradicional, buscando reactivar el conflicto social a través de la propaganda armada.",
+    "teorico": "Doctrinalmente, las UCC se nutrieron de una síntesis heterodoxa entre el marxismo-leninismo de corte obrerista y el anarquismo insurreccionalista, distanciándose del modelo militarista y centralizado de las Brigadas Rojas. Su aparato teórico priorizó el concepto de 'ataque al corazón del Estado' mediante atentados selectivos contra símbolos de la represión penal, centros de reclutamiento militar y sedes de partidos políticos institucionales, considerados cómplices de la explotación capitalista. Su lógica estratégica se basaba en la formación de núcleos clandestinos autónomos que operaban en red, minimizando las estructuras jerárquicas verticales. El desenlace del grupo estuvo marcado por la infiltración policial, el uso masivo de la figura del 'pentito' (arrepentido) y la efectiva contrapolítica de seguridad implementada por el Estado italiano, que desarticuló su infraestructura operativa a mediados de los ochenta.",
+    "documentos": [
+      "Manifiesto fundacional de las Unidades Comunistas Combatientes (1980)",
+      "Documento de análisis sobre la reestructuración capitalista y la respuesta armada (1983)",
+      "Actas del juicio contra los militantes de las UCC en Milán y Turín (1987)"
+    ],
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "La ruptura con la legalidad burguesa no es una opción táctica transitoria, sino el requisito existencial indispensable para la construcción del sujeto revolucionario en la fase de la reestructuración imperialista.",
+        "fuente": "Comunicado interno de las UCC, 1982"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "A diferencia de las grandes organizaciones de los 'anni di piombo', las UCC mantuvieron un perfil operativo deliberadamente descentralizado, utilizando nomenclaturas cambiantes para sus atentados con el fin de desconcertar a los servicios de inteligencia italianos.",
+        "fuente": "Archivos de investigación del Tribunal de Milán sobre terrorismo de extrema izquierda"
+      }
+    ],
+    "referencias": {
+      "cine": "La meglio gioventù (Marco Tullio Giordana, 2003)",
+      "libros": "I giorni della fenice: il terrorismo in Italia negli anni ottanta (Donzelli Editore)",
+      "musica": "Area - Arbeit Macht Frei (1973)"
+    },
+    "fecha": "2027-01-01"
   }
 ]

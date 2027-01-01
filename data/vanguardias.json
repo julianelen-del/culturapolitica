@@ -946,5 +946,41 @@
       "musica": "The Man with the Movie Camera (Banda sonora compuesta por The Cinematic Orchestra, 2003)"
     },
     "fecha": "2026-12-31"
+  },
+  {
+    "corriente": "Vanguardia japonesa · 1957–1964",
+    "titulo": "Grupo Null: El vacío radical y la anulación del ego artístico",
+    "subtitulo": "La disolución del plano pictórico en el espacio monocromático y la reducción zen al cero absoluto",
+    "wikiImgs": [
+      {
+        "query": "Zero (art movement)",
+        "caption": "Instalación de arte lumínico y espacial de la tendencia internacional Zero y Null."
+      },
+      {
+        "query": "Yayoi Kusama",
+        "caption": "Yayoi Kusama, exponente clave vinculada al rechazo del mercado tradicional a través de la repetición obsesiva."
+      }
+    ],
+    "historicoSocial": "Surgido en la Osaka de la posguerra (1957), en medio de los escombros morales y físicos del devastador imperio japonés y bajo la creciente sombra de la modernización tecnocrática y la Guerra Fría, el Grupo Null (Shūdan Nuru) emergió como un rechazo visceral a la tradición pictórica japonesa y al realismo socialista imperante. Fundado por artistas como Akira Kanayama, Atsuko Tanaka, Sadamasa Motonaga y Tsuruko Yamazaki (muchos de ellos disidentes del grupo Gutai), Null propuso una tabula rasa cultural. En un Japón obligado a reinventarse como sociedad industrial capitalista bajo ocupación norteamericana, el grupo diagnosticó la bancarrota de los valores humanistas tradicionales. Su respuesta no fue la reconstrucción nostálgica, sino la inmersión radical en el vacío ('Null'), utilizando materiales industriales, plásticos, bombillas eléctricas y superficies monocromáticas para reflejar la deshumanización y el anonimato de la sociedad de masas emergente.",
+    "teorico": "El núcleo teórico de Null descansaba en la abolición del gesto expresionista individual en favor de la autonomía del material y la pura tautología visual. Rechazando la composición tradicional, la narrativa y la representación mimética, los artistas buscaron el grado cero de la creación plástica. El lienzo dejó de ser una ventana al mundo para convertirse en un objeto plano, un campo de energía pura o un soporte para la acción maquinal. Akira Kanayama, por ejemplo, prescindió del pincel al hacer que un coche de juguete teledirigido trazara líneas automáticas sobre el suelo, anticipando la desautorización autoral del arte conceptual. La luz, el espacio y los materiales industriales como el vinilo y el neón se convirtieron en protagonistas autónomos. La obra no expresaba una emoción subjetiva; operaba como un dispositivo fenomenológico que obligaba al espectador a confrontar el espacio puro, el silencio visual y la nada como única verdad ontológica tras la catástrofe bélica.",
+    "obrasClave": "1. 'Work' (1957) de Akira Kanayama, pintura realizada mediante un vehículo autopropulsado que eliminaba el toque manual del artista. 2. 'Work (Electric Dress)' (1956) de Atsuko Tanaka, un vestido compuesto por cientos de bombillas incandescentes de colores que convertía el cuerpo humano en una escultura lumínica pulsante. 3. 'Work' (1957) de Tsuruko Yamazaki, grandes paneles de plástico translúcido y brillante que exploraban la interacción de la luz industrial con el espacio arquitectónico.",
+    "citasYCuriosidades": [
+      {
+        "tipo": "Cita",
+        "texto": "No pintamos cuadros para expresar sentimientos; creamos situaciones donde el material y el espacio existen por sí mismos en el vacío.",
+        "fuente": "Manifiesto del Grupo Null (1958)"
+      },
+      {
+        "tipo": "Curiosidad",
+        "texto": "Atsuko Tanaka causó gran revuelo en Tokio cuando apareció en público vistiendo su 'Vestido eléctrico', una prenda que emitía un calor intenso y un zumbido eléctrico ensordecedor, transformando a su creadora en una máquina viva y peligrosa.",
+        "fuente": "Crónica de exposiciones de arte experimental en Osaka, 1956"
+      }
+    ],
+    "referencias": {
+      "cine": "'Woman in the Dunes' (Hiroshi Teshigahara, 1964)",
+      "libros": "'El elogio de la sombra' (Jun'ichirō Tanizaki, 1933) y 'Zero: Countdown to Tomorrow' (Valerie L. Hillings, ed., 2014)",
+      "musica": "'Compositions for Piano' (Toshi Ichiyanagi)"
+    },
+    "fecha": "2027-01-01"
   }
 ]
